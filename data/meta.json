@@ -1,0 +1,13 @@
+{
+ "as_of": "2026-12-11",
+ "updated_utc": "2026-12-12 16:45",
+ "stocks": 500,
+ "stock_days": 1399157,
+ "events": 9317,
+ "if_threshold": 0.6770740784807797,
+ "events_today": 2,
+ "earnings_today": 2,
+ "spy_ret_today": 0.002544389520033663,
+ "vix_today": 23.25,
+ "runtime_min": 8.6
+}
