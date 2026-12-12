@@ -1,0 +1,9 @@
+yfinance>=0.2.54
+pandas>=2.1
+numpy>=1.26
+scikit-learn>=1.4
+lightgbm>=4.0
+shap>=0.45
+requests>=2.31
+lxml>=5.0
+pyarrow>=15
