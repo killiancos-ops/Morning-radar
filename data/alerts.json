@@ -1,19 +1,69 @@
 {
- "as_of": "2026-12-15",
+ "as_of": "2026-12-14",
  "alerts": [
   {
-   "ticker": "PFE",
-   "name": "Pfizer",
+   "ticker": "BMY",
+   "name": "Bristol Myers Squibb",
    "sector": "Health Care",
-   "ret": -0.04256075342183541,
-   "sec_ret": -0.010874367987606881,
-   "z": -4.087628966403274,
-   "rel_vol": 1.0626317515779873,
+   "ret": -0.08397332998098506,
+   "sec_ret": -0.005906679916004354,
+   "z": -5.470379562014031,
+   "rel_vol": 3.9622280871323095,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.6416009360995354,
+   "anomaly": 0.7232893855936423,
+   "is_event": true,
+   "p_cont": 0.45634907593093205,
+   "signal": "Unclear",
+   "reasons": [
+    {
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
+    },
+    {
+     "text": "S&P 500 -1.1% on the day",
+     "pushes": "reversal"
+    },
+    {
+     "text": "Intraday range 1.7x usual",
+     "pushes": "reversal"
+    }
+   ],
+   "next_earnings": "2027-02-04",
+   "news": [
+    {
+     "title": "Stock Market Today, Dec. 15: Pfizer Falls After Issuing 2027 Guidance Below Wall Street Estimates",
+     "publisher": "Motley Fool",
+     "date": "2026-12-15",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-pfizer-falls-after-issuing-2027-guidance-below-wall-street-estimates/"
+    },
+    {
+     "title": "Bristol Myers Squibb (BMY) Suffers a Larger Drop Than the General Market: Key Insights",
+     "publisher": "Zacks",
+     "date": "2026-12-15",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bristol-myers-squibb-bmy-suffers-214505269.html"
+    },
+    {
+     "title": "Pfizer stock drops nearly 5% on 2027 warning, dragging healthcare sector down",
+     "publisher": "Yahoo Finance",
+     "date": "2026-12-15",
+     "url": "https://finance.yahoo.com/markets/stocks/article/pfizer-stock-drops-nearly-5-on-2027-warning-dragging-healthcare-sector-down-212122335.html"
+    }
+   ]
+  },
+  {
+   "ticker": "PFG",
+   "name": "Principal Financial Group",
+   "sector": "Financials",
+   "ret": 0.04997772632125819,
+   "sec_ret": -0.011968357750743341,
+   "z": 4.24629975957906,
+   "rel_vol": 4.056600074848966,
+   "earnings": 0,
+   "surprise": null,
+   "anomaly": 0.6528334126219077,
    "is_event": false,
-   "p_cont": 0.5079468924197599,
+   "p_cont": 0.535655953615191,
    "signal": "Unclear",
    "reasons": [
     {
@@ -21,99 +71,249 @@
      "pushes": "continuation"
     },
     {
-     "text": "Volume 1.1x its 20-day average",
-     "pushes": "reversal"
-    },
-    {
      "text": "No EPS surprise data",
      "pushes": "reversal"
+    },
+    {
+     "text": "S&P 500 -1.1% on the day",
+     "pushes": "continuation"
     }
    ],
-   "next_earnings": "2027-02-02",
+   "next_earnings": "2027-02-08",
    "news": [
     {
-     "title": "Pfizer stock falls slightly as 2027 profit guidance misses expectations",
-     "publisher": "Yahoo Finance Video",
-     "date": "2026-12-15",
-     "url": "https://finance.yahoo.com/video/pfizer-stock-falls-slightly-as-2027-profit-guidance-misses-expectations-150519294.html"
+     "title": "\u2018Fertile Ground for Bad Actors,\u2019 Says Analyst as MetLife Joins Growing List of Insurers Hit by Cyberattacks",
+     "publisher": "Benzinga",
+     "date": "2026-12-16",
+     "url": "https://finance.yahoo.com/technology/ai/articles/fertile-ground-bad-actors-says-050016420.html"
     },
     {
-     "title": "Why Pfizer Stock Dropped Today",
-     "publisher": "Motley Fool",
+     "title": "401(K) Outage Over: What to Know as Principal Financial Restores Retirement Account Access and What Comes Next",
+     "publisher": "Barchart",
      "date": "2026-12-15",
-     "url": "https://www.fool.com/investing/2026/12/15/why-pfizer-stock-dropped-today/"
+     "url": "https://www.barchart.com/story/news/9300128/401-k-outage-over-what-to-know-as-principal-financial-restores-retirement-account-access-and-what-comes-next"
     },
     {
-     "title": "Will Earlier Line Myeloma Win Change Pfizer Stock Narrative",
-     "publisher": "Simply Wall St.",
+     "title": "Principal Financial 401(k) Accounts Are Back Online \u2014 3 Steps Savers Should Take Today",
+     "publisher": "Kiplinger",
      "date": "2026-12-15",
-     "url": "https://finance.yahoo.com/healthcare/articles/earlier-line-myeloma-win-change-151210986.html"
+     "url": "https://www.kiplinger.com/retirement/401ks/locked-out-of-your-principal-financial-401-k-account-why-systems-are-still-down-and-how-to-stay-safe"
     }
    ]
   },
   {
-   "ticker": "EXR",
-   "name": "Extra Space Storage",
-   "sector": "Real Estate",
-   "ret": -0.013531728982871583,
-   "sec_ret": 0.004478633227466888,
-   "z": -2.2172538255836556,
-   "rel_vol": 0.19478795933042664,
+   "ticker": "AFL",
+   "name": "Aflac",
+   "sector": "Financials",
+   "ret": -0.04135688616914557,
+   "sec_ret": -0.011968357750743341,
+   "z": -3.6389562875157297,
+   "rel_vol": 2.0055737320014906,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.6232576827410466,
+   "anomaly": 0.6468155926355272,
    "is_event": false,
-   "p_cont": 0.4299418030286263,
-   "signal": "Reversal",
+   "p_cont": 0.5233115106262682,
+   "signal": "Unclear",
    "reasons": [
     {
      "text": "Very unusual day overall (price, volume and range together)",
      "pushes": "continuation"
     },
     {
-     "text": "Sector +0.4% on the day",
+     "text": "S&P 500 -1.1% on the day",
      "pushes": "reversal"
     },
     {
-     "text": "Volume 0.2x its 20-day average",
-     "pushes": "reversal"
+     "text": "Most of the move came at the open",
+     "pushes": "continuation"
     }
    ],
-   "next_earnings": "2027-02-18",
+   "next_earnings": "2027-02-03",
    "news": [
     {
-     "title": "Is Extra Space Storage Stock Outperforming the Dow?",
-     "publisher": "Barchart",
+     "title": "Company News for Dec 15, 2026",
+     "publisher": "Zacks",
      "date": "2026-12-15",
-     "url": "https://www.barchart.com/story/news/9283086/is-extra-space-storage-stock-outperforming-the-dow"
+     "url": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-15-2026-133400011.html"
     },
     {
-     "title": "Holding These 3 Self-Storage REITs Outside a Roth IRA Could Cost You Nearly $5,000 a Year",
-     "publisher": "24/7 Wall St.",
-     "date": "2026-12-14",
-     "url": "https://247wallst.com/investing/2026/12/14/holding-these-3-self-storage-reits-outside-a-roth-ira-could-cost-you-nearly-5000-a-year/"
+     "title": "Has Acadian Asset Management Inc. (AAMI) Outpaced Other Finance Stocks This Year?",
+     "publisher": "Zacks",
+     "date": "2026-12-11",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/acadian-asset-management-inc-aami-134004163.html"
     },
     {
-     "title": "Your Old Couch and Spare Boxes Pay Rent in These Storage Units: $90,000 Across These 3 Self Storage REITs Pays More Than $3,600 a Year",
-     "publisher": "24/7 Wall St.",
-     "date": "2026-12-10",
-     "url": "https://247wallst.com/investing/2026/12/10/your-old-couch-and-spare-boxes-pay-rent-in-these-storage-units-90000-across-these-3-self-storage-reits-pays-more-than-3600-a-year/"
+     "title": "How Many Shares of Aflac, Unum or MetLife Pay $1,000 a Month in Dividends?",
+     "publisher": "TIKR",
+     "date": "2026-12-11",
+     "url": "https://www.tikr.com/blog/how-many-shares-of-aflac-unum-or-metlife-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261210-8cv78cpq"
     }
    ]
   },
   {
-   "ticker": "ORLY",
-   "name": "O'Reilly Automotive",
-   "sector": "Consumer Discretionary",
-   "ret": -0.03301101678789009,
-   "sec_ret": -0.003292014661815168,
-   "z": -2.3188393376877405,
-   "rel_vol": 0.20094626388635803,
+   "ticker": "INCY",
+   "name": "Incyte",
+   "sector": "Health Care",
+   "ret": 0.05901524399860891,
+   "sec_ret": -0.005906679916004354,
+   "z": 4.763327098715131,
+   "rel_vol": 1.4649889615982419,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.6211816771853371,
+   "anomaly": 0.6095916119864537,
    "is_event": false,
-   "p_cont": 0.5572930295625945,
+   "p_cont": 0.45229927511699586,
+   "signal": "Unclear",
+   "reasons": [
+    {
+     "text": "Sector -0.6% on the day",
+     "pushes": "reversal"
+    },
+    {
+     "text": "Very unusual day overall (price, volume and range together)",
+     "pushes": "continuation"
+    },
+    {
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
+    }
+   ],
+   "next_earnings": "2027-02-09",
+   "news": [
+    {
+     "title": "Did Phase 1 Blood Cancer Data Just Shift Incyte (INCY) Investment Narrative?",
+     "publisher": "Simply Wall St.",
+     "date": "2026-12-16",
+     "url": "https://finance.yahoo.com/healthcare/articles/did-phase-1-blood-cancer-031305514.html"
+    },
+    {
+     "title": "Incyte (INCY) Stock Gets Fair Value Bump After Pipeline Progress And Analyst Target Changes",
+     "publisher": "Simply Wall St.",
+     "date": "2026-12-16",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/incyte-incy-stock-gets-fair-020657603.html"
+    },
+    {
+     "title": "Incyte (INCY) Could Be 13% Undervalued As INCA033989 Data Lifts Pipeline Hopes",
+     "publisher": "Simply Wall St.",
+     "date": "2026-12-16",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/incyte-incy-could-13-undervalued-011115658.html"
+    }
+   ]
+  },
+  {
+   "ticker": "PEP",
+   "name": "PepsiCo",
+   "sector": "Consumer Staples",
+   "ret": 0.036127463564900486,
+   "sec_ret": -0.002576117055149374,
+   "z": 4.617331114782839,
+   "rel_vol": 1.5787624607749298,
+   "earnings": 0,
+   "surprise": null,
+   "anomaly": 0.6059211803531872,
+   "is_event": false,
+   "p_cont": 0.5055290068681754,
+   "signal": "Unclear",
+   "reasons": [
+    {
+     "text": "Very unusual day overall (price, volume and range together)",
+     "pushes": "continuation"
+    },
+    {
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
+    },
+    {
+     "text": "Volume 1.6x its 20-day average",
+     "pushes": "reversal"
+    }
+   ],
+   "next_earnings": "2027-02-10",
+   "news": [
+    {
+     "title": "A Rocket Maker, a Conglomerate, and a Snack Giant: The Best 3 Stocks to Buy for 2027 Outside of Tech",
+     "publisher": "Motley Fool",
+     "date": "2026-12-16",
+     "url": "https://www.fool.com/investing/2026/12/15/a-rocket-maker-a-conglomerate-and-a-snack-giant-the-best-3-stocks-to-buy-for-2027-outside-of-tech/"
+    },
+    {
+     "title": "PepsiCo shifts North American spending toward marketing to revive sales volumes",
+     "publisher": "Proactive",
+     "date": "2026-12-15",
+     "url": "https://www.proactiveinvestors.com/companies/news/1103621/pepsico-shifts-north-american-spending-toward-marketing-to-revive-sales-volumes-1103621.html"
+    },
+    {
+     "title": "A Retired Couple Wants Income That Keeps Up With Prices. Here\u2019s What $500,000 Split Between TIPS and Dividend Stocks Pays a Month",
+     "publisher": "24/7 Wall St.",
+     "date": "2026-12-15",
+     "url": "https://247wallst.com/personal-finance/2026/12/15/a-retired-couple-wants-income-that-keeps-up-with-prices-heres-what-500000-split-between-tips-and-dividend-stocks-pays-a-month/"
+    }
+   ]
+  },
+  {
+   "ticker": "PCG",
+   "name": "PG&E Corporation",
+   "sector": "Utilities",
+   "ret": 0.06181016505933834,
+   "sec_ret": 0.00813202921359113,
+   "z": 3.5735412906039983,
+   "rel_vol": 1.615881521058721,
+   "earnings": 0,
+   "surprise": null,
+   "anomaly": 0.5777447541169766,
+   "is_event": false,
+   "p_cont": 0.507206973148413,
+   "signal": "Unclear",
+   "reasons": [
+    {
+     "text": "Very unusual day overall (price, volume and range together)",
+     "pushes": "continuation"
+    },
+    {
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
+    },
+    {
+     "text": "Sector effect (Utilities)",
+     "pushes": "reversal"
+    }
+   ],
+   "next_earnings": "2027-02-11",
+   "news": [
+    {
+     "title": "Undergrounding Record Could Be A Game Changer For PG&E (PCG)",
+     "publisher": "Simply Wall St.",
+     "date": "2026-12-16",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/undergrounding-record-could-game-changer-080917395.html"
+    },
+    {
+     "title": "PG&E Buries Record 400 Miles of Power Lines to Cut Wildfire Risk",
+     "publisher": "Oilprice.com",
+     "date": "2026-12-16",
+     "url": "https://finance.yahoo.com/energy/articles/pg-e-buries-record-400-042000514.html"
+    },
+    {
+     "title": "PG&E Stock Had Its Best Day In A Year. Does It Matter?",
+     "publisher": "Trefis",
+     "date": "2026-12-15",
+     "url": "https://www.trefis.com/stock/pcg/articles/635006/what-moved-pg-e-pcg-stock/2026-12-15"
+    }
+   ]
+  },
+  {
+   "ticker": "BA",
+   "name": "Boeing",
+   "sector": "Industrials",
+   "ret": -0.05441919818578178,
+   "sec_ret": -0.008438848487212325,
+   "z": -2.265749712278586,
+   "rel_vol": 2.730638421266772,
+   "earnings": 0,
+   "surprise": null,
+   "anomaly": 0.5693312333964016,
+   "is_event": false,
+   "p_cont": 0.5725982973142579,
    "signal": "Continuation",
    "reasons": [
     {
@@ -125,245 +325,145 @@
      "pushes": "continuation"
     },
     {
-     "text": "Volume 0.2x its 20-day average",
+     "text": "No EPS surprise data",
      "pushes": "reversal"
     }
    ],
-   "next_earnings": "2027-02-10",
+   "next_earnings": "2027-01-26",
    "news": [
     {
-     "title": "3 Auto Parts Stocks for 2027 as Drivers Keep Old Vehicles on the Road",
-     "publisher": "Zacks",
-     "date": "2026-12-14",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/3-auto-parts-stocks-2027-145500724.html"
+     "title": "Boeing Layoffs Hit Puget Sound: 835 Jobs to Go Next Month, Weeks After Report of 2,500 Planned Cuts",
+     "publisher": "Benzinga",
+     "date": "2026-12-16",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-layoffs-hit-puget-sound-073416901.html"
     },
     {
-     "title": "Genuine Parts Targets Debt Reduction, 4%\u20136% Growth After Motion Spinoff",
-     "publisher": "MarketBeat",
-     "date": "2026-12-13",
-     "url": "https://www.marketbeat.com/instant-alerts/event-genuine-parts-targets-debt-reduction-46-growth-after-motion-spinoff-2026-12-13/?utm_source=yahoofinance&utm_medium=yahoofinance"
-    },
-    {
-     "title": "Genuine Parts\u2019 Motion Targets $10.9 Billion in Sales by 2029 Ahead of Separation",
-     "publisher": "MarketBeat",
-     "date": "2026-12-13",
-     "url": "https://www.marketbeat.com/instant-alerts/event-genuine-parts-motion-targets-109-billion-in-sales-by-2029-ahead-of-separation-2026-12-13/?utm_source=yahoofinance&utm_medium=yahoofinance"
-    }
-   ]
-  },
-  {
-   "ticker": "REG",
-   "name": "Regency Centers",
-   "sector": "Real Estate",
-   "ret": -0.009706136664074494,
-   "sec_ret": 0.004478633227466888,
-   "z": -1.8099593431946313,
-   "rel_vol": 0.06336704861174164,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.6179362947290397,
-   "is_event": false,
-   "p_cont": 0.4403882765684315,
-   "signal": "Reversal",
-   "reasons": [
-    {
-     "text": "Very unusual day overall (price, volume and range together)",
-     "pushes": "continuation"
-    },
-    {
-     "text": "Sector +0.4% on the day",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Volume 0.1x its 20-day average",
-     "pushes": "reversal"
-    }
-   ],
-   "next_earnings": "2027-02-04",
-   "news": [
-    {
-     "title": "Principal\u2019s 401(k) customers can finally log in again, 12 days into an outage that hit at least five Fortune 500 companies",
-     "publisher": "Fortune",
+     "title": "Heico Earnings Didn\u2019t Calm Investors Worried About \u2018Peak Aftermarket\u2019",
+     "publisher": "Barrons.com",
      "date": "2026-12-15",
-     "url": "https://finance.yahoo.com/markets/options/articles/principal-401-k-customers-finally-010313921.html"
+     "url": "https://www.barrons.com/articles/heico-earnings-stock-price-a603294c?siteid=yhoof2&yptr=yahoo"
     },
     {
-     "title": "Everything You Need to Know as the Major Principal Financial 401(K) Outage Stretches Into 12th Day",
-     "publisher": "Barchart",
-     "date": "2026-12-14",
-     "url": "https://www.barchart.com/story/news/9280559/everything-you-need-to-know-as-the-major-principal-financial-401-k-outage-stretches-into-12th-day"
-    },
-    {
-     "title": "These 3 Shopping Center REITs Could Save Roth IRA Investors $7,374 a Year in Taxes",
-     "publisher": "24/7 Wall St.",
-     "date": "2026-12-08",
-     "url": "https://247wallst.com/investing/2026/12/08/these-3-shopping-center-reits-could-save-roth-ira-investors-7374-a-year-in-taxes/"
+     "title": "Boeing (BA) Is Having Its Best Delivery Year Since 2018. So Why the Sell-Off?",
+     "publisher": "Insider Monkey",
+     "date": "2026-12-15",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-ba-having-best-delivery-211844070.html"
     }
    ]
   },
   {
-   "ticker": "SPG",
-   "name": "Simon Property Group",
-   "sector": "Real Estate",
-   "ret": -0.012126063957122013,
-   "sec_ret": 0.004478633227466888,
-   "z": -2.436433538631534,
-   "rel_vol": 0.14734628177408127,
+   "ticker": "CMG",
+   "name": "Chipotle Mexican Grill",
+   "sector": "Consumer Discretionary",
+   "ret": -0.05798549842916656,
+   "sec_ret": 0.0013880772687522303,
+   "z": -2.289413614731236,
+   "rel_vol": 2.814089686477085,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.6154057423466027,
+   "anomaly": 0.5640380056407918,
    "is_event": false,
-   "p_cont": 0.42469913349133226,
-   "signal": "Reversal",
+   "p_cont": 0.5681102043392162,
+   "signal": "Continuation",
    "reasons": [
     {
      "text": "Very unusual day overall (price, volume and range together)",
      "pushes": "continuation"
     },
     {
-     "text": "Volume 0.1x its 20-day average",
-     "pushes": "reversal"
+     "text": "Move of -2.3 sigma vs its sector",
+     "pushes": "continuation"
     },
     {
-     "text": "Sector +0.4% on the day",
+     "text": "S&P 500 -1.1% on the day",
      "pushes": "reversal"
     }
    ],
-   "next_earnings": "2027-02-01",
+   "next_earnings": "2027-02-02",
    "news": [
     {
-     "title": "Jim Cramer Says a Line Outside Gucci Explains Why the Fed Is Raising Rates",
-     "publisher": "24/7 Wall St.",
-     "date": "2026-12-11",
-     "url": "https://247wallst.com/investing/2026/12/11/jim-cramer-says-a-line-outside-gucci-explains-why-the-fed-is-raising-rates/"
+     "title": "Chipotle\u2019s Nonstick-Grill Controversy Exposes a Deeper Problem in Its Efficiency Push",
+     "publisher": "Barrons.com",
+     "date": "2026-12-15",
+     "url": "https://www.barrons.com/articles/chipotle-stock-nonstock-grill-chicken-controversy-e0772748?siteid=yhoof2&yptr=yahoo"
     },
     {
-     "title": "Simon Property Group Sees Strong Retail Demand as New Lease Rates Jump 17%",
-     "publisher": "MarketBeat",
-     "date": "2026-12-10",
-     "url": "https://www.marketbeat.com/instant-alerts/event-simon-property-group-sees-strong-retail-demand-as-new-lease-rates-jump-17-2026-12-10/?utm_source=yahoofinance&utm_medium=yahoofinance"
+     "title": "Chipotle takes a hit as new grills raise troubling safety questions",
+     "publisher": "TheStreet",
+     "date": "2026-12-15",
+     "url": "https://www.thestreet.com/investing/stocks/cmg-chipotle-shares-drop-backlash-over-safety-ai-powered-nonstick-grills"
     },
     {
-     "title": "Texas Supreme Court Rules for Simon in Mall Shooting Case",
-     "publisher": "CRE Daily",
-     "date": "2026-12-08",
-     "url": "https://www.credaily.com/briefs/texas-supreme-court-rules-for-simon-in-mall-shooting-case/"
+     "title": "Chipotle Makes Major Financial Move After Stock Selloff",
+     "publisher": "GuruFocus.com",
+     "date": "2026-12-15",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/chipotle-makes-major-financial-move-162718259.html"
     }
    ]
   },
   {
-   "ticker": "PSA",
-   "name": "Public Storage",
-   "sector": "Real Estate",
-   "ret": -0.013799084999058575,
-   "sec_ret": 0.004478633227466888,
-   "z": -1.9788332887048377,
-   "rel_vol": 0.17405925925925925,
+   "ticker": "HBAN",
+   "name": "Huntington Bancshares",
+   "sector": "Financials",
+   "ret": 0.015031611963813862,
+   "sec_ret": -0.011968357750743341,
+   "z": 2.5445072984393353,
+   "rel_vol": 2.425728652710785,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.6029766416865071,
+   "anomaly": 0.560935006096973,
    "is_event": false,
-   "p_cont": 0.43150303310592614,
-   "signal": "Reversal",
+   "p_cont": 0.5758644030539373,
+   "signal": "Continuation",
    "reasons": [
     {
      "text": "Very unusual day overall (price, volume and range together)",
      "pushes": "continuation"
     },
     {
-     "text": "Sector +0.4% on the day",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Volume 0.2x its 20-day average",
-     "pushes": "reversal"
-    }
-   ],
-   "next_earnings": "2027-02-11",
-   "news": [
-    {
-     "title": "Holding These 3 Self-Storage REITs Outside a Roth IRA Could Cost You Nearly $5,000 a Year",
-     "publisher": "24/7 Wall St.",
-     "date": "2026-12-14",
-     "url": "https://247wallst.com/investing/2026/12/14/holding-these-3-self-storage-reits-outside-a-roth-ira-could-cost-you-nearly-5000-a-year/"
-    },
-    {
-     "title": "How Many Shares of Prologis or Public Storage Pay $1,000 a Month in Dividends?",
-     "publisher": "TIKR",
-     "date": "2026-12-12",
-     "url": "https://www.tikr.com/blog/how-many-shares-of-prologis-or-public-storage-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261212-gm9r333m"
-    },
-    {
-     "title": "Your Old Couch and Spare Boxes Pay Rent in These Storage Units: $90,000 Across These 3 Self Storage REITs Pays More Than $3,600 a Year",
-     "publisher": "24/7 Wall St.",
-     "date": "2026-12-10",
-     "url": "https://247wallst.com/investing/2026/12/10/your-old-couch-and-spare-boxes-pay-rent-in-these-storage-units-90000-across-these-3-self-storage-reits-pays-more-than-3600-a-year/"
-    }
-   ]
-  },
-  {
-   "ticker": "FRT",
-   "name": "Federal Realty Investment Trust",
-   "sector": "Real Estate",
-   "ret": -0.00899596061527097,
-   "sec_ret": 0.004478633227466888,
-   "z": -1.8810113254687133,
-   "rel_vol": 0.099891691749682,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.5977390843639452,
-   "is_event": false,
-   "p_cont": 0.4254931074309231,
-   "signal": "Reversal",
-   "reasons": [
-    {
-     "text": "Very unusual day overall (price, volume and range together)",
+     "text": "Move of +2.5 sigma vs its sector",
      "pushes": "continuation"
     },
     {
-     "text": "Sector +0.4% on the day",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Volume 0.1x its 20-day average",
+     "text": "No EPS surprise data",
      "pushes": "reversal"
     }
    ],
-   "next_earnings": "2027-02-11",
+   "next_earnings": "2027-01-21",
    "news": [
     {
-     "title": "Forget the 4% Rule: How This 3-Bucket Dividend System Generates $13,000/Month",
+     "title": "Want $25,000 In Passive Income? Invest About $293,000 In Each of These 2 Bank Stocks",
      "publisher": "24/7 Wall St.",
      "date": "2026-12-15",
-     "url": "https://247wallst.com/personal-finance/2026/12/15/forget-the-4-rule-how-this-3-bucket-dividend-system-generates-13000-month/"
+     "url": "https://247wallst.com/investing/2026/12/15/want-25000-in-passive-income-invest-about-293000-in-each-of-these-2-bank-stocks/"
     },
     {
-     "title": "3 Dividend Stocks to Buy Before 2026 Ends",
-     "publisher": "Motley Fool",
-     "date": "2026-12-12",
-     "url": "https://www.fool.com/investing/2026/12/12/3-dividend-stocks-to-buy-before-2026-ends/"
+     "title": "Cyber Concerns Magnify Huntington Bank\u2019s Worst Year Since 2009",
+     "publisher": "Barrons.com",
+     "date": "2026-12-15",
+     "url": "https://www.barrons.com/articles/huntington-banks-stockworst-year-53fa3a21?siteid=yhoof2&yptr=yahoo"
     },
     {
-     "title": "A Retired Nurse\u2019s $1,800 Pension and $2,100 Social Security Leave Her $1,500 Short Each Month. Here\u2019s the Dividend Portfolio That Closes the Gap",
-     "publisher": "24/7 Wall St.",
-     "date": "2026-12-10",
-     "url": "https://247wallst.com/personal-finance/2026/12/10/a-retired-nurses-1800-pension-and-2100-social-security-leave-her-1500-short-each-month-heres-the-dividend-portfolio-that-closes-the-gap/"
+     "title": "Wall Street's cybersecurity worries are spreading to Main Street: 'No room for complacency'",
+     "publisher": "Yahoo Finance",
+     "date": "2026-12-14",
+     "url": "https://finance.yahoo.com/markets/article/wall-streets-cybersecurity-worries-are-spreading-to-main-street-no-room-for-complacency-164150137.html"
     }
    ]
   },
   {
-   "ticker": "PODD",
-   "name": "Insulet Corporation",
+   "ticker": "GILD",
+   "name": "Gilead Sciences",
    "sector": "Health Care",
-   "ret": 0.02783439166810564,
-   "sec_ret": -0.010874367987606881,
-   "z": 1.8455969883065069,
-   "rel_vol": 0.16036663750327693,
+   "ret": -0.03976418685100458,
+   "sec_ret": -0.005906679916004354,
+   "z": -3.140722244930532,
+   "rel_vol": 1.3293479008803895,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.5939828215651362,
+   "anomaly": 0.5392510910308136,
    "is_event": false,
-   "p_cont": 0.5066956855639383,
+   "p_cont": 0.5034326204855748,
    "signal": "Unclear",
    "reasons": [
     {
@@ -371,7 +471,7 @@
      "pushes": "continuation"
     },
     {
-     "text": "Volume 0.2x its 20-day average",
+     "text": "S&P 500 -1.1% on the day",
      "pushes": "reversal"
     },
     {
@@ -379,125 +479,25 @@
      "pushes": "reversal"
     }
    ],
-   "next_earnings": "2027-02-17",
+   "next_earnings": "2027-02-09",
    "news": [
     {
-     "title": "Medpace Gains 28.3% in Six Months: What's Driving the Stock's Rally?",
+     "title": "Gilead, Merck Gain FDA, EMA Review for Once-Weekly HIV Pill",
      "publisher": "Zacks",
      "date": "2026-12-15",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/medpace-gains-28-3-six-133400095.html"
+     "url": "https://finance.yahoo.com/healthcare/articles/gilead-merck-gain-fda-ema-150800805.html"
     },
     {
-     "title": "Is Labcorp Stock Worth Keeping in Your Portfolio Now?",
+     "title": "GILD's Anito-Cel Delivers Durable Responses Ahead of FDA Decision",
      "publisher": "Zacks",
-     "date": "2026-12-15",
-     "url": "https://finance.yahoo.com/healthcare/articles/labcorp-stock-worth-keeping-portfolio-133100181.html"
-    },
-    {
-     "title": "J&J\u2019s Tim Schmid to step down as chair of medtech",
-     "publisher": "MedTech Dive",
      "date": "2026-12-14",
-     "url": "https://www.medtechdive.com/news/jjs-tim-schmid-to-step-down-as-chair-of-medtech/877296/"
-    }
-   ]
-  },
-  {
-   "ticker": "KIM",
-   "name": "Kimco Realty",
-   "sector": "Real Estate",
-   "ret": -0.010056315119151726,
-   "sec_ret": 0.004478633227466888,
-   "z": -1.85596466670938,
-   "rel_vol": 0.09660764953443358,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.5926725539292395,
-   "is_event": false,
-   "p_cont": 0.4249203715986809,
-   "signal": "Reversal",
-   "reasons": [
-    {
-     "text": "Very unusual day overall (price, volume and range together)",
-     "pushes": "continuation"
+     "url": "https://finance.yahoo.com/healthcare/articles/gilds-anito-cel-delivers-durable-175700552.html"
     },
     {
-     "text": "Sector +0.4% on the day",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Volume 0.1x its 20-day average",
-     "pushes": "reversal"
-    }
-   ],
-   "next_earnings": "2027-02-05",
-   "news": [
-    {
-     "title": "The Net Lease REITs Built to Pay You Through a Downturn",
-     "publisher": "24/7 Wall St.",
-     "date": "2026-12-11",
-     "url": "https://247wallst.com/investing/2026/12/11/the-net-lease-reits-built-to-pay-you-through-a-downturn/"
-    },
-    {
-     "title": "A 67-Year-Old With $750,000 in Kimco Realty, Clorox and Camden Property Trust Collects $2,742 a Month in Dividends. How Safe Is Each Check?",
-     "publisher": "TIKR",
-     "date": "2026-12-08",
-     "url": "https://www.tikr.com/blog/a-67-year-old-with-750000-in-kimco-realty-clorox-and-camden-property-trust-collects-2741-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261208-4gxjxm84"
-    },
-    {
-     "title": "These 3 Shopping Center REITs Could Save Roth IRA Investors $7,374 a Year in Taxes",
-     "publisher": "24/7 Wall St.",
-     "date": "2026-12-08",
-     "url": "https://247wallst.com/investing/2026/12/08/these-3-shopping-center-reits-could-save-roth-ira-investors-7374-a-year-in-taxes/"
-    }
-   ]
-  },
-  {
-   "ticker": "EQIX",
-   "name": "Equinix",
-   "sector": "Real Estate",
-   "ret": 0.035255455551655324,
-   "sec_ret": 0.004478633227466888,
-   "z": 1.735001514113721,
-   "rel_vol": 0.1722629101232616,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.5924492180633649,
-   "is_event": false,
-   "p_cont": 0.5443036214570762,
-   "signal": "Unclear",
-   "reasons": [
-    {
-     "text": "Very unusual day overall (price, volume and range together)",
-     "pushes": "continuation"
-    },
-    {
-     "text": "Volume 0.2x its 20-day average",
-     "pushes": "reversal"
-    },
-    {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
-    }
-   ],
-   "next_earnings": "2027-02-10",
-   "news": [
-    {
-     "title": "Digital Realty Trust Sees Double-Digit FFO Growth Beyond 2027 as Data Center Demand Surges",
-     "publisher": "MarketBeat",
-     "date": "2026-12-13",
-     "url": "https://www.marketbeat.com/instant-alerts/event-digital-realty-trust-sees-double-digit-ffo-growth-beyond-2027-as-data-center-demand-surges-2026-12-13/?utm_source=yahoofinance&utm_medium=yahoofinance"
-    },
-    {
-     "title": "OpenAI partner aims to buck data centre slump with first UK site",
-     "publisher": "The Telegraph",
-     "date": "2026-12-13",
-     "url": "https://www.telegraph.co.uk/business/2026/12/13/openai-partner-aims-to-buck-data-centre-slump-with-first-uk/"
-    },
-    {
-     "title": "OpenAI partner aims to buck data centre slump with first UK site",
-     "publisher": "The Telegraph",
-     "date": "2026-12-13",
-     "url": "https://uk.finance.yahoo.com/news/openai-partner-aims-buck-data-063000589.html"
+     "title": "ASH \u201826: Carvykti\u2019s edge, Disc\u2019s second act and a Jakafi successor",
+     "publisher": "BioPharma Dive",
+     "date": "2026-12-14",
+     "url": "https://www.biopharmadive.com/news/ash-2026-results-gilead-disc-incyte-myeloma-myelofibrosis/877171/"
     }
    ]
   }
