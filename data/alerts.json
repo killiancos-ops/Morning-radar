@@ -7,17 +7,17 @@
    "sector": "Information Technology",
    "ret": 0.20988388778225486,
    "sec_ret": 0.029868376882452807,
-   "z": 7.8162192244662325,
+   "z": 7.816219172140868,
    "rel_vol": 4.006059054446151,
    "earnings": 1,
    "surprise": null,
    "anomaly": 0.7840387802850441,
    "is_event": true,
-   "p_cont": 0.41843301299955465,
+   "p_cont": 0.42343860722727544,
    "signal": "Reversal",
    "reasons": [
     {
-     "text": "S&P 500 +1.1% on the day",
+     "text": "Sector +3.0% on the day",
      "pushes": "reversal"
     },
     {
@@ -25,29 +25,29 @@
      "pushes": "reversal"
     },
     {
-     "text": "Sector +3.0% on the day",
+     "text": "S&P 500 +1.1% on the day",
      "pushes": "reversal"
     }
    ],
    "next_earnings": null,
    "news": [
     {
-     "title": "Can The Santa Claus Rally Survive AI Spending Fears? Dan Niles Points To Micron As The Next Test",
-     "publisher": "Stocktwits",
+     "title": "NVIDIA Executive Sees Robotics Training Budgets Rising as Much as 10-Fold in a Year",
+     "publisher": "MarketBeat",
      "date": "2026-12-17",
-     "url": "https://stocktwits.com/news-articles/markets/equity/dan-niles-santa-claus-rally-micron-earnings-orcl-jabil-ai-spending-2027-outlook/cNdcGBFRacJ"
+     "url": "https://www.marketbeat.com/instant-alerts/event-nvidia-executive-sees-robotics-training-budgets-rising-as-much-as-10-fold-in-a-year-2026-12-17/?utm_source=yahoofinance&utm_medium=yahoofinance"
     },
     {
-     "title": "JBL Stock Heads For Best Week Since March 2020: What\u2019s Driving Goldman Sachs\u2019s Bullish Call Despite Price Target Cut?",
-     "publisher": "Stocktwits",
+     "title": "Jabil Stock Soars 21% in Its Best Day Since 2009",
+     "publisher": "24/7 Wall St.",
      "date": "2026-12-17",
-     "url": "https://stocktwits.com/news-articles/markets/equity/jbl-stock-jabil-goldman-sachs-bullish-q1-earnings-price-target/cNdT6rWRac7"
+     "url": "https://247wallst.com/investing/2026/12/17/jabil-stock-soars-21-in-its-best-day-since-2009/"
     },
     {
-     "title": "Why GE Vernova Powered Higher Today, And Why The AI Infrastructure Market Remains in Growth Mode",
-     "publisher": "Motley Fool",
-     "date": "2026-12-16",
-     "url": "https://www.fool.com/investing/2026/12/16/why-ge-vernova-powered-higher-today-and-why-the-ai-infrastructure-market-remains-in-growth-mode/"
+     "title": "From AI Ambition to Earnings Acceleration: Is Wall Street Underpricing Jabil?",
+     "publisher": "MarketBeat",
+     "date": "2026-12-17",
+     "url": "https://www.marketbeat.com/articles/from-ai-ambition-to-earnings-acceleration-is-wall-street-underpricing-jabil/?utm_source=yahoofinance&utm_medium=yahoofinance"
     }
    ]
   },
@@ -57,13 +57,13 @@
    "sector": "Industrials",
    "ret": 0.020401798365159207,
    "sec_ret": 0.005842029408370308,
-   "z": 1.5031609369413146,
+   "z": 1.5031609369413235,
    "rel_vol": 2.465987379146645,
    "earnings": 1,
    "surprise": null,
-   "anomaly": 0.6261528997771804,
+   "anomaly": 0.6256433761132416,
    "is_event": false,
-   "p_cont": 0.2951814434724864,
+   "p_cont": 0.3797001091801956,
    "signal": "Reversal",
    "reasons": [
     {
@@ -71,7 +71,7 @@
      "pushes": "reversal"
     },
     {
-     "text": "Very unusual day overall (price, volume and range together)",
+     "text": "S&P 500 +1.1% on the day",
      "pushes": "reversal"
     },
     {
@@ -82,22 +82,22 @@
    "next_earnings": null,
    "news": [
     {
-     "title": "What Is Nordson (NDSN) Signaling With Record Results And Its Latest Acquisition?",
+     "title": "Company News for Dec 17, 2026",
+     "publisher": "Zacks",
+     "date": "2026-12-17",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-17-2026-130500485.html"
+    },
+    {
+     "title": "Nordson (NDSN) Stock Looks Fairly Priced After A 38% Run",
      "publisher": "Simply Wall St.",
      "date": "2026-12-17",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nordson-ndsn-signaling-record-results-011627288.html"
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nordson-ndsn-stock-looks-fairly-090750331.html"
     },
     {
-     "title": "Nordson earnings analysis: questions answered and next catalysts",
-     "publisher": "Investing.com",
-     "date": "2026-12-16",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nordson-earnings-analysis-questions-answered-210019133.html"
-    },
-    {
-     "title": "Nordson (NDSN) Q4 2026 Earnings Call Transcript",
+     "title": "3 Things Investors Should Know About Nordson's Q4",
      "publisher": "Motley Fool",
-     "date": "2026-12-16",
-     "url": "https://www.fool.com/earnings/call-transcripts/2026/12/16/nordson-ndsn-q4-2026-earnings-call-transcript/"
+     "date": "2026-12-17",
+     "url": "https://www.fool.com/earnings/takeaways/2026/12/17/nordson-3-key-takeaways-for-long-term-investors/"
     }
    ]
   },
@@ -107,13 +107,13 @@
    "sector": "Health Care",
    "ret": -0.040992859959867456,
    "sec_ret": 0.002558399851064319,
-   "z": -4.512020897863767,
-   "rel_vol": 1.832491135299423,
+   "z": -4.51202182028064,
+   "rel_vol": 1.8424751385376053,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.6243914992512998,
+   "anomaly": 0.6242440510438821,
    "is_event": false,
-   "p_cont": 0.5059590300357083,
+   "p_cont": 0.5389222316511196,
    "signal": "Unclear",
    "reasons": [
     {
@@ -121,33 +121,33 @@
      "pushes": "reversal"
     },
     {
-     "text": "S&P 500 +1.1% on the day",
+     "text": "Very unusual day overall (price, volume and range together)",
      "pushes": "continuation"
     },
     {
-     "text": "Most of the move came at the open",
+     "text": "S&P 500 +1.1% on the day",
      "pushes": "continuation"
     }
    ],
    "next_earnings": "2027-02-02",
    "news": [
     {
-     "title": "Eli Lilly's Latest Clinical Win Is Surprisingly Good News for Pfizer",
-     "publisher": "Motley Fool",
-     "date": "2026-12-16",
-     "url": "https://www.fool.com/investing/2026/12/16/eli-lilly-s-latest-clinical-win-is-surprisingly-good-news-for-pfizer/"
+     "title": "Pfizer Stock Dropped Nearly 5% as 2027 Outlook Exposed a $5 Billion Patent Problem. Here's What ChatGPT Thinks",
+     "publisher": "Benzinga",
+     "date": "2026-12-18",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/pfizer-stock-dropped-nearly-5-000005613.html"
     },
     {
-     "title": "Why Pfizer Stock Keeps Dropping",
-     "publisher": "Motley Fool",
-     "date": "2026-12-16",
-     "url": "https://www.fool.com/investing/2026/12/16/why-pfizer-stock-keeps-dropping/"
+     "title": "Iambic Therapeutics Soars 30% on AI-Designed Cancer Drug Filing: CEO Sees a \u201cHoly Grail\u201d Profile",
+     "publisher": "TIKR",
+     "date": "2026-12-17",
+     "url": "https://www.tikr.com/blog/iambic-therapeutics-soars-30-on-ai-designed-cancer-drug-filing-ceo-sees-a-holy-grail-profile?ref=yahoofinance&tlnk=yf-261217-8wm5jm5r"
     },
     {
-     "title": "Pfizer faces margin pressure as key drugs lose exclusivity, UBS says",
-     "publisher": "Proactive",
-     "date": "2026-12-16",
-     "url": "https://www.proactiveinvestors.com/companies/news/1103698/pfizer-faces-margin-pressure-as-key-drugs-lose-exclusivity-ubs-says-1103698.html"
+     "title": "Eli Lilly vs. Pfizer: Which Pharma Giant Is Seeing the Better Revenue Trend?",
+     "publisher": "Motley Fool",
+     "date": "2026-12-17",
+     "url": "https://www.fool.com/coverage/charts/2026/12/17/eli-lilly-vs-pfizer-which-pharma-giant-is-seeing-the-better-revenue-trend/"
     }
    ]
   },
@@ -157,30 +157,36 @@
    "sector": "Health Care",
    "ret": 0.05399373778746508,
    "sec_ret": 0.002558399851064319,
-   "z": 3.4247042233744582,
+   "z": 3.4247042978188267,
    "rel_vol": 1.281195667433397,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.5783877942772349,
+   "anomaly": 0.577870995091526,
    "is_event": false,
-   "p_cont": 0.4670829294080542,
+   "p_cont": 0.47047293172837223,
    "signal": "Unclear",
    "reasons": [
-    {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
-    },
     {
      "text": "S&P 500 +1.1% on the day",
      "pushes": "reversal"
     },
     {
-     "text": "Intraday range 2.8x usual",
+     "text": "Very unusual day overall (price, volume and range together)",
+     "pushes": "continuation"
+    },
+    {
+     "text": "No EPS surprise data",
      "pushes": "reversal"
     }
    ],
    "next_earnings": "2027-01-28",
    "news": [
+    {
+     "title": "Top Analyst Reports for Thermo Fisher, Linde & GE Vernova",
+     "publisher": "Zacks",
+     "date": "2026-12-17",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-thermo-fisher-203700899.html"
+    },
     {
      "title": "Thermo Fisher, Other Life Science Tools Companies' Recovery Gains Traction in 2026, BofA Securities Says",
      "publisher": "MT Newswires",
@@ -192,12 +198,6 @@
      "publisher": "Investing.com",
      "date": "2026-12-11",
      "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-top-tools-sector-194324138.html"
-    },
-    {
-     "title": "Magazine: Pharma\u2019s AI moment",
-     "publisher": "Pharmaceutical Technology",
-     "date": "2026-12-11",
-     "url": "https://www.pharmaceutical-technology.com/features/magazine-pharmas-ai-moment/"
     }
    ]
   },
@@ -207,21 +207,21 @@
    "sector": "Information Technology",
    "ret": 0.07519382137309893,
    "sec_ret": 0.029868376882452807,
-   "z": 2.4922967437082058,
+   "z": 2.4922967685349824,
    "rel_vol": 2.2796619693399487,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.5466155902010299,
+   "anomaly": 0.5464527382914286,
    "is_event": false,
-   "p_cont": 0.4178126022811405,
-   "signal": "Reversal",
+   "p_cont": 0.4515309744466265,
+   "signal": "Unclear",
    "reasons": [
     {
-     "text": "Sector +3.0% on the day",
+     "text": "S&P 500 +1.1% on the day",
      "pushes": "reversal"
     },
     {
-     "text": "S&P 500 +1.1% on the day",
+     "text": "Sector +3.0% on the day",
      "pushes": "reversal"
     },
     {
@@ -231,6 +231,12 @@
    ],
    "next_earnings": "2027-02-09",
    "news": [
+    {
+     "title": "Trimble (TRMB) Soars 7.5%: Is Further Upside Left in the Stock?",
+     "publisher": "Zacks",
+     "date": "2026-12-17",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/trimble-trmb-soars-7-5-103200194.html"
+    },
     {
      "title": "Trimble Is Selling Its Transportation Business for $2.2 Billion",
      "publisher": "24/7 Wall St.",
@@ -242,62 +248,6 @@
      "publisher": "MarketBeat",
      "date": "2026-12-16",
      "url": "https://www.marketbeat.com/instant-alerts/event-trimble-flags-90-million-revenue-shift-sees-efficiencies-cushioning-2027-profit-impact-2026-12-16/?utm_source=yahoofinance&utm_medium=yahoofinance"
-    },
-    {
-     "title": "Trimble Strikes $2.2 Billion in Asset Sales, Unveils $1.7 Billion Buyback",
-     "publisher": "MarketBeat",
-     "date": "2026-12-16",
-     "url": "https://www.marketbeat.com/instant-alerts/event-trimble-strikes-22-billion-in-asset-sales-unveils-17-billion-buyback-2026-12-16/?utm_source=yahoofinance&utm_medium=yahoofinance"
-    }
-   ]
-  },
-  {
-   "ticker": "GEV",
-   "name": "GE Vernova",
-   "sector": "Industrials",
-   "ret": 0.08625529128825438,
-   "sec_ret": 0.005842029408370308,
-   "z": 2.848122243929456,
-   "rel_vol": 1.0342393685829063,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.5422107966606539,
-   "is_event": false,
-   "p_cont": 0.46571126010466807,
-   "signal": "Unclear",
-   "reasons": [
-    {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Volume 1.0x its 20-day average",
-     "pushes": "reversal"
-    },
-    {
-     "text": "S&P 500 +1.1% on the day",
-     "pushes": "reversal"
-    }
-   ],
-   "next_earnings": "2027-01-27",
-   "news": [
-    {
-     "title": "Why GE Vernova Powered Higher Today, And Why The AI Infrastructure Market Remains in Growth Mode",
-     "publisher": "Motley Fool",
-     "date": "2026-12-16",
-     "url": "https://www.fool.com/investing/2026/12/16/why-ge-vernova-powered-higher-today-and-why-the-ai-infrastructure-market-remains-in-growth-mode/"
-    },
-    {
-     "title": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today\u2019s Market",
-     "publisher": "Barrons.com",
-     "date": "2026-12-16",
-     "url": "https://www.barrons.com/articles/stock-movers-399fd6c0?siteid=yhoof2&yptr=yahoo"
-    },
-    {
-     "title": "AI Infrastructure Stocks Power Up; GE Vernova, Bloom Energy Jump",
-     "publisher": "Investor's Business Daily",
-     "date": "2026-12-16",
-     "url": "https://www.investors.com/news/ai-infrastructure-stocks-power-up-ge-vernova-bloom-energy-caterpillar/?src=A00220&yptr=yahoo"
     }
    ]
   },
@@ -307,13 +257,13 @@
    "sector": "Industrials",
    "ret": -0.025160703548774643,
    "sec_ret": 0.005842029408370308,
-   "z": -1.583704823023437,
+   "z": -1.5837047477684136,
    "rel_vol": 2.411215972942011,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.5419189400819895,
+   "anomaly": 0.5431558372032901,
    "is_event": false,
-   "p_cont": 0.29410095177168005,
+   "p_cont": 0.3707721505982983,
    "signal": "Reversal",
    "reasons": [
     {
@@ -325,29 +275,79 @@
      "pushes": "reversal"
     },
     {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
+     "text": "S&P 500 +1.1% on the day",
+     "pushes": "continuation"
     }
    ],
    "next_earnings": "2027-01-26",
    "news": [
     {
-     "title": "General Dynamics Stock Sees Double Downgrade, Morgan Stanley Shifts Defense Views",
-     "publisher": "Investor's Business Daily",
-     "date": "2026-12-16",
-     "url": "https://www.investors.com/news/defense-stocks-morgan-stanley-rating-update-general-dynamics-boeing-lockheed-martin-northrop-grumman/?src=A00220&yptr=yahoo"
+     "title": "Can Kratos' New Production Award Expand Its Air Defense Role?",
+     "publisher": "Zacks",
+     "date": "2026-12-17",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/kratos-production-award-expand-air-153400274.html"
     },
     {
-     "title": "Northrop Grumman falls as $185B Sentinel program faces five-year delay",
-     "publisher": "Investing.com",
-     "date": "2026-12-16",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/northrop-grumman-falls-185b-sentinel-210655516.html"
+     "title": "Can Undersea Testing Systems Contract Support Leidos' Growth?",
+     "publisher": "Zacks",
+     "date": "2026-12-17",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/undersea-testing-systems-contract-support-140100877.html"
     },
     {
-     "title": "Cost of Sentinel Nuclear-Armed Missile Has More Than Doubled, Air Force Says",
-     "publisher": "The Wall Street Journal",
-     "date": "2026-12-16",
-     "url": "https://www.wsj.com/politics/national-security/cost-of-sentinel-nuclear-armed-missile-has-more-than-doubled-air-force-says-056f828b?siteid=yhoof2&yptr=yahoo"
+     "title": "Can Navy Ship Self-Defense Support Strengthen Lockheed Martin's Growth?",
+     "publisher": "Zacks",
+     "date": "2026-12-17",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/navy-ship-self-defense-support-135700724.html"
+    }
+   ]
+  },
+  {
+   "ticker": "GEV",
+   "name": "GE Vernova",
+   "sector": "Industrials",
+   "ret": 0.08625529128825438,
+   "sec_ret": 0.005842029408370308,
+   "z": 2.84812217283675,
+   "rel_vol": 1.0342393685829063,
+   "earnings": 0,
+   "surprise": null,
+   "anomaly": 0.541445388723523,
+   "is_event": false,
+   "p_cont": 0.48219121792390407,
+   "signal": "Unclear",
+   "reasons": [
+    {
+     "text": "Volume 1.0x its 20-day average",
+     "pushes": "reversal"
+    },
+    {
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
+    },
+    {
+     "text": "Very unusual day overall (price, volume and range together)",
+     "pushes": "continuation"
+    }
+   ],
+   "next_earnings": "2027-01-27",
+   "news": [
+    {
+     "title": "The Hidden Reason Dividend Hikes Lift Stocks, Seen in GE Vernova",
+     "publisher": "Barrons.com",
+     "date": "2026-12-17",
+     "url": "https://www.barrons.com/articles/ge-vernova-stock-dividend-hike-energy-d94fb811?siteid=yhoof2&yptr=yahoo"
+    },
+    {
+     "title": "Top Analyst Reports for Thermo Fisher, Linde & GE Vernova",
+     "publisher": "Zacks",
+     "date": "2026-12-17",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-thermo-fisher-203700899.html"
+    },
+    {
+     "title": "Why GE Vernova Stock Keeps Climbing",
+     "publisher": "Motley Fool",
+     "date": "2026-12-17",
+     "url": "https://www.fool.com/investing/2026/12/17/why-ge-vernova-stock-keeps-climbing/"
     }
    ]
   },
@@ -357,15 +357,19 @@
    "sector": "Consumer Discretionary",
    "ret": -0.060888575473149076,
    "sec_ret": -0.0029034121099953403,
-   "z": -3.041801347343457,
+   "z": -3.0418013410080524,
    "rel_vol": 1.6392824728092896,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.5235994779828452,
+   "anomaly": 0.5243862136706029,
    "is_event": false,
-   "p_cont": 0.4963483291177963,
+   "p_cont": 0.5401303732487794,
    "signal": "Unclear",
    "reasons": [
+    {
+     "text": "Very unusual day overall (price, volume and range together)",
+     "pushes": "continuation"
+    },
     {
      "text": "No EPS surprise data",
      "pushes": "reversal"
@@ -373,31 +377,27 @@
     {
      "text": "S&P 500 +1.1% on the day",
      "pushes": "continuation"
-    },
-    {
-     "text": "Sector -0.3% on the day",
-     "pushes": "continuation"
     }
    ],
    "next_earnings": "2027-01-27",
    "news": [
     {
-     "title": "Is Las Vegas Sands Stock Underperforming the Dow?",
-     "publisher": "Barchart",
-     "date": "2026-12-11",
-     "url": "https://www.barchart.com/story/news/9244193/is-las-vegas-sands-stock-underperforming-the-dow"
+     "title": "Las Vegas Sands Stock Sinks to Its Lowest Since April 2025 After a Citi Cut",
+     "publisher": "24/7 Wall St.",
+     "date": "2026-12-17",
+     "url": "https://247wallst.com/investing/2026/12/17/las-vegas-sands-stock-sinks-to-its-lowest-since-april-2025-after-a-citi-cut/"
     },
     {
-     "title": "Finally, some good news for Downtown Dallas",
-     "publisher": "The Real Deal",
-     "date": "2026-12-06",
-     "url": "https://finance.yahoo.com/real-estate/articles/finally-good-news-downtown-dallas-150000822.html"
+     "title": "What Matters Now For Las Vegas Sands Stock?",
+     "publisher": "Trefis",
+     "date": "2026-12-17",
+     "url": "https://www.trefis.com/stock/lvs/articles/635949/what-matters-now-for-las-vegas-sands-stock/2026-12-17"
     },
     {
-     "title": "Surprised By Las Vegas Sands' Slide? What Investors Missed",
+     "title": "US Stock Market Today: S&P 500 Futures Climb On Tech Rally And Firm Yields",
      "publisher": "Simply Wall St.",
-     "date": "2026-12-04",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/surprised-las-vegas-sands-slide-161031074.html"
+     "date": "2026-12-17",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131322124.html"
     }
    ]
   },
@@ -407,35 +407,35 @@
    "sector": "Consumer Staples",
    "ret": -0.035405371090287185,
    "sec_ret": -0.0020477850062696756,
-   "z": -2.4395555969884417,
+   "z": -2.4395554564605963,
    "rel_vol": 0.8229133997845562,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.5221227338869338,
+   "anomaly": 0.5213132064854576,
    "is_event": false,
-   "p_cont": 0.45593233326003024,
-   "signal": "Unclear",
+   "p_cont": 0.4438178363792328,
+   "signal": "Reversal",
    "reasons": [
     {
      "text": "Volume 0.8x its 20-day average",
      "pushes": "reversal"
     },
     {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
+     "text": "Very unusual day overall (price, volume and range together)",
+     "pushes": "continuation"
     },
     {
-     "text": "Move of -2.4 sigma vs its sector",
-     "pushes": "continuation"
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
     }
    ],
    "next_earnings": "2027-02-04",
    "news": [
     {
-     "title": "Shaq is designing new products for General Mills and Hershey",
-     "publisher": "Yahoo Finance Video",
-     "date": "2026-12-16",
-     "url": "https://finance.yahoo.com/video/shaq-is-designing-new-products-for-general-mills-and-hershey-151045844.html"
+     "title": "Hershey vs. Wendy's: Which Is the Better Dividend Stock to Own in 2027?",
+     "publisher": "Motley Fool",
+     "date": "2026-12-17",
+     "url": "https://www.fool.com/coverage/better-buy/2026/12/16/hershey-vs-wendy-s-which-is-the-better-dividend-stock-to-own-in-2027/"
     },
     {
      "title": "Procter & Gamble Stocks Move Lower Despite Piper Sandler Upgrade to Overweight",
@@ -457,30 +457,36 @@
    "sector": "Information Technology",
    "ret": 0.07204752791198898,
    "sec_ret": 0.029868376882452807,
-   "z": 2.0466291755258723,
+   "z": 2.046628664171854,
    "rel_vol": 0.914954968687677,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.5079439775638878,
+   "anomaly": 0.5078783405371146,
    "is_event": false,
-   "p_cont": 0.4467726993256705,
-   "signal": "Reversal",
+   "p_cont": 0.4796625893814916,
+   "signal": "Unclear",
    "reasons": [
     {
-     "text": "Move of +2.0 sigma vs its sector",
-     "pushes": "continuation"
+     "text": "Volume 0.9x its 20-day average",
+     "pushes": "reversal"
     },
     {
      "text": "No EPS surprise data",
      "pushes": "reversal"
     },
     {
-     "text": "Volume 0.9x its 20-day average",
-     "pushes": "reversal"
+     "text": "Move of +2.0 sigma vs its sector",
+     "pushes": "continuation"
     }
    ],
    "next_earnings": "2027-02-25",
    "news": [
+    {
+     "title": "Celanese's Deleveraging Prospects Supported by Pricing, Cost Savings, RBC Says",
+     "publisher": "MT Newswires",
+     "date": "2026-12-17",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/celanese-apos-deleveraging-prospects-supported-161136707.html"
+    },
     {
      "title": "The Zacks Analyst Blog Highlights FormFactor, Qnity, D-Wave and Quantinuum",
      "publisher": "Zacks",
@@ -492,12 +498,6 @@
      "publisher": "Zacks",
      "date": "2026-12-10",
      "url": "https://finance.yahoo.com/technology/ai/articles/2027-tech-catalysts-4-ai-190000623.html"
-    },
-    {
-     "title": "Billionaire Stanley Druckenmiller is Selling These 10 AI Stocks",
-     "publisher": "Insider Monkey",
-     "date": "2026-12-09",
-     "url": "https://finance.yahoo.com/technology/ai/articles/billionaire-stanley-druckenmiller-selling-10-191604185.html"
     }
    ]
   }
