@@ -1,69 +1,19 @@
 {
- "as_of": "2026-12-16",
+ "as_of": "2026-12-17",
  "alerts": [
   {
-   "ticker": "JBL",
-   "name": "Jabil",
-   "sector": "Information Technology",
-   "ret": 0.20988388778225486,
-   "sec_ret": 0.029868376882452807,
-   "z": 7.816219172140868,
-   "rel_vol": 4.006059054446151,
-   "earnings": 1,
+   "ticker": "MRNA",
+   "name": "Moderna",
+   "sector": "Health Care",
+   "ret": 0.09609202121429772,
+   "sec_ret": 0.00827949837919717,
+   "z": 1.5315253875132622,
+   "rel_vol": 4.375381048275353,
+   "earnings": 0,
    "surprise": null,
-   "anomaly": 0.7840387802850441,
-   "is_event": true,
-   "p_cont": 0.42343860722727544,
-   "signal": "Reversal",
-   "reasons": [
-    {
-     "text": "Sector +3.0% on the day",
-     "pushes": "reversal"
-    },
-    {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
-    },
-    {
-     "text": "S&P 500 +1.1% on the day",
-     "pushes": "reversal"
-    }
-   ],
-   "next_earnings": null,
-   "news": [
-    {
-     "title": "NVIDIA Executive Sees Robotics Training Budgets Rising as Much as 10-Fold in a Year",
-     "publisher": "MarketBeat",
-     "date": "2026-12-17",
-     "url": "https://www.marketbeat.com/instant-alerts/event-nvidia-executive-sees-robotics-training-budgets-rising-as-much-as-10-fold-in-a-year-2026-12-17/?utm_source=yahoofinance&utm_medium=yahoofinance"
-    },
-    {
-     "title": "Jabil Stock Soars 21% in Its Best Day Since 2009",
-     "publisher": "24/7 Wall St.",
-     "date": "2026-12-17",
-     "url": "https://247wallst.com/investing/2026/12/17/jabil-stock-soars-21-in-its-best-day-since-2009/"
-    },
-    {
-     "title": "From AI Ambition to Earnings Acceleration: Is Wall Street Underpricing Jabil?",
-     "publisher": "MarketBeat",
-     "date": "2026-12-17",
-     "url": "https://www.marketbeat.com/articles/from-ai-ambition-to-earnings-acceleration-is-wall-street-underpricing-jabil/?utm_source=yahoofinance&utm_medium=yahoofinance"
-    }
-   ]
-  },
-  {
-   "ticker": "NDSN",
-   "name": "Nordson Corporation",
-   "sector": "Industrials",
-   "ret": 0.020401798365159207,
-   "sec_ret": 0.005842029408370308,
-   "z": 1.5031609369413235,
-   "rel_vol": 2.465987379146645,
-   "earnings": 1,
-   "surprise": null,
-   "anomaly": 0.6256433761132416,
+   "anomaly": 0.6781327994149304,
    "is_event": false,
-   "p_cont": 0.3797001091801956,
+   "p_cont": 0.37881583563762233,
    "signal": "Reversal",
    "reasons": [
     {
@@ -71,16 +21,172 @@
      "pushes": "reversal"
     },
     {
-     "text": "S&P 500 +1.1% on the day",
-     "pushes": "reversal"
+     "text": "S&P 500 +3.3% on the day",
+     "pushes": "continuation"
     },
     {
      "text": "No EPS surprise data",
      "pushes": "reversal"
     }
    ],
+   "next_earnings": "2027-02-12",
+   "news": [
+    {
+     "title": "Moderna\u2019s Cancer Vaccine Must Be Built Patient by Patient. That\u2019s the Catch Behind Its Rally",
+     "publisher": "TIKR",
+     "date": "2026-12-18",
+     "url": "https://www.tikr.com/blog/modernas-cancer-vaccine-must-be-built-patient-by-patient-thats-the-catch-behind-its-rally?ref=yahoofinance&tlnk=yf-261218-7rg2q456"
+    },
+    {
+     "title": "How Phase 2 Bladder Cancer Results At Merck (MRK) Have Changed Its Investment Story",
+     "publisher": "Simply Wall St.",
+     "date": "2026-12-18",
+     "url": "https://finance.yahoo.com/healthcare/articles/phase-2-bladder-cancer-results-180908291.html"
+    },
+    {
+     "title": "Moderna Stock Closed Up 9.6%. Is It Time to Take Profits?",
+     "publisher": "24/7 Wall St.",
+     "date": "2026-12-18",
+     "url": "https://247wallst.com/investing/2026/12/18/moderna-stock-closed-up-9-6-is-it-time-to-take-profits/"
+    }
+   ]
+  },
+  {
+   "ticker": "FDS",
+   "name": "FactSet",
+   "sector": "Financials",
+   "ret": -0.023800905671219286,
+   "sec_ret": 0.02031224126852571,
+   "z": -2.3471883409660266,
+   "rel_vol": 2.4967217414109624,
+   "earnings": 1,
+   "surprise": null,
+   "anomaly": 0.6678984830143608,
+   "is_event": false,
+   "p_cont": 0.4932980407024367,
+   "signal": "Unclear",
+   "reasons": [
+    {
+     "text": "Move of -2.3 sigma vs its sector",
+     "pushes": "continuation"
+    },
+    {
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
+    },
+    {
+     "text": "Sector +2.0% on the day",
+     "pushes": "reversal"
+    }
+   ],
    "next_earnings": null,
    "news": [
+    {
+     "title": "Carnival Earnings Just Gave the Signal for Cruise Stocks to Rally",
+     "publisher": "Barrons.com",
+     "date": "2026-12-18",
+     "url": "https://www.barrons.com/articles/carnival-earnings-stock-price-02156644?siteid=yhoof2&yptr=yahoo"
+    },
+    {
+     "title": "Accenture's AI, Cybersecurity Spending May Crowd Out Other Services Spend, Morgan Stanley Says",
+     "publisher": "MT Newswires",
+     "date": "2026-12-18",
+     "url": "https://finance.yahoo.com/technology/ai/articles/accenture-apos-ai-cybersecurity-spending-161504431.html"
+    },
+    {
+     "title": "Micron Technology Seen With 'Strong' 2027 Growth Due to Data Center Demand, Morgan Stanley Says",
+     "publisher": "MT Newswires",
+     "date": "2026-12-18",
+     "url": "https://finance.yahoo.com/technology/articles/micron-technology-seen-apos-strong-155907661.html"
+    }
+   ]
+  },
+  {
+   "ticker": "LEN",
+   "name": "Lennar",
+   "sector": "Consumer Discretionary",
+   "ret": -0.05491211140465191,
+   "sec_ret": 0.017912280477353937,
+   "z": -2.4350877947527496,
+   "rel_vol": 3.907441051833425,
+   "earnings": 1,
+   "surprise": null,
+   "anomaly": 0.6307823096240375,
+   "is_event": false,
+   "p_cont": 0.5356696085770716,
+   "signal": "Unclear",
+   "reasons": [
+    {
+     "text": "Move of -2.4 sigma vs its sector",
+     "pushes": "continuation"
+    },
+    {
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
+    },
+    {
+     "text": "Sector +1.8% on the day",
+     "pushes": "reversal"
+    }
+   ],
+   "next_earnings": null,
+   "news": [
+    {
+     "title": "Berkshire Is Losing on Its Lennar Investment. What It Might Do Next.",
+     "publisher": "Barrons.com",
+     "date": "2026-12-18",
+     "url": "https://www.barrons.com/articles/berkshire-hathaway-stock-lennar-2d4df87b?siteid=yhoof2&yptr=yahoo"
+    },
+    {
+     "title": "D.R. Horton Raised Its Dividend 11% Despite Falling Orders and These 3 Homebuilder Stocks Deserve a Look",
+     "publisher": "24/7 Wall St.",
+     "date": "2026-12-18",
+     "url": "https://247wallst.com/investing/2026/12/18/d-r-horton-raised-its-dividend-11-despite-falling-orders-and-these-3-homebuilder-stocks-deserve-a-look/"
+    },
+    {
+     "title": "Lennar (LEN) Acquires 50 Acre Cashman Center For 1,000 Unit Las Vegas Housing",
+     "publisher": "Simply Wall St.",
+     "date": "2026-12-18",
+     "url": "https://finance.yahoo.com/real-estate/articles/lennar-len-acquires-50-acre-171234741.html"
+    }
+   ]
+  },
+  {
+   "ticker": "NDSN",
+   "name": "Nordson Corporation",
+   "sector": "Industrials",
+   "ret": -0.01866567328971236,
+   "sec_ret": 0.021983539718976042,
+   "z": -4.022845061734751,
+   "rel_vol": 1.836185322962462,
+   "earnings": 0,
+   "surprise": null,
+   "anomaly": 0.5686949190544716,
+   "is_event": false,
+   "p_cont": 0.481252326508318,
+   "signal": "Unclear",
+   "reasons": [
+    {
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
+    },
+    {
+     "text": "Sector +2.2% on the day",
+     "pushes": "reversal"
+    },
+    {
+     "text": "Sector effect (Industrials)",
+     "pushes": "continuation"
+    }
+   ],
+   "next_earnings": null,
+   "news": [
+    {
+     "title": "Dividend Aristocrats With the Most Room to Raise in 2027",
+     "publisher": "24/7 Wall St.",
+     "date": "2026-12-18",
+     "url": "https://247wallst.com/investing/2026/12/18/dividend-aristocrats-with-the-most-room-to-raise-in-2027/"
+    },
     {
      "title": "Company News for Dec 17, 2026",
      "publisher": "Zacks",
@@ -92,178 +198,122 @@
      "publisher": "Simply Wall St.",
      "date": "2026-12-17",
      "url": "https://finance.yahoo.com/markets/stocks/articles/nordson-ndsn-stock-looks-fairly-090750331.html"
-    },
-    {
-     "title": "3 Things Investors Should Know About Nordson's Q4",
-     "publisher": "Motley Fool",
-     "date": "2026-12-17",
-     "url": "https://www.fool.com/earnings/takeaways/2026/12/17/nordson-3-key-takeaways-for-long-term-investors/"
     }
    ]
   },
   {
-   "ticker": "PFE",
-   "name": "Pfizer",
-   "sector": "Health Care",
-   "ret": -0.040992859959867456,
-   "sec_ret": 0.002558399851064319,
-   "z": -4.51202182028064,
-   "rel_vol": 1.8424751385376053,
+   "ticker": "TKO",
+   "name": "TKO Group Holdings",
+   "sector": "Communication Services",
+   "ret": -0.04857878948959071,
+   "sec_ret": 0.02132352600873144,
+   "z": -4.027766409860086,
+   "rel_vol": 1.2806293525922106,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.6242440510438821,
+   "anomaly": 0.559223128161912,
    "is_event": false,
-   "p_cont": 0.5389222316511196,
-   "signal": "Unclear",
+   "p_cont": 0.39654511672386383,
+   "signal": "Reversal",
    "reasons": [
+    {
+     "text": "Goes against the 20-day trend",
+     "pushes": "reversal"
+    },
+    {
+     "text": "Sector effect (Communication Services)",
+     "pushes": "continuation"
+    },
+    {
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
+    }
+   ],
+   "next_earnings": "2027-02-24",
+   "news": [
+    {
+     "title": "TKO Group\u2019s Broadening Properties, Big Sales Drive Share Gains",
+     "publisher": "FX Empire",
+     "date": "2026-12-16",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tko-group-broadening-properties-big-133435016.html"
+    },
+    {
+     "title": "TKO Group Holdings (TKO) is a Great Momentum Stock: Should You Buy?",
+     "publisher": "Zacks",
+     "date": "2026-12-15",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tko-group-holdings-tko-great-160001573.html"
+    },
+    {
+     "title": "Formula One Group (FWON.K) Draws Fresh Takeover Speculation",
+     "publisher": "Simply Wall St.",
+     "date": "2026-12-13",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/formula-one-group-fwon-k-210802743.html"
+    }
+   ]
+  },
+  {
+   "ticker": "GLW",
+   "name": "Corning Inc.",
+   "sector": "Information Technology",
+   "ret": 0.06061181691302209,
+   "sec_ret": 0.05711002187834002,
+   "z": -1.849598921388281,
+   "rel_vol": 1.0507393215181027,
+   "earnings": 0,
+   "surprise": null,
+   "anomaly": 0.5588891485664402,
+   "is_event": false,
+   "p_cont": 0.32647880489415065,
+   "signal": "Reversal",
+   "reasons": [
+    {
+     "text": "Volume 1.1x its 20-day average",
+     "pushes": "reversal"
+    },
     {
      "text": "No EPS surprise data",
      "pushes": "reversal"
     },
     {
-     "text": "Very unusual day overall (price, volume and range together)",
-     "pushes": "continuation"
-    },
-    {
-     "text": "S&P 500 +1.1% on the day",
-     "pushes": "continuation"
+     "text": "Move of -1.8 sigma vs its sector",
+     "pushes": "reversal"
     }
    ],
-   "next_earnings": "2027-02-02",
+   "next_earnings": "2027-01-26",
    "news": [
     {
-     "title": "Pfizer Stock Dropped Nearly 5% as 2027 Outlook Exposed a $5 Billion Patent Problem. Here's What ChatGPT Thinks",
-     "publisher": "Benzinga",
+     "title": "Buy 3 AI-Led Communication Components Stocks With Solid Upside in 2027",
+     "publisher": "Zacks",
      "date": "2026-12-18",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/pfizer-stock-dropped-nearly-5-000005613.html"
+     "url": "https://finance.yahoo.com/technology/ai/articles/buy-3-ai-led-communication-123500350.html"
     },
     {
-     "title": "Iambic Therapeutics Soars 30% on AI-Designed Cancer Drug Filing: CEO Sees a \u201cHoly Grail\u201d Profile",
+     "title": "7 Big Funds Bought TTM Last Quarter. It\u2019s Down 40% Since. Time to Buy?",
      "publisher": "TIKR",
      "date": "2026-12-17",
-     "url": "https://www.tikr.com/blog/iambic-therapeutics-soars-30-on-ai-designed-cancer-drug-filing-ceo-sees-a-holy-grail-profile?ref=yahoofinance&tlnk=yf-261217-8wm5jm5r"
+     "url": "https://www.tikr.com/blog/7-big-funds-bought-ttm-last-quarter-its-down-51-since-time-to-buy?ref=yahoofinance&tlnk=yf-261217-h2v74r23"
     },
     {
-     "title": "Eli Lilly vs. Pfizer: Which Pharma Giant Is Seeing the Better Revenue Trend?",
-     "publisher": "Motley Fool",
+     "title": "Musk Sees \u201ca Thousand Times More Bandwidth\u201d Demand Within 5 Years. AT&T\u2019s Answer Is Fiber. Who\u2019s Right?",
+     "publisher": "TIKR",
      "date": "2026-12-17",
-     "url": "https://www.fool.com/coverage/charts/2026/12/17/eli-lilly-vs-pfizer-which-pharma-giant-is-seeing-the-better-revenue-trend/"
+     "url": "https://www.tikr.com/blog/musk-sees-a-thousand-times-more-bandwidth-demand-within-5-years-atts-answer-is-fiber-whos-right?ref=yahoofinance&tlnk=yf-261217-3wwj78jc"
     }
    ]
   },
   {
-   "ticker": "TMO",
-   "name": "Thermo Fisher Scientific",
-   "sector": "Health Care",
-   "ret": 0.05399373778746508,
-   "sec_ret": 0.002558399851064319,
-   "z": 3.4247042978188267,
-   "rel_vol": 1.281195667433397,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.577870995091526,
-   "is_event": false,
-   "p_cont": 0.47047293172837223,
-   "signal": "Unclear",
-   "reasons": [
-    {
-     "text": "S&P 500 +1.1% on the day",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Very unusual day overall (price, volume and range together)",
-     "pushes": "continuation"
-    },
-    {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
-    }
-   ],
-   "next_earnings": "2027-01-28",
-   "news": [
-    {
-     "title": "Top Analyst Reports for Thermo Fisher, Linde & GE Vernova",
-     "publisher": "Zacks",
-     "date": "2026-12-17",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-thermo-fisher-203700899.html"
-    },
-    {
-     "title": "Thermo Fisher, Other Life Science Tools Companies' Recovery Gains Traction in 2026, BofA Securities Says",
-     "publisher": "MT Newswires",
-     "date": "2026-12-15",
-     "url": "https://finance.yahoo.com/healthcare/articles/thermo-fisher-other-life-science-161124408.html"
-    },
-    {
-     "title": "Goldman Sachs\u2019 top tools sector picks heading into 2027",
-     "publisher": "Investing.com",
-     "date": "2026-12-11",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-top-tools-sector-194324138.html"
-    }
-   ]
-  },
-  {
-   "ticker": "TRMB",
-   "name": "Trimble Inc.",
+   "ticker": "AMAT",
+   "name": "Applied Materials",
    "sector": "Information Technology",
-   "ret": 0.07519382137309893,
-   "sec_ret": 0.029868376882452807,
-   "z": 2.4922967685349824,
-   "rel_vol": 2.2796619693399487,
+   "ret": 0.07107252824377386,
+   "sec_ret": 0.05711002187834002,
+   "z": -1.6256296195243212,
+   "rel_vol": 1.0707653248127647,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.5464527382914286,
+   "anomaly": 0.5581074385479537,
    "is_event": false,
-   "p_cont": 0.4515309744466265,
-   "signal": "Unclear",
-   "reasons": [
-    {
-     "text": "S&P 500 +1.1% on the day",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Sector +3.0% on the day",
-     "pushes": "reversal"
-    },
-    {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
-    }
-   ],
-   "next_earnings": "2027-02-09",
-   "news": [
-    {
-     "title": "Trimble (TRMB) Soars 7.5%: Is Further Upside Left in the Stock?",
-     "publisher": "Zacks",
-     "date": "2026-12-17",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/trimble-trmb-soars-7-5-103200194.html"
-    },
-    {
-     "title": "Trimble Is Selling Its Transportation Business for $2.2 Billion",
-     "publisher": "24/7 Wall St.",
-     "date": "2026-12-16",
-     "url": "https://247wallst.com/investing/2026/12/16/trimble-is-selling-its-transportation-business-for-2-2-billion/"
-    },
-    {
-     "title": "Trimble Flags $90 Million Revenue Shift, Sees Efficiencies Cushioning 2027 Profit Impact",
-     "publisher": "MarketBeat",
-     "date": "2026-12-16",
-     "url": "https://www.marketbeat.com/instant-alerts/event-trimble-flags-90-million-revenue-shift-sees-efficiencies-cushioning-2027-profit-impact-2026-12-16/?utm_source=yahoofinance&utm_medium=yahoofinance"
-    }
-   ]
-  },
-  {
-   "ticker": "NOC",
-   "name": "Northrop Grumman",
-   "sector": "Industrials",
-   "ret": -0.025160703548774643,
-   "sec_ret": 0.005842029408370308,
-   "z": -1.5837047477684136,
-   "rel_vol": 2.411215972942011,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.5431558372032901,
-   "is_event": false,
-   "p_cont": 0.3707721505982983,
+   "p_cont": 0.2751797964652699,
    "signal": "Reversal",
    "reasons": [
     {
@@ -271,50 +321,150 @@
      "pushes": "reversal"
     },
     {
-     "text": "Sector +0.6% on the day",
+     "text": "Volume 1.1x its 20-day average",
      "pushes": "reversal"
     },
     {
-     "text": "S&P 500 +1.1% on the day",
-     "pushes": "continuation"
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
     }
    ],
-   "next_earnings": "2027-01-26",
+   "next_earnings": "2027-02-11",
    "news": [
     {
-     "title": "Can Kratos' New Production Award Expand Its Air Defense Role?",
-     "publisher": "Zacks",
-     "date": "2026-12-17",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/kratos-production-award-expand-air-153400274.html"
+     "title": "Samsung Will Spend Up to $133 Billion on US Chip Plants. That\u2019s Great News for Applied Materials and Lam Research",
+     "publisher": "TIKR",
+     "date": "2026-12-18",
+     "url": "https://www.tikr.com/blog/samsung-will-spend-up-to-133-billion-on-us-chip-plants-thats-great-news-for-applied-materials-and-lam-research?ref=yahoofinance&tlnk=yf-261218-cv3fc8rw"
     },
     {
-     "title": "Can Undersea Testing Systems Contract Support Leidos' Growth?",
+     "title": "Top Research Reports for TSMC, Berkshire Hathaway & AstraZeneca",
      "publisher": "Zacks",
-     "date": "2026-12-17",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/undersea-testing-systems-contract-support-140100877.html"
+     "date": "2026-12-18",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-tsmc-berkshire-201500720.html"
     },
     {
-     "title": "Can Navy Ship Self-Defense Support Strengthen Lockheed Martin's Growth?",
-     "publisher": "Zacks",
-     "date": "2026-12-17",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/navy-ship-self-defense-support-135700724.html"
+     "title": "Micron\u2019s Sequential Growth Went 74%, 31%, 17%, Then a 7% Guide. The Slowdown, Not Demand, Sank the Stock",
+     "publisher": "TIKR",
+     "date": "2026-12-18",
+     "url": "https://www.tikr.com/blog/microns-sequential-growth-went-74-31-17-then-a-7-guide-the-slowdown-not-demand-sank-the-stock?ref=yahoofinance&tlnk=yf-261218-39f482h6"
     }
    ]
   },
   {
-   "ticker": "GEV",
-   "name": "GE Vernova",
-   "sector": "Industrials",
-   "ret": 0.08625529128825438,
-   "sec_ret": 0.005842029408370308,
-   "z": 2.84812217283675,
-   "rel_vol": 1.0342393685829063,
+   "ticker": "BF-B",
+   "name": "Brown\u2013Forman",
+   "sector": "Consumer Staples",
+   "ret": -0.017022861655675237,
+   "sec_ret": 0.003419920407986554,
+   "z": -1.5909209710947532,
+   "rel_vol": 0.8425710505907578,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.541445388723523,
+   "anomaly": 0.554833492764865,
    "is_event": false,
-   "p_cont": 0.48219121792390407,
-   "signal": "Unclear",
+   "p_cont": 0.3024312784752046,
+   "signal": "Reversal",
+   "reasons": [
+    {
+     "text": "Move of -1.6 sigma vs its sector",
+     "pushes": "reversal"
+    },
+    {
+     "text": "S&P 500 +3.3% on the day",
+     "pushes": "reversal"
+    },
+    {
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
+    }
+   ],
+   "next_earnings": "2027-03-03",
+   "news": [
+    {
+     "title": "Aged spirits eye Asia, travel retail to soften US slump",
+     "publisher": "Just Drinks",
+     "date": "2026-12-14",
+     "url": "https://www.just-drinks.com/comment/global-spirits-market-outlook-2027-asia-travel-retail/"
+    },
+    {
+     "title": "Brown-Forman Fell 57%. Blame Weight-Loss Drugs?",
+     "publisher": "Trefis",
+     "date": "2026-12-14",
+     "url": "https://www.trefis.com/stock/bf-b/articles/631714/brown-forman-fell-57-blame-weight-loss-drugs/2026-12-14"
+    },
+    {
+     "title": "Jim Beam to pause distilling at flagship campus through 2027. What about Jack Daniel's?",
+     "publisher": "The Tennessean",
+     "date": "2026-12-08",
+     "url": "https://www.knoxnews.com/story/money/2026/12/08/jim-beam-distilling-pause-jack-daniels-whiskey-sales/93015983007/"
+    }
+   ]
+  },
+  {
+   "ticker": "TER",
+   "name": "Teradyne",
+   "sector": "Information Technology",
+   "ret": 0.07366735801667712,
+   "sec_ret": 0.05711002187834002,
+   "z": -1.7524180296802592,
+   "rel_vol": 1.1281935135876124,
+   "earnings": 0,
+   "surprise": null,
+   "anomaly": 0.551878849523123,
+   "is_event": false,
+   "p_cont": 0.33258519090972455,
+   "signal": "Reversal",
+   "reasons": [
+    {
+     "text": "Volume 1.1x its 20-day average",
+     "pushes": "reversal"
+    },
+    {
+     "text": "Move of -1.8 sigma vs its sector",
+     "pushes": "reversal"
+    },
+    {
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
+    }
+   ],
+   "next_earnings": "2027-01-27",
+   "news": [
+    {
+     "title": "Most of the Market Is Climbing. Chip Stocks Aren't.",
+     "publisher": "Barrons.com",
+     "date": "2026-12-18",
+     "url": "https://www.barrons.com/livecoverage/stock-market-news-today-121826/card/most-of-the-market-is-climbing-chip-stocks-aren-t--K6zXBDtU6Qj3Iy65A5Rg?siteid=yhoof2&yptr=yahoo"
+    },
+    {
+     "title": "Teradyne (TER) Shares Just Jumped, So What Is Driving Attention Now?",
+     "publisher": "Simply Wall St.",
+     "date": "2026-12-17",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/teradyne-ter-shares-just-jumped-221251562.html"
+    },
+    {
+     "title": "Teradyne Stocks Rise 6.17% as AI Chip-Test Demand Rides the Semiconductor Rebound",
+     "publisher": "GuruFocus.com",
+     "date": "2026-12-17",
+     "url": "https://finance.yahoo.com/technology/ai/articles/teradyne-stocks-rise-6-17-175559314.html"
+    }
+   ]
+  },
+  {
+   "ticker": "SNDK",
+   "name": "Sandisk",
+   "sector": "Information Technology",
+   "ret": 0.049342471580485325,
+   "sec_ret": 0.05711002187834002,
+   "z": -2.4374580405917574,
+   "rel_vol": 0.9634315130719481,
+   "earnings": 0,
+   "surprise": null,
+   "anomaly": 0.5263829245986805,
+   "is_event": false,
+   "p_cont": 0.39054342884288745,
+   "signal": "Reversal",
    "reasons": [
     {
      "text": "Volume 1.0x its 20-day average",
@@ -325,179 +475,29 @@
      "pushes": "reversal"
     },
     {
-     "text": "Very unusual day overall (price, volume and range together)",
+     "text": "Goes with the 20-day trend",
      "pushes": "continuation"
     }
    ],
-   "next_earnings": "2027-01-27",
+   "next_earnings": "2027-02-10",
    "news": [
     {
-     "title": "The Hidden Reason Dividend Hikes Lift Stocks, Seen in GE Vernova",
+     "title": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks",
+     "publisher": "Yahoo Finance",
+     "date": "2026-12-18",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-micron-guidance-dissapoints-135518820.html"
+    },
+    {
+     "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today\u2019s Market",
      "publisher": "Barrons.com",
-     "date": "2026-12-17",
-     "url": "https://www.barrons.com/articles/ge-vernova-stock-dividend-hike-energy-d94fb811?siteid=yhoof2&yptr=yahoo"
+     "date": "2026-12-18",
+     "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo"
     },
     {
-     "title": "Top Analyst Reports for Thermo Fisher, Linde & GE Vernova",
-     "publisher": "Zacks",
-     "date": "2026-12-17",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-thermo-fisher-203700899.html"
-    },
-    {
-     "title": "Why GE Vernova Stock Keeps Climbing",
-     "publisher": "Motley Fool",
-     "date": "2026-12-17",
-     "url": "https://www.fool.com/investing/2026/12/17/why-ge-vernova-stock-keeps-climbing/"
-    }
-   ]
-  },
-  {
-   "ticker": "LVS",
-   "name": "Las Vegas Sands",
-   "sector": "Consumer Discretionary",
-   "ret": -0.060888575473149076,
-   "sec_ret": -0.0029034121099953403,
-   "z": -3.0418013410080524,
-   "rel_vol": 1.6392824728092896,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.5243862136706029,
-   "is_event": false,
-   "p_cont": 0.5401303732487794,
-   "signal": "Unclear",
-   "reasons": [
-    {
-     "text": "Very unusual day overall (price, volume and range together)",
-     "pushes": "continuation"
-    },
-    {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
-    },
-    {
-     "text": "S&P 500 +1.1% on the day",
-     "pushes": "continuation"
-    }
-   ],
-   "next_earnings": "2027-01-27",
-   "news": [
-    {
-     "title": "Las Vegas Sands Stock Sinks to Its Lowest Since April 2025 After a Citi Cut",
-     "publisher": "24/7 Wall St.",
-     "date": "2026-12-17",
-     "url": "https://247wallst.com/investing/2026/12/17/las-vegas-sands-stock-sinks-to-its-lowest-since-april-2025-after-a-citi-cut/"
-    },
-    {
-     "title": "What Matters Now For Las Vegas Sands Stock?",
-     "publisher": "Trefis",
-     "date": "2026-12-17",
-     "url": "https://www.trefis.com/stock/lvs/articles/635949/what-matters-now-for-las-vegas-sands-stock/2026-12-17"
-    },
-    {
-     "title": "US Stock Market Today: S&P 500 Futures Climb On Tech Rally And Firm Yields",
-     "publisher": "Simply Wall St.",
-     "date": "2026-12-17",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131322124.html"
-    }
-   ]
-  },
-  {
-   "ticker": "HSY",
-   "name": "Hershey Company (The)",
-   "sector": "Consumer Staples",
-   "ret": -0.035405371090287185,
-   "sec_ret": -0.0020477850062696756,
-   "z": -2.4395554564605963,
-   "rel_vol": 0.8229133997845562,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.5213132064854576,
-   "is_event": false,
-   "p_cont": 0.4438178363792328,
-   "signal": "Reversal",
-   "reasons": [
-    {
-     "text": "Volume 0.8x its 20-day average",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Very unusual day overall (price, volume and range together)",
-     "pushes": "continuation"
-    },
-    {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
-    }
-   ],
-   "next_earnings": "2027-02-04",
-   "news": [
-    {
-     "title": "Hershey vs. Wendy's: Which Is the Better Dividend Stock to Own in 2027?",
-     "publisher": "Motley Fool",
-     "date": "2026-12-17",
-     "url": "https://www.fool.com/coverage/better-buy/2026/12/16/hershey-vs-wendy-s-which-is-the-better-dividend-stock-to-own-in-2027/"
-    },
-    {
-     "title": "Procter & Gamble Stocks Move Lower Despite Piper Sandler Upgrade to Overweight",
-     "publisher": "GuruFocus.com",
-     "date": "2026-12-16",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-stocks-move-lower-193355109.html"
-    },
-    {
-     "title": "Adobe upgraded, Salesforce downgraded: Wall Street's top analyst calls",
-     "publisher": "The Fly",
-     "date": "2026-12-16",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-chevron-upgraded-wall-streets-134235004.html"
-    }
-   ]
-  },
-  {
-   "ticker": "Q",
-   "name": "Qnity Electronics",
-   "sector": "Information Technology",
-   "ret": 0.07204752791198898,
-   "sec_ret": 0.029868376882452807,
-   "z": 2.046628664171854,
-   "rel_vol": 0.914954968687677,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.5078783405371146,
-   "is_event": false,
-   "p_cont": 0.4796625893814916,
-   "signal": "Unclear",
-   "reasons": [
-    {
-     "text": "Volume 0.9x its 20-day average",
-     "pushes": "reversal"
-    },
-    {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Move of +2.0 sigma vs its sector",
-     "pushes": "continuation"
-    }
-   ],
-   "next_earnings": "2027-02-25",
-   "news": [
-    {
-     "title": "Celanese's Deleveraging Prospects Supported by Pricing, Cost Savings, RBC Says",
-     "publisher": "MT Newswires",
-     "date": "2026-12-17",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/celanese-apos-deleveraging-prospects-supported-161136707.html"
-    },
-    {
-     "title": "The Zacks Analyst Blog Highlights FormFactor, Qnity, D-Wave and Quantinuum",
-     "publisher": "Zacks",
-     "date": "2026-12-11",
-     "url": "https://finance.yahoo.com/technology/ai/articles/zacks-analyst-blog-highlights-formfactor-062400478.html"
-    },
-    {
-     "title": "2027 Tech Catalysts: 4 AI and Quantum Stocks to Buy for Solid Gains",
-     "publisher": "Zacks",
-     "date": "2026-12-10",
-     "url": "https://finance.yahoo.com/technology/ai/articles/2027-tech-catalysts-4-ai-190000623.html"
+     "title": "Tech, Media & Telecom Roundup: Market Talk",
+     "publisher": "The Wall Street Journal",
+     "date": "2026-12-18",
+     "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-adb085d5?siteid=yhoof2&yptr=yahoo"
     }
    ]
   }
