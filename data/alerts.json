@@ -1,227 +1,158 @@
 {
- "as_of": "2026-12-17",
+ "as_of": "2026-12-21",
  "alerts": [
   {
-   "ticker": "MRNA",
-   "name": "Moderna",
-   "sector": "Health Care",
-   "ret": 0.09609202121429772,
-   "sec_ret": 0.00827949837919717,
-   "z": 1.5315253875132622,
-   "rel_vol": 4.375381048275353,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.6781327994149304,
-   "is_event": false,
-   "p_cont": 0.37881583563762233,
-   "signal": "Reversal",
-   "reasons": [
-    {
-     "text": "Move of +1.5 sigma vs its sector",
-     "pushes": "reversal"
-    },
-    {
-     "text": "S&P 500 +3.3% on the day",
-     "pushes": "continuation"
-    },
-    {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
-    }
-   ],
-   "next_earnings": "2027-02-12",
-   "news": [
-    {
-     "title": "Moderna\u2019s Cancer Vaccine Must Be Built Patient by Patient. That\u2019s the Catch Behind Its Rally",
-     "publisher": "TIKR",
-     "date": "2026-12-18",
-     "url": "https://www.tikr.com/blog/modernas-cancer-vaccine-must-be-built-patient-by-patient-thats-the-catch-behind-its-rally?ref=yahoofinance&tlnk=yf-261218-7rg2q456"
-    },
-    {
-     "title": "How Phase 2 Bladder Cancer Results At Merck (MRK) Have Changed Its Investment Story",
-     "publisher": "Simply Wall St.",
-     "date": "2026-12-18",
-     "url": "https://finance.yahoo.com/healthcare/articles/phase-2-bladder-cancer-results-180908291.html"
-    },
-    {
-     "title": "Moderna Stock Closed Up 9.6%. Is It Time to Take Profits?",
-     "publisher": "24/7 Wall St.",
-     "date": "2026-12-18",
-     "url": "https://247wallst.com/investing/2026/12/18/moderna-stock-closed-up-9-6-is-it-time-to-take-profits/"
-    }
-   ]
-  },
-  {
-   "ticker": "FDS",
-   "name": "FactSet",
-   "sector": "Financials",
-   "ret": -0.023800905671219286,
-   "sec_ret": 0.02031224126852571,
-   "z": -2.3471883409660266,
-   "rel_vol": 2.4967217414109624,
-   "earnings": 1,
-   "surprise": null,
-   "anomaly": 0.6678984830143608,
-   "is_event": false,
-   "p_cont": 0.4932980407024367,
-   "signal": "Unclear",
-   "reasons": [
-    {
-     "text": "Move of -2.3 sigma vs its sector",
-     "pushes": "continuation"
-    },
-    {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Sector +2.0% on the day",
-     "pushes": "reversal"
-    }
-   ],
-   "next_earnings": null,
-   "news": [
-    {
-     "title": "Carnival Earnings Just Gave the Signal for Cruise Stocks to Rally",
-     "publisher": "Barrons.com",
-     "date": "2026-12-18",
-     "url": "https://www.barrons.com/articles/carnival-earnings-stock-price-02156644?siteid=yhoof2&yptr=yahoo"
-    },
-    {
-     "title": "Accenture's AI, Cybersecurity Spending May Crowd Out Other Services Spend, Morgan Stanley Says",
-     "publisher": "MT Newswires",
-     "date": "2026-12-18",
-     "url": "https://finance.yahoo.com/technology/ai/articles/accenture-apos-ai-cybersecurity-spending-161504431.html"
-    },
-    {
-     "title": "Micron Technology Seen With 'Strong' 2027 Growth Due to Data Center Demand, Morgan Stanley Says",
-     "publisher": "MT Newswires",
-     "date": "2026-12-18",
-     "url": "https://finance.yahoo.com/technology/articles/micron-technology-seen-apos-strong-155907661.html"
-    }
-   ]
-  },
-  {
-   "ticker": "LEN",
-   "name": "Lennar",
+   "ticker": "GM",
+   "name": "General Motors",
    "sector": "Consumer Discretionary",
-   "ret": -0.05491211140465191,
-   "sec_ret": 0.017912280477353937,
-   "z": -2.4350877947527496,
-   "rel_vol": 3.907441051833425,
-   "earnings": 1,
+   "ret": 0.0743831015811316,
+   "sec_ret": 0.0012095460556496018,
+   "z": 3.364772875998388,
+   "rel_vol": 1.3821736928508341,
+   "earnings": 0,
    "surprise": null,
-   "anomaly": 0.6307823096240375,
+   "anomaly": 0.525257557677724,
    "is_event": false,
-   "p_cont": 0.5356696085770716,
+   "p_cont": 0.5257853241033952,
    "signal": "Unclear",
    "reasons": [
     {
-     "text": "Move of -2.4 sigma vs its sector",
+     "text": "Very unusual day overall (price, volume and range together)",
      "pushes": "continuation"
     },
     {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
+     "text": "Move of +3.4 sigma vs its sector",
+     "pushes": "continuation"
     },
     {
-     "text": "Sector +1.8% on the day",
+     "text": "Intraday range 1.9x usual",
      "pushes": "reversal"
     }
    ],
-   "next_earnings": null,
+   "next_earnings": "2027-01-27",
    "news": [
     {
-     "title": "Berkshire Is Losing on Its Lennar Investment. What It Might Do Next.",
-     "publisher": "Barrons.com",
-     "date": "2026-12-18",
-     "url": "https://www.barrons.com/articles/berkshire-hathaway-stock-lennar-2d4df87b?siteid=yhoof2&yptr=yahoo"
+     "title": "Stock Market Today, Dec. 21: Stellantis Rises as It Focuses on Core Business and May Raise U.S. Prices",
+     "publisher": "Motley Fool",
+     "date": "2026-12-21",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-stellantis-rises-as-it-focuses-on-core-business-and-may-raise-u-s-prices/"
     },
     {
-     "title": "D.R. Horton Raised Its Dividend 11% Despite Falling Orders and These 3 Homebuilder Stocks Deserve a Look",
-     "publisher": "24/7 Wall St.",
-     "date": "2026-12-18",
-     "url": "https://247wallst.com/investing/2026/12/18/d-r-horton-raised-its-dividend-11-despite-falling-orders-and-these-3-homebuilder-stocks-deserve-a-look/"
+     "title": "GM Rallies On Nasdaq-100 Inclusion For Best Day Since January As ANT Stock Slides",
+     "publisher": "Stocktwits",
+     "date": "2026-12-21",
+     "url": "https://stocktwits.com/news-articles/markets/equity/gm-rallies-on-nasdaq-100-inclusion-for-best-day-since-january-as-ant-stock-slides/cNdQVxRRaEk"
     },
     {
-     "title": "Lennar (LEN) Acquires 50 Acre Cashman Center For 1,000 Unit Las Vegas Housing",
-     "publisher": "Simply Wall St.",
-     "date": "2026-12-18",
-     "url": "https://finance.yahoo.com/real-estate/articles/lennar-len-acquires-50-acre-171234741.html"
+     "title": "Toyota Soars 5% as Goldman Sachs Names Toyota Its Top Global Auto Pick",
+     "publisher": "TIKR",
+     "date": "2026-12-21",
+     "url": "https://www.tikr.com/blog/toyota-soars-5-as-goldman-sachs-names-toyota-its-top-global-auto-pick?ref=yahoofinance&tlnk=yf-261221-4wv23q8g"
     }
    ]
   },
   {
-   "ticker": "NDSN",
-   "name": "Nordson Corporation",
-   "sector": "Industrials",
-   "ret": -0.01866567328971236,
-   "sec_ret": 0.021983539718976042,
-   "z": -4.022845061734751,
-   "rel_vol": 1.836185322962462,
+   "ticker": "HAS",
+   "name": "Hasbro",
+   "sector": "Consumer Discretionary",
+   "ret": -0.06496398392212244,
+   "sec_ret": 0.0012095460556496018,
+   "z": -3.0164677364763963,
+   "rel_vol": 1.7297582538325722,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.5686949190544716,
+   "anomaly": 0.5250209557846726,
    "is_event": false,
-   "p_cont": 0.481252326508318,
+   "p_cont": 0.5033971412967685,
    "signal": "Unclear",
    "reasons": [
+    {
+     "text": "Very unusual day overall (price, volume and range together)",
+     "pushes": "continuation"
+    },
     {
      "text": "No EPS surprise data",
      "pushes": "reversal"
     },
     {
-     "text": "Sector +2.2% on the day",
+     "text": "Sector effect (Consumer Discretionary)",
+     "pushes": "reversal"
+    }
+   ],
+   "next_earnings": "2027-02-09",
+   "news": []
+  },
+  {
+   "ticker": "AMGN",
+   "name": "Amgen",
+   "sector": "Health Care",
+   "ret": -0.011376547850649121,
+   "sec_ret": 0.004139318743720644,
+   "z": -1.990320592950263,
+   "rel_vol": 0.6824266749859147,
+   "earnings": 0,
+   "surprise": null,
+   "anomaly": 0.4933921612307317,
+   "is_event": false,
+   "p_cont": 0.4817371066002268,
+   "signal": "Unclear",
+   "reasons": [
+    {
+     "text": "Volume 0.7x its 20-day average",
      "pushes": "reversal"
     },
     {
-     "text": "Sector effect (Industrials)",
+     "text": "Very unusual day overall (price, volume and range together)",
      "pushes": "continuation"
+    },
+    {
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
     }
    ],
-   "next_earnings": null,
+   "next_earnings": "2027-02-02",
    "news": [
     {
-     "title": "Dividend Aristocrats With the Most Room to Raise in 2027",
+     "title": "Amgen wagers more than $500M on a startup\u2019s RNAi drugs",
+     "publisher": "BioPharma Dive",
+     "date": "2026-12-21",
+     "url": "https://www.biopharmadive.com/news/amgen-souffle-collaboration-sirna-drugs/886451/"
+    },
+    {
+     "title": "Amgen Stock Is Up 45% and Has Passed Wall Street\u2019s Average Target. Time to Take Profits?",
      "publisher": "24/7 Wall St.",
-     "date": "2026-12-18",
-     "url": "https://247wallst.com/investing/2026/12/18/dividend-aristocrats-with-the-most-room-to-raise-in-2027/"
+     "date": "2026-12-21",
+     "url": "https://247wallst.com/investing/2026/12/21/amgen-stock-is-up-45-and-has-passed-wall-streets-average-target-time-to-take-profits/"
     },
     {
-     "title": "Company News for Dec 17, 2026",
-     "publisher": "Zacks",
-     "date": "2026-12-17",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-17-2026-130500485.html"
-    },
-    {
-     "title": "Nordson (NDSN) Stock Looks Fairly Priced After A 38% Run",
+     "title": "Which Of These 3 ETFs Softens Amgen Specific Risk Best?",
      "publisher": "Simply Wall St.",
-     "date": "2026-12-17",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nordson-ndsn-stock-looks-fairly-090750331.html"
+     "date": "2026-12-21",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-softens-amgen-specific-171053782.html"
     }
    ]
   },
   {
-   "ticker": "TKO",
-   "name": "TKO Group Holdings",
-   "sector": "Communication Services",
-   "ret": -0.04857878948959071,
-   "sec_ret": 0.02132352600873144,
-   "z": -4.027766409860086,
-   "rel_vol": 1.2806293525922106,
+   "ticker": "CSGP",
+   "name": "CoStar Group",
+   "sector": "Real Estate",
+   "ret": 0.08765600997682377,
+   "sec_ret": 0.0015271658405242583,
+   "z": 2.5791443566743086,
+   "rel_vol": 1.1991012316849772,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.559223128161912,
+   "anomaly": 0.48855625694888205,
    "is_event": false,
-   "p_cont": 0.39654511672386383,
-   "signal": "Reversal",
+   "p_cont": 0.48626531937564194,
+   "signal": "Unclear",
    "reasons": [
     {
-     "text": "Goes against the 20-day trend",
+     "text": "Volume 1.2x its 20-day average",
      "pushes": "reversal"
     },
     {
-     "text": "Sector effect (Communication Services)",
+     "text": "Very unusual day overall (price, volume and range together)",
      "pushes": "continuation"
     },
     {
@@ -229,150 +160,150 @@
      "pushes": "reversal"
     }
    ],
-   "next_earnings": "2027-02-24",
+   "next_earnings": "2027-02-23",
    "news": [
     {
-     "title": "TKO Group\u2019s Broadening Properties, Big Sales Drive Share Gains",
-     "publisher": "FX Empire",
-     "date": "2026-12-16",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/tko-group-broadening-properties-big-133435016.html"
-    },
-    {
-     "title": "TKO Group Holdings (TKO) is a Great Momentum Stock: Should You Buy?",
-     "publisher": "Zacks",
+     "title": "CoStar Group (CSGP) Stock Looks Overvalued Even With Growth Hopes",
+     "publisher": "Simply Wall St.",
      "date": "2026-12-15",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/tko-group-holdings-tko-great-160001573.html"
+     "url": "https://finance.yahoo.com/markets/stocks/articles/costar-group-csgp-stock-looks-231925693.html"
     },
     {
-     "title": "Formula One Group (FWON.K) Draws Fresh Takeover Speculation",
-     "publisher": "Simply Wall St.",
-     "date": "2026-12-13",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/formula-one-group-fwon-k-210802743.html"
+     "title": "CoStar: Lack Of Large Blocks In Top Offices To Cause 2027 Leasing Slowdown",
+     "publisher": "Bisnow",
+     "date": "2026-12-15",
+     "url": "https://www.bisnow.com/news/national/office/costar-lack-of-large-blocks-in-top-offices-to-cause-2027-leasing-slowdown"
+    },
+    {
+     "title": "Is CoStar Stock Underperforming the Nasdaq?",
+     "publisher": "Barchart",
+     "date": "2026-12-11",
+     "url": "https://www.barchart.com/story/news/9240813/is-costar-stock-underperforming-the-nasdaq"
     }
    ]
   },
   {
-   "ticker": "GLW",
-   "name": "Corning Inc.",
-   "sector": "Information Technology",
-   "ret": 0.06061181691302209,
-   "sec_ret": 0.05711002187834002,
-   "z": -1.849598921388281,
-   "rel_vol": 1.0507393215181027,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.5588891485664402,
-   "is_event": false,
-   "p_cont": 0.32647880489415065,
-   "signal": "Reversal",
-   "reasons": [
-    {
-     "text": "Volume 1.1x its 20-day average",
-     "pushes": "reversal"
-    },
-    {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Move of -1.8 sigma vs its sector",
-     "pushes": "reversal"
-    }
-   ],
-   "next_earnings": "2027-01-26",
-   "news": [
-    {
-     "title": "Buy 3 AI-Led Communication Components Stocks With Solid Upside in 2027",
-     "publisher": "Zacks",
-     "date": "2026-12-18",
-     "url": "https://finance.yahoo.com/technology/ai/articles/buy-3-ai-led-communication-123500350.html"
-    },
-    {
-     "title": "7 Big Funds Bought TTM Last Quarter. It\u2019s Down 40% Since. Time to Buy?",
-     "publisher": "TIKR",
-     "date": "2026-12-17",
-     "url": "https://www.tikr.com/blog/7-big-funds-bought-ttm-last-quarter-its-down-51-since-time-to-buy?ref=yahoofinance&tlnk=yf-261217-h2v74r23"
-    },
-    {
-     "title": "Musk Sees \u201ca Thousand Times More Bandwidth\u201d Demand Within 5 Years. AT&T\u2019s Answer Is Fiber. Who\u2019s Right?",
-     "publisher": "TIKR",
-     "date": "2026-12-17",
-     "url": "https://www.tikr.com/blog/musk-sees-a-thousand-times-more-bandwidth-demand-within-5-years-atts-answer-is-fiber-whos-right?ref=yahoofinance&tlnk=yf-261217-3wwj78jc"
-    }
-   ]
-  },
-  {
-   "ticker": "AMAT",
-   "name": "Applied Materials",
-   "sector": "Information Technology",
-   "ret": 0.07107252824377386,
-   "sec_ret": 0.05711002187834002,
-   "z": -1.6256296195243212,
-   "rel_vol": 1.0707653248127647,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.5581074385479537,
-   "is_event": false,
-   "p_cont": 0.2751797964652699,
-   "signal": "Reversal",
-   "reasons": [
-    {
-     "text": "Move of -1.6 sigma vs its sector",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Volume 1.1x its 20-day average",
-     "pushes": "reversal"
-    },
-    {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
-    }
-   ],
-   "next_earnings": "2027-02-11",
-   "news": [
-    {
-     "title": "Samsung Will Spend Up to $133 Billion on US Chip Plants. That\u2019s Great News for Applied Materials and Lam Research",
-     "publisher": "TIKR",
-     "date": "2026-12-18",
-     "url": "https://www.tikr.com/blog/samsung-will-spend-up-to-133-billion-on-us-chip-plants-thats-great-news-for-applied-materials-and-lam-research?ref=yahoofinance&tlnk=yf-261218-cv3fc8rw"
-    },
-    {
-     "title": "Top Research Reports for TSMC, Berkshire Hathaway & AstraZeneca",
-     "publisher": "Zacks",
-     "date": "2026-12-18",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-tsmc-berkshire-201500720.html"
-    },
-    {
-     "title": "Micron\u2019s Sequential Growth Went 74%, 31%, 17%, Then a 7% Guide. The Slowdown, Not Demand, Sank the Stock",
-     "publisher": "TIKR",
-     "date": "2026-12-18",
-     "url": "https://www.tikr.com/blog/microns-sequential-growth-went-74-31-17-then-a-7-guide-the-slowdown-not-demand-sank-the-stock?ref=yahoofinance&tlnk=yf-261218-39f482h6"
-    }
-   ]
-  },
-  {
-   "ticker": "BF-B",
-   "name": "Brown\u2013Forman",
+   "ticker": "CLX",
+   "name": "Clorox",
    "sector": "Consumer Staples",
-   "ret": -0.017022861655675237,
-   "sec_ret": 0.003419920407986554,
-   "z": -1.5909209710947532,
-   "rel_vol": 0.8425710505907578,
+   "ret": -0.043235332965735895,
+   "sec_ret": -0.011206907805525246,
+   "z": -1.8960421991591332,
+   "rel_vol": 1.0997150056928142,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.554833492764865,
+   "anomaly": 0.48366263198082915,
    "is_event": false,
-   "p_cont": 0.3024312784752046,
-   "signal": "Reversal",
+   "p_cont": 0.4680946732854544,
+   "signal": "Unclear",
    "reasons": [
     {
-     "text": "Move of -1.6 sigma vs its sector",
+     "text": "Volume 1.1x its 20-day average",
      "pushes": "reversal"
     },
     {
-     "text": "S&P 500 +3.3% on the day",
+     "text": "No EPS surprise data",
      "pushes": "reversal"
+    },
+    {
+     "text": "Very unusual day overall (price, volume and range together)",
+     "pushes": "continuation"
+    }
+   ],
+   "next_earnings": "2027-02-02",
+   "news": [
+    {
+     "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar \u2014 Here Are 4 Other Stock Picks For 2027",
+     "publisher": "Stocktwits",
+     "date": "2026-12-22",
+     "url": "https://stocktwits.com/news-articles/markets/equity/2027-stocks-to-watch-avgo-lhx-clx-lpla-dvn-morningstar/cNdWCu6RaEo"
+    },
+    {
+     "title": "How Is Clorox\u2019s Stock Performance Compared to Other Consumer Staples Stocks",
+     "publisher": "Barchart",
+     "date": "2026-12-21",
+     "url": "https://www.barchart.com/story/news/9377616/how-is-cloroxs-stock-performance-compared-to-other-consumer-staples-stocks"
+    },
+    {
+     "title": "Beat the Markets the Zacks Way: Lyell, Casey's, Disney in Focus",
+     "publisher": "Zacks",
+     "date": "2026-12-21",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/beat-markets-zacks-way-lyell-112400254.html"
+    }
+   ]
+  },
+  {
+   "ticker": "F",
+   "name": "Ford Motor Company",
+   "sector": "Consumer Discretionary",
+   "ret": 0.05396293101597438,
+   "sec_ret": 0.0012095460556496018,
+   "z": 2.83241302988121,
+   "rel_vol": 1.1552885490314657,
+   "earnings": 0,
+   "surprise": null,
+   "anomaly": 0.478197257177033,
+   "is_event": false,
+   "p_cont": 0.4879304896396639,
+   "signal": "Unclear",
+   "reasons": [
+    {
+     "text": "Very unusual day overall (price, volume and range together)",
+     "pushes": "continuation"
+    },
+    {
+     "text": "Volume 1.2x its 20-day average",
+     "pushes": "reversal"
+    },
+    {
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
+    }
+   ],
+   "next_earnings": "2027-02-10",
+   "news": [
+    {
+     "title": "Stock Market Today, Dec. 21: Stellantis Rises as It Focuses on Core Business and May Raise U.S. Prices",
+     "publisher": "Motley Fool",
+     "date": "2026-12-21",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-stellantis-rises-as-it-focuses-on-core-business-and-may-raise-u-s-prices/"
+    },
+    {
+     "title": "General Motors Soars 6% as Goldman Sachs Favors GM, Sees 20% Auto Profit Jump in 2027",
+     "publisher": "TIKR",
+     "date": "2026-12-21",
+     "url": "https://www.tikr.com/blog/general-motors-soars-6-as-goldman-sachs-favors-gm-sees-20-auto-profit-jump-in-2027?ref=yahoofinance&tlnk=yf-261221-v9p8vw77"
+    },
+    {
+     "title": "Can a Potential Chinese Car Ban in the US Help Detroit Automakers?",
+     "publisher": "Zacks",
+     "date": "2026-12-21",
+     "url": "https://finance.yahoo.com/economy/policy/articles/potential-chinese-car-ban-us-142700160.html"
+    }
+   ]
+  },
+  {
+   "ticker": "TGT",
+   "name": "Target Corporation",
+   "sector": "Consumer Staples",
+   "ret": -0.04579511662048241,
+   "sec_ret": -0.011206907805525246,
+   "z": -2.15928943565497,
+   "rel_vol": 1.0521207776747261,
+   "earnings": 0,
+   "surprise": null,
+   "anomaly": 0.47315340207918993,
+   "is_event": false,
+   "p_cont": 0.44912676175683874,
+   "signal": "Reversal",
+   "reasons": [
+    {
+     "text": "Volume 1.1x its 20-day average",
+     "pushes": "reversal"
+    },
+    {
+     "text": "Very unusual day overall (price, volume and range together)",
+     "pushes": "continuation"
     },
     {
      "text": "No EPS surprise data",
@@ -382,122 +313,172 @@
    "next_earnings": "2027-03-03",
    "news": [
     {
-     "title": "Aged spirits eye Asia, travel retail to soften US slump",
-     "publisher": "Just Drinks",
-     "date": "2026-12-14",
-     "url": "https://www.just-drinks.com/comment/global-spirits-market-outlook-2027-asia-travel-retail/"
-    },
-    {
-     "title": "Brown-Forman Fell 57%. Blame Weight-Loss Drugs?",
+     "title": "Toy Prices Jumped 8.7% And Hasbro Rose 37%",
      "publisher": "Trefis",
-     "date": "2026-12-14",
-     "url": "https://www.trefis.com/stock/bf-b/articles/631714/brown-forman-fell-57-blame-weight-loss-drugs/2026-12-14"
+     "date": "2026-12-21",
+     "url": "https://www.trefis.com/stock/has/articles/636960/toy-prices-jumped-8-7-the-most-since-1981-hasbro-is-up-37-mattel-down-30/2026-12-21"
     },
     {
-     "title": "Jim Beam to pause distilling at flagship campus through 2027. What about Jack Daniel's?",
-     "publisher": "The Tennessean",
-     "date": "2026-12-08",
-     "url": "https://www.knoxnews.com/story/money/2026/12/08/jim-beam-distilling-pause-jack-daniels-whiskey-sales/93015983007/"
+     "title": "Amazon opens up to outside AI shopping agents \u2014 as long as they leave out rivals",
+     "publisher": "Yahoo Finance",
+     "date": "2026-12-21",
+     "url": "https://finance.yahoo.com/technology/article/amazon-opens-up-to-outside-ai-shopping-agents--as-long-as-they-leave-out-rivals-225305949.html"
+    },
+    {
+     "title": "Is Dollar Tree's Raised FY26 Guidance Signaling Stronger Growth?",
+     "publisher": "Zacks",
+     "date": "2026-12-21",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dollar-trees-raised-fy26-guidance-162500064.html"
     }
    ]
   },
   {
-   "ticker": "TER",
-   "name": "Teradyne",
-   "sector": "Information Technology",
-   "ret": 0.07366735801667712,
-   "sec_ret": 0.05711002187834002,
-   "z": -1.7524180296802592,
-   "rel_vol": 1.1281935135876124,
+   "ticker": "FOXA",
+   "name": "Fox Corporation (Class A)",
+   "sector": "Communication Services",
+   "ret": 0.04881619492356437,
+   "sec_ret": 0.014161192613935114,
+   "z": 2.2781963579231146,
+   "rel_vol": 0.9298402469677288,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.551878849523123,
+   "anomaly": 0.4491015073132129,
    "is_event": false,
-   "p_cont": 0.33258519090972455,
-   "signal": "Reversal",
+   "p_cont": 0.6058963836178755,
+   "signal": "Continuation",
    "reasons": [
     {
-     "text": "Volume 1.1x its 20-day average",
+     "text": "Sector effect (Communication Services)",
+     "pushes": "continuation"
+    },
+    {
+     "text": "Volume 0.9x its 20-day average",
      "pushes": "reversal"
     },
     {
-     "text": "Move of -1.8 sigma vs its sector",
-     "pushes": "reversal"
-    },
-    {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
+     "text": "Intraday range 1.5x usual",
+     "pushes": "continuation"
     }
    ],
-   "next_earnings": "2027-01-27",
+   "next_earnings": "2027-02-04",
    "news": [
     {
-     "title": "Most of the Market Is Climbing. Chip Stocks Aren't.",
-     "publisher": "Barrons.com",
-     "date": "2026-12-18",
-     "url": "https://www.barrons.com/livecoverage/stock-market-news-today-121826/card/most-of-the-market-is-climbing-chip-stocks-aren-t--K6zXBDtU6Qj3Iy65A5Rg?siteid=yhoof2&yptr=yahoo"
+     "title": "Is Fox Corporation Stock Underperforming the Nasdaq?",
+     "publisher": "Barchart",
+     "date": "2026-12-21",
+     "url": "https://www.barchart.com/story/news/9377642/is-fox-corporation-stock-underperforming-the-nasdaq"
     },
     {
-     "title": "Teradyne (TER) Shares Just Jumped, So What Is Driving Attention Now?",
-     "publisher": "Simply Wall St.",
-     "date": "2026-12-17",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/teradyne-ter-shares-just-jumped-221251562.html"
+     "title": "Goldman restarts Fox at Buy on Roku deal, Skydance at Neutral",
+     "publisher": "Investing.com",
+     "date": "2026-12-16",
+     "url": "https://finance.yahoo.com/media-advertising/articles/goldman-restarts-fox-buy-roku-171753553.html"
     },
     {
-     "title": "Teradyne Stocks Rise 6.17% as AI Chip-Test Demand Rides the Semiconductor Rebound",
-     "publisher": "GuruFocus.com",
-     "date": "2026-12-17",
-     "url": "https://finance.yahoo.com/technology/ai/articles/teradyne-stocks-rise-6-17-175559314.html"
+     "title": "Adobe upgraded, Salesforce downgraded: Wall Street's top analyst calls",
+     "publisher": "The Fly",
+     "date": "2026-12-16",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-chevron-upgraded-wall-streets-134235004.html"
     }
    ]
   },
   {
-   "ticker": "SNDK",
-   "name": "Sandisk",
-   "sector": "Information Technology",
-   "ret": 0.049342471580485325,
-   "sec_ret": 0.05711002187834002,
-   "z": -2.4374580405917574,
-   "rel_vol": 0.9634315130719481,
+   "ticker": "FOX",
+   "name": "Fox Corporation (Class B)",
+   "sector": "Communication Services",
+   "ret": 0.0487325536088159,
+   "sec_ret": 0.014161192613935114,
+   "z": 2.304616564519389,
+   "rel_vol": 0.9548708714847912,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.5263829245986805,
+   "anomaly": 0.44790712145222117,
    "is_event": false,
-   "p_cont": 0.39054342884288745,
-   "signal": "Reversal",
+   "p_cont": 0.5889645373270355,
+   "signal": "Continuation",
    "reasons": [
+    {
+     "text": "Sector effect (Communication Services)",
+     "pushes": "continuation"
+    },
     {
      "text": "Volume 1.0x its 20-day average",
      "pushes": "reversal"
     },
     {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Goes with the 20-day trend",
+     "text": "Very unusual day overall (price, volume and range together)",
      "pushes": "continuation"
     }
    ],
-   "next_earnings": "2027-02-10",
+   "next_earnings": "2027-02-04",
    "news": [
     {
-     "title": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks",
-     "publisher": "Yahoo Finance",
-     "date": "2026-12-18",
-     "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-micron-guidance-dissapoints-135518820.html"
+     "title": "Is Fox Corporation Stock Underperforming the Nasdaq?",
+     "publisher": "Barchart",
+     "date": "2026-12-21",
+     "url": "https://www.barchart.com/story/news/9377642/is-fox-corporation-stock-underperforming-the-nasdaq"
     },
     {
-     "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today\u2019s Market",
-     "publisher": "Barrons.com",
-     "date": "2026-12-18",
-     "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo"
+     "title": "Is News Corporation Stock Underperforming the S&P 500?",
+     "publisher": "Barchart",
+     "date": "2026-12-21",
+     "url": "https://www.barchart.com/story/news/9375372/is-news-corporation-stock-underperforming-the-s-p-500"
     },
     {
-     "title": "Tech, Media & Telecom Roundup: Market Talk",
-     "publisher": "The Wall Street Journal",
+     "title": "Reddit Soars 6% as Analysts Cheer Google Talks Update: \u201cOur Conversations Are Ongoing\u201d",
+     "publisher": "TIKR",
      "date": "2026-12-18",
-     "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-adb085d5?siteid=yhoof2&yptr=yahoo"
+     "url": "https://www.tikr.com/blog/reddit-soars-6-as-analysts-cheer-google-talks-update-our-conversations-are-ongoing?ref=yahoofinance&tlnk=yf-261218-3c5mx9g6"
+    }
+   ]
+  },
+  {
+   "ticker": "ULTA",
+   "name": "Ulta Beauty",
+   "sector": "Consumer Discretionary",
+   "ret": -0.03767883693813834,
+   "sec_ret": 0.0012095460556496018,
+   "z": -2.097918633708062,
+   "rel_vol": 1.1700757307665086,
+   "earnings": 0,
+   "surprise": null,
+   "anomaly": 0.44632256568443746,
+   "is_event": false,
+   "p_cont": 0.4829742529802027,
+   "signal": "Unclear",
+   "reasons": [
+    {
+     "text": "Very unusual day overall (price, volume and range together)",
+     "pushes": "continuation"
+    },
+    {
+     "text": "Volume 1.2x its 20-day average",
+     "pushes": "reversal"
+    },
+    {
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
+    }
+   ],
+   "next_earnings": "2027-03-11",
+   "news": [
+    {
+     "title": "Ulta Beauty (ULTA) Stock Looks Fully Priced On Cash Flow",
+     "publisher": "Simply Wall St.",
+     "date": "2026-12-18",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ulta-beauty-ulta-stock-looks-221236655.html"
+    },
+    {
+     "title": "How Prequel Launch Will Impact Ulta Beauty (ULTA) Investors",
+     "publisher": "Simply Wall St.",
+     "date": "2026-12-18",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/prequel-launch-impact-ulta-beauty-211828645.html"
+    },
+    {
+     "title": "Ulta Beauty (ULTA) Brings Wellness Push to 1,200 Stores With New Brand Rollouts",
+     "publisher": "Simply Wall St.",
+     "date": "2026-12-18",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ulta-beauty-ulta-brings-wellness-011807387.html"
     }
    ]
   }
