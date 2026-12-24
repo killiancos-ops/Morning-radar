@@ -1,21 +1,25 @@
 {
- "as_of": "2026-12-21",
+ "as_of": "2026-12-23",
  "alerts": [
   {
-   "ticker": "HAS",
-   "name": "Hasbro",
-   "sector": "Consumer Discretionary",
-   "ret": -0.06496398392212244,
-   "sec_ret": 0.0012095460556496018,
-   "z": -3.016467745826245,
-   "rel_vol": 1.739227865235141,
+   "ticker": "PNW",
+   "name": "Pinnacle West Capital",
+   "sector": "Utilities",
+   "ret": -0.012593724115916749,
+   "sec_ret": 0.006033843597412769,
+   "z": -1.9518560879834368,
+   "rel_vol": 2.0697498716152816,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.525647095157677,
+   "anomaly": 0.4620469632523138,
    "is_event": false,
-   "p_cont": 0.5235232838776566,
+   "p_cont": 0.4967054422186511,
    "signal": "Unclear",
    "reasons": [
+    {
+     "text": "Sector +0.6% on the day",
+     "pushes": "reversal"
+    },
     {
      "text": "Very unusual day overall (price, volume and range together)",
      "pushes": "continuation"
@@ -23,51 +27,97 @@
     {
      "text": "No EPS surprise data",
      "pushes": "reversal"
-    },
-    {
-     "text": "Sector +0.1% on the day",
-     "pushes": "continuation"
     }
    ],
-   "next_earnings": "2027-02-09",
+   "next_earnings": "2027-02-25",
    "news": [
     {
-     "title": "Hasbro (HAS) Advances While Market Declines: Some Information for Investors",
+     "title": "Can PNW Balance Financial Flexibility With Growing Capital Needs?",
      "publisher": "Zacks",
-     "date": "2026-12-22",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/hasbro-advances-while-market-declines-221504610.html"
+     "date": "2026-12-23",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/pnw-balance-financial-flexibility-growing-152700692.html"
     },
     {
-     "title": "Hasbro Was the S&P 500\u2019s Worst Stock Monday, Days Before Christmas",
+     "title": "Friday\u2019s Biggest Dividend Stock Calls From Wall Street: Citigroup, DT Midstream, Southern Copper, Wells Fargo and More",
      "publisher": "24/7 Wall St.",
-     "date": "2026-12-22",
-     "url": "https://247wallst.com/investing/2026/12/22/hasbro-was-the-sp-500s-worst-stock-monday-days-before-christmas/"
+     "date": "2026-12-18",
+     "url": "https://247wallst.com/investing/2026/12/18/fridays-biggest-dividend-stock-calls-from-wall-street-citigroup-dt-midstream-southern-copper-wells-fargo-and-more/"
     },
     {
-     "title": "Can Hasbro's $700M Licensing Engine Accelerate Growth in 2027?",
-     "publisher": "Zacks",
-     "date": "2026-12-22",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/hasbros-700m-licensing-engine-accelerate-154900441.html"
+     "title": "Comcast upgraded, McCormick downgraded: Wall Street's top analyst calls",
+     "publisher": "The Fly",
+     "date": "2026-12-15",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-downgraded-block-upgraded-wall-134911563.html"
     }
    ]
   },
   {
-   "ticker": "GM",
-   "name": "General Motors",
+   "ticker": "EBAY",
+   "name": "eBay Inc.",
    "sector": "Consumer Discretionary",
-   "ret": 0.0743831015811316,
-   "sec_ret": 0.0012095460556496018,
-   "z": 3.3647728555780203,
-   "rel_vol": 1.4155451113563133,
+   "ret": -0.027983726673783793,
+   "sec_ret": 0.0026253180368109863,
+   "z": -1.5027781190949572,
+   "rel_vol": 0.6066697073044033,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.524588535241508,
+   "anomaly": 0.4306657251297986,
    "is_event": false,
-   "p_cont": 0.5495494112764756,
+   "p_cont": 0.4164439326970634,
+   "signal": "Reversal",
+   "reasons": [
+    {
+     "text": "Volume 0.6x its 20-day average",
+     "pushes": "reversal"
+    },
+    {
+     "text": "Intraday range 0.7x usual",
+     "pushes": "continuation"
+    },
+    {
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
+    }
+   ],
+   "next_earnings": "2027-02-24",
+   "news": [
+    {
+     "title": "Erste Downgrades eBay Stock as GameStop's 9.9% Stake Adds Risk",
+     "publisher": "GuruFocus.com",
+     "date": "2026-12-23",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/erste-downgrades-ebay-stock-gamestops-204033257.html"
+    },
+    {
+     "title": "Strategy Eliminated eBay (EBAY) Position as Stock Reaches Valuation Targets",
+     "publisher": "Insider Monkey",
+     "date": "2026-12-23",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-eliminated-ebay-ebay-position-172843886.html"
+    },
+    {
+     "title": "Top Internet Retailers Ranked for Holiday Shopping by Bank of America",
+     "publisher": "Investing.com",
+     "date": "2026-12-23",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/top-internet-retailers-ranked-holiday-172016451.html"
+    }
+   ]
+  },
+  {
+   "ticker": "CASY",
+   "name": "Casey's",
+   "sector": "Consumer Staples",
+   "ret": 0.030845917311994597,
+   "sec_ret": 0.00466125132306594,
+   "z": 1.85612813449082,
+   "rel_vol": 0.7394754931572479,
+   "earnings": 0,
+   "surprise": null,
+   "anomaly": 0.4253465139383055,
+   "is_event": false,
+   "p_cont": 0.5282962262423558,
    "signal": "Unclear",
    "reasons": [
     {
-     "text": "Very unusual day overall (price, volume and range together)",
+     "text": "Intraday range 1.2x usual",
      "pushes": "continuation"
     },
     {
@@ -75,399 +125,99 @@
      "pushes": "reversal"
     },
     {
-     "text": "Sector +0.1% on the day",
+     "text": "S&P 500 +0.8% on the day",
      "pushes": "continuation"
     }
    ],
-   "next_earnings": "2027-01-27",
+   "next_earnings": "2027-03-08",
    "news": [
     {
-     "title": "Here's Why General Motors (GM) Fell More Than Broader Market",
-     "publisher": "Zacks",
+     "title": "Casey's Just Raised Its Outlook. Is This Pizza-Powered Stock a Buy Before 2027?",
+     "publisher": "Motley Fool",
      "date": "2026-12-22",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-general-motors-gm-214504393.html"
+     "url": "https://www.fool.com/investing/2026/12/22/caseys-just-raised-its-outlook-is-this-pizza-powered-stock-a-buy-before-2027/"
     },
     {
-     "title": "Sector Update: Consumer Stocks Rise Late Afternoon",
-     "publisher": "MT Newswires",
-     "date": "2026-12-22",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-afternoon-205347248.html"
+     "title": "Casey's Sells a Lot of Gas, but Most of Its Profit Comes From Inside the Store",
+     "publisher": "Motley Fool",
+     "date": "2026-12-21",
+     "url": "https://www.fool.com/investing/2026/12/21/caseys-sells-gas-most-of-profit-comes-from-inside-store/"
     },
     {
-     "title": "Is GM Stock Riskier Than Its Price Suggests?",
-     "publisher": "Trefis",
-     "date": "2026-12-22",
-     "url": "https://www.trefis.com/stock/gm/articles/637514/is-gm-stock-riskier-than-its-price-suggests/2026-12-22"
+     "title": "Home for the Holidays: 3 Stocks That Could Benefit From Holiday Road Trips",
+     "publisher": "MarketBeat",
+     "date": "2026-12-21",
+     "url": "https://www.marketbeat.com/articles/home-for-the-holidays-3-stocks-that-could-benefit-from-holiday-road-trips/?utm_source=yahoofinance&utm_medium=yahoofinance"
     }
    ]
   },
   {
-   "ticker": "AMGN",
-   "name": "Amgen",
-   "sector": "Health Care",
-   "ret": -0.011376547850649121,
-   "sec_ret": 0.004139318743720644,
-   "z": -1.9903203165196781,
-   "rel_vol": 0.6824266749859147,
+   "ticker": "NDSN",
+   "name": "Nordson Corporation",
+   "sector": "Industrials",
+   "ret": -0.005485439154036875,
+   "sec_ret": 0.012797433619134546,
+   "z": -1.6271602421753424,
+   "rel_vol": 0.7387310200390309,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.4932355169749274,
+   "anomaly": 0.4097730062833857,
    "is_event": false,
-   "p_cont": 0.5118608608453648,
-   "signal": "Unclear",
+   "p_cont": 0.34774701032091365,
+   "signal": "Reversal",
    "reasons": [
     {
      "text": "Volume 0.7x its 20-day average",
      "pushes": "reversal"
     },
     {
-     "text": "Very unusual day overall (price, volume and range together)",
-     "pushes": "continuation"
+     "text": "Move of -1.6 sigma vs its sector",
+     "pushes": "reversal"
     },
     {
      "text": "No EPS surprise data",
      "pushes": "reversal"
     }
    ],
-   "next_earnings": "2027-02-02",
+   "next_earnings": null,
    "news": [
     {
-     "title": "Amgen Inks $7.1B Deal to Develop Small Interfering RNA Medicines",
+     "title": "Nordson Gains From Advanced Technology Strength: Can the Momentum Sustain?",
      "publisher": "Zacks",
-     "date": "2026-12-22",
-     "url": "https://finance.yahoo.com/healthcare/articles/amgen-inks-7-1b-deal-153000165.html"
-    },
-    {
-     "title": "Amgen partners with Souffl\u00e9 in $7.1bn siRNA medicines discovery deal",
-     "publisher": "Pharmaceutical Technology",
-     "date": "2026-12-22",
-     "url": "https://www.pharmaceutical-technology.com/news/amgen-souffle-sirna-medicines-discovery/"
-    },
-    {
-     "title": "Amgen partners with Souffl\u00e9 in $7.1bn siRNA medicines discovery deal",
-     "publisher": "Hospital Management",
-     "date": "2026-12-22",
-     "url": "https://www.hospitalmanagement.net/news/amgen-souffle-sirna-medicines-discovery/"
-    }
-   ]
-  },
-  {
-   "ticker": "CSGP",
-   "name": "CoStar Group",
-   "sector": "Real Estate",
-   "ret": 0.08765600997682377,
-   "sec_ret": 0.0015271658405242583,
-   "z": 2.579144356674308,
-   "rel_vol": 1.2136669417536456,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.48812298151880834,
-   "is_event": false,
-   "p_cont": 0.5060391927251529,
-   "signal": "Unclear",
-   "reasons": [
-    {
-     "text": "Very unusual day overall (price, volume and range together)",
-     "pushes": "continuation"
-    },
-    {
-     "text": "Intraday range 2.1x usual",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Volume 1.2x its 20-day average",
-     "pushes": "reversal"
-    }
-   ],
-   "next_earnings": "2027-02-23",
-   "news": [
-    {
-     "title": "A 118-Year-Old Carmaker Beat the Hottest AI IPO on Their First Day in the Nasdaq-100",
-     "publisher": "24/7 Wall St.",
-     "date": "2026-12-22",
-     "url": "https://247wallst.com/investing/2026/12/22/a-118-year-old-carmaker-beat-the-hottest-ai-ipo-on-their-first-day-in-the-nasdaq-100/"
-    },
-    {
-     "title": "CoStar Group (CSGP) Gets a Major Boost From AI Boom. Here\u2019s What You Need to Know",
-     "publisher": "Insider Monkey",
-     "date": "2026-12-22",
-     "url": "https://finance.yahoo.com/real-estate/articles/costar-group-csgp-gets-major-043057378.html"
-    },
-    {
-     "title": "CoStar Group (CSGP) Stock Looks Overvalued Even With Growth Hopes",
-     "publisher": "Simply Wall St.",
-     "date": "2026-12-15",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/costar-group-csgp-stock-looks-231925693.html"
-    }
-   ]
-  },
-  {
-   "ticker": "CLX",
-   "name": "Clorox",
-   "sector": "Consumer Staples",
-   "ret": -0.043235332965735895,
-   "sec_ret": -0.011206907805525246,
-   "z": -1.8960422512777826,
-   "rel_vol": 1.0997150056928142,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.48398662005032467,
-   "is_event": false,
-   "p_cont": 0.5116558135534569,
-   "signal": "Unclear",
-   "reasons": [
-    {
-     "text": "Very unusual day overall (price, volume and range together)",
-     "pushes": "continuation"
-    },
-    {
-     "text": "Volume 1.1x its 20-day average",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Sector -1.1% on the day",
-     "pushes": "continuation"
-    }
-   ],
-   "next_earnings": "2027-02-02",
-   "news": [
-    {
-     "title": "Are Options Traders Betting on a Big Move in The Clorox Company Stock?",
-     "publisher": "Zacks",
-     "date": "2026-12-22",
-     "url": "https://finance.yahoo.com/markets/options/articles/options-traders-betting-big-move-122200423.html"
-    },
-    {
-     "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar \u2014 Here Are 4 Other Stock Picks For 2027",
-     "publisher": "Stocktwits",
-     "date": "2026-12-22",
-     "url": "https://stocktwits.com/news-articles/markets/equity/2027-stocks-to-watch-avgo-lhx-clx-lpla-dvn-morningstar/cNdWCu6RaEo"
-    },
-    {
-     "title": "How Is Clorox\u2019s Stock Performance Compared to Other Consumer Staples Stocks",
-     "publisher": "Barchart",
-     "date": "2026-12-21",
-     "url": "https://www.barchart.com/story/news/9377616/how-is-cloroxs-stock-performance-compared-to-other-consumer-staples-stocks"
-    }
-   ]
-  },
-  {
-   "ticker": "F",
-   "name": "Ford Motor Company",
-   "sector": "Consumer Discretionary",
-   "ret": 0.05396293101597438,
-   "sec_ret": 0.0012095460556496018,
-   "z": 2.8324130361882323,
-   "rel_vol": 1.1555778199640674,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.47757175724120765,
-   "is_event": false,
-   "p_cont": 0.5609090048684032,
-   "signal": "Continuation",
-   "reasons": [
-    {
-     "text": "Very unusual day overall (price, volume and range together)",
-     "pushes": "continuation"
-    },
-    {
-     "text": "Intraday range 1.5x usual",
-     "pushes": "continuation"
-    },
-    {
-     "text": "Volume 1.2x its 20-day average",
-     "pushes": "reversal"
-    }
-   ],
-   "next_earnings": "2027-02-10",
-   "news": [
-    {
-     "title": "In the Late 1970s, a Young Reporter Lived in His Ford Fairmont and Says He Still Put $100 a Month Into a Mutual Fund. His Name Was Jim Cramer, and Decades Later He Said He\u2019d Never Taken Out a Dime",
-     "publisher": "24/7 Wall St.",
      "date": "2026-12-23",
-     "url": "https://247wallst.com/investing/2026/12/22/in-the-late-1970s-a-young-reporter-lived-in-his-ford-fairmont-and-says-he-still-put-100-a-month-into-a-mutual-fund-his-name-was-jim-cramer-and-decades-later-he-said-hed-never-taken-out-a-dime/"
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nordson-gains-advanced-technology-strength-154400243.html"
     },
     {
-     "title": "Ford and Ram face a growing problem that could help buyers",
-     "publisher": "TheStreet",
-     "date": "2026-12-22",
-     "url": "https://www.thestreet.com/automotive/ford-and-ram-face-a-growing-problem-that-could-help-buyers"
+     "title": "Nordson\u2019s Record Year Sets a High Bar for a Stock Already Up 35% in 2026",
+     "publisher": "MarketBeat",
+     "date": "2026-12-23",
+     "url": "https://www.marketbeat.com/articles/nordsons-record-year-sets-a-high-bar-for-a-stock-already-up-35-in-2026/?utm_source=yahoofinance&utm_medium=yahoofinance"
     },
     {
-     "title": "Ford (F) Recalls 340,000 Mustangs As Exhaust Leak Lawsuit Adds Pressure",
-     "publisher": "Simply Wall St.",
-     "date": "2026-12-22",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/ford-f-recalls-340-000-181227270.html"
-    }
-   ]
-  },
-  {
-   "ticker": "TGT",
-   "name": "Target Corporation",
-   "sector": "Consumer Staples",
-   "ret": -0.04579511662048241,
-   "sec_ret": -0.011206907805525246,
-   "z": -2.159289623062792,
-   "rel_vol": 1.0521207776747261,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.47364072108518757,
-   "is_event": false,
-   "p_cont": 0.5075378740327298,
-   "signal": "Unclear",
-   "reasons": [
-    {
-     "text": "Volume 1.1x its 20-day average",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Very unusual day overall (price, volume and range together)",
-     "pushes": "continuation"
-    },
-    {
-     "text": "Sector -1.1% on the day",
-     "pushes": "continuation"
-    }
-   ],
-   "next_earnings": "2027-03-03",
-   "news": [
-    {
-     "title": "Stark Enterprises sells Jackson Twp. shopping plaza, new stores coming",
-     "publisher": "The Repository",
-     "date": "2026-12-22",
-     "url": "https://www.cantonrep.com/story/business/2026/12/22/stark-enterprises-sells-belden-park-crossings-shopping-center/93346290007/"
-    },
-    {
-     "title": "Why Buying 27 Grocery Staples at Target Made Me Rethink My Shopping Strategy",
-     "publisher": "The Penny Hoarder",
-     "date": "2026-12-22",
-     "url": "https://finance.yahoo.com/news/bought-27-grocery-staples-target-160553836.html"
-    },
-    {
-     "title": "Meet the Dividend Stock That Keeps Raising Its Payout No Matter What the Market Does",
-     "publisher": "Motley Fool",
-     "date": "2026-12-22",
-     "url": "https://www.fool.com/investing/2026/12/22/meet-the-dividend-stock-that-keeps-raising-its-payout-no-matter-what-the-market-does/"
-    }
-   ]
-  },
-  {
-   "ticker": "FOXA",
-   "name": "Fox Corporation (Class A)",
-   "sector": "Communication Services",
-   "ret": 0.04881619492356437,
-   "sec_ret": 0.014161192613935114,
-   "z": 2.278196364198051,
-   "rel_vol": 0.9298402469677288,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.4492544710784631,
-   "is_event": false,
-   "p_cont": 0.6021738828114903,
-   "signal": "Continuation",
-   "reasons": [
-    {
-     "text": "Sector effect (Communication Services)",
-     "pushes": "continuation"
-    },
-    {
-     "text": "Very unusual day overall (price, volume and range together)",
-     "pushes": "continuation"
-    },
-    {
-     "text": "Volume 0.9x its 20-day average",
-     "pushes": "reversal"
-    }
-   ],
-   "next_earnings": "2027-02-04",
-   "news": [
-    {
-     "title": "Why Are Investors Paying A Premium For TKO Stock?",
-     "publisher": "Trefis",
-     "date": "2026-12-22",
-     "url": "https://www.trefis.com/stock/tko/articles/637540/why-are-investors-paying-a-premium-for-tko-stock/2026-12-22"
-    },
-    {
-     "title": "Is Fox Corporation Stock Underperforming the Nasdaq?",
-     "publisher": "Barchart",
-     "date": "2026-12-21",
-     "url": "https://www.barchart.com/story/news/9377642/is-fox-corporation-stock-underperforming-the-nasdaq"
-    },
-    {
-     "title": "Goldman restarts Fox at Buy on Roku deal, Skydance at Neutral",
-     "publisher": "Investing.com",
-     "date": "2026-12-16",
-     "url": "https://finance.yahoo.com/media-advertising/articles/goldman-restarts-fox-buy-roku-171753553.html"
-    }
-   ]
-  },
-  {
-   "ticker": "FOX",
-   "name": "Fox Corporation (Class B)",
-   "sector": "Communication Services",
-   "ret": 0.0487325536088159,
-   "sec_ret": 0.014161192613935114,
-   "z": 2.304616574541526,
-   "rel_vol": 0.9548708714847912,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.44805967841020067,
-   "is_event": false,
-   "p_cont": 0.5691188201685718,
-   "signal": "Continuation",
-   "reasons": [
-    {
-     "text": "Very unusual day overall (price, volume and range together)",
-     "pushes": "continuation"
-    },
-    {
-     "text": "Volume 1.0x its 20-day average",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Sector effect (Communication Services)",
-     "pushes": "continuation"
-    }
-   ],
-   "next_earnings": "2027-02-04",
-   "news": [
-    {
-     "title": "Why Are Investors Paying A Premium For TKO Stock?",
-     "publisher": "Trefis",
-     "date": "2026-12-22",
-     "url": "https://www.trefis.com/stock/tko/articles/637540/why-are-investors-paying-a-premium-for-tko-stock/2026-12-22"
-    },
-    {
-     "title": "Is News Corporation Stock Underperforming the Nasdaq?",
+     "title": "How Is Nordson Stock Performance Compared to Other Industrial Stocks",
      "publisher": "Barchart",
      "date": "2026-12-22",
-     "url": "https://www.barchart.com/story/news/9391797/is-news-corporation-stock-underperforming-the-nasdaq"
-    },
-    {
-     "title": "Is Fox Corporation Stock Underperforming the Nasdaq?",
-     "publisher": "Barchart",
-     "date": "2026-12-21",
-     "url": "https://www.barchart.com/story/news/9377642/is-fox-corporation-stock-underperforming-the-nasdaq"
+     "url": "https://www.barchart.com/story/news/9391092/how-is-nordson-stock-performance-compared-to-other-industrial-stocks"
     }
    ]
   },
   {
-   "ticker": "ULTA",
-   "name": "Ulta Beauty",
+   "ticker": "LULU",
+   "name": "Lululemon Athletica",
    "sector": "Consumer Discretionary",
-   "ret": -0.03767883693813834,
-   "sec_ret": 0.0012095460556496018,
-   "z": -2.0979186613356124,
-   "rel_vol": 1.1700757307665086,
+   "ret": 0.04099882426961088,
+   "sec_ret": 0.0026253180368109863,
+   "z": 1.548707328021059,
+   "rel_vol": 0.8580179246157907,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.44678225057332943,
+   "anomaly": 0.3941946036659323,
    "is_event": false,
-   "p_cont": 0.5176901437347255,
+   "p_cont": 0.48569505713936945,
    "signal": "Unclear",
    "reasons": [
     {
-     "text": "Very unusual day overall (price, volume and range together)",
+     "text": "Intraday range 1.1x usual",
      "pushes": "continuation"
     },
     {
@@ -475,29 +225,29 @@
      "pushes": "reversal"
     },
     {
-     "text": "Volume 1.2x its 20-day average",
+     "text": "Very unusual day overall (price, volume and range together)",
      "pushes": "reversal"
     }
    ],
-   "next_earnings": "2027-03-11",
+   "next_earnings": "2027-03-16",
    "news": [
     {
-     "title": "Is ELF Stock's Fall A Bargain Or A Warning?",
-     "publisher": "Trefis",
-     "date": "2026-12-22",
-     "url": "https://www.trefis.com/stock/elf/articles/637472/is-elf-stock-s-fall-a-bargain-or-a-warning/2026-12-22"
+     "title": "Why lululemon athletica (LULU) Is Getting Fresh Attention Today",
+     "publisher": "Simply Wall St.",
+     "date": "2026-12-23",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-lululemon-athletica-lulu-getting-221047259.html"
     },
     {
-     "title": "Ulta Beauty (ULTA) Stock Looks Fully Priced On Cash Flow",
-     "publisher": "Simply Wall St.",
-     "date": "2026-12-18",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/ulta-beauty-ulta-stock-looks-221236655.html"
+     "title": "Coca-Cola vs. Lululemon: Coca-Cola Is Raising Its Profit Outlook While Lululemon Faces a Major Reset. Which Stock Wins in 2027?",
+     "publisher": "Motley Fool",
+     "date": "2026-12-23",
+     "url": "https://www.fool.com/coverage/better-buy/2026/12/23/coca-cola-vs-lululemon-athletica-which-stock-is-a-better-buy-for-2027/"
     },
     {
-     "title": "How Prequel Launch Will Impact Ulta Beauty (ULTA) Investors",
-     "publisher": "Simply Wall St.",
-     "date": "2026-12-18",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/prequel-launch-impact-ulta-beauty-211828645.html"
+     "title": "Lululemon vs. Nike: Which Beaten-Down Stock Is the Better Buy for 2027?",
+     "publisher": "Motley Fool",
+     "date": "2026-12-23",
+     "url": "https://www.fool.com/investing/2026/12/22/lululemon-vs-nike-which-beaten-down-stock-is-the-better-buy-for-2027/"
     }
    ]
   }
