@@ -1,169 +1,69 @@
 {
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "alerts": [
   {
-   "ticker": "PNW",
-   "name": "Pinnacle West Capital",
-   "sector": "Utilities",
-   "ret": -0.012593724115916749,
-   "sec_ret": 0.006033843597412769,
-   "z": -1.9518560879834368,
-   "rel_vol": 2.0697498716152816,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.4620469632523138,
-   "is_event": false,
-   "p_cont": 0.4967054422186511,
-   "signal": "Unclear",
-   "reasons": [
-    {
-     "text": "Sector +0.6% on the day",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Very unusual day overall (price, volume and range together)",
-     "pushes": "continuation"
-    },
-    {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
-    }
-   ],
-   "next_earnings": "2027-02-25",
-   "news": [
-    {
-     "title": "Can PNW Balance Financial Flexibility With Growing Capital Needs?",
-     "publisher": "Zacks",
-     "date": "2026-12-23",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/pnw-balance-financial-flexibility-growing-152700692.html"
-    },
-    {
-     "title": "Friday\u2019s Biggest Dividend Stock Calls From Wall Street: Citigroup, DT Midstream, Southern Copper, Wells Fargo and More",
-     "publisher": "24/7 Wall St.",
-     "date": "2026-12-18",
-     "url": "https://247wallst.com/investing/2026/12/18/fridays-biggest-dividend-stock-calls-from-wall-street-citigroup-dt-midstream-southern-copper-wells-fargo-and-more/"
-    },
-    {
-     "title": "Comcast upgraded, McCormick downgraded: Wall Street's top analyst calls",
-     "publisher": "The Fly",
-     "date": "2026-12-15",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-downgraded-block-upgraded-wall-134911563.html"
-    }
-   ]
-  },
-  {
-   "ticker": "EBAY",
-   "name": "eBay Inc.",
+   "ticker": "TPR",
+   "name": "Tapestry, Inc.",
    "sector": "Consumer Discretionary",
-   "ret": -0.027983726673783793,
-   "sec_ret": 0.0026253180368109863,
-   "z": -1.5027781190949572,
-   "rel_vol": 0.6066697073044033,
+   "ret": 0.05791783037822751,
+   "sec_ret": 0.005236952021103303,
+   "z": 2.4285886662221863,
+   "rel_vol": 0.9048327421138955,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.4306657251297986,
+   "anomaly": 0.4796702297048716,
    "is_event": false,
-   "p_cont": 0.4164439326970634,
+   "p_cont": 0.42130542107974733,
    "signal": "Reversal",
    "reasons": [
     {
-     "text": "Volume 0.6x its 20-day average",
+     "text": "Volume 0.9x its 20-day average",
      "pushes": "reversal"
     },
     {
-     "text": "Intraday range 0.7x usual",
+     "text": "Move of +2.4 sigma vs its sector",
      "pushes": "continuation"
     },
     {
-     "text": "No EPS surprise data",
+     "text": "Intraday range 1.6x usual",
      "pushes": "reversal"
     }
    ],
-   "next_earnings": "2027-02-24",
+   "next_earnings": "2027-02-04",
    "news": [
     {
-     "title": "Erste Downgrades eBay Stock as GameStop's 9.9% Stake Adds Risk",
-     "publisher": "GuruFocus.com",
-     "date": "2026-12-23",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/erste-downgrades-ebay-stock-gamestops-204033257.html"
+     "title": "Is Tapestry Stock Underperforming the Dow?",
+     "publisher": "Barchart",
+     "date": "2026-12-24",
+     "url": "https://www.barchart.com/story/news/9427481/is-tapestry-stock-underperforming-the-dow"
     },
     {
-     "title": "Strategy Eliminated eBay (EBAY) Position as Stock Reaches Valuation Targets",
-     "publisher": "Insider Monkey",
-     "date": "2026-12-23",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-eliminated-ebay-ebay-position-172843886.html"
+     "title": "FIGS Stock Soars 70% in Three Months: Should You Stay Invested?",
+     "publisher": "Zacks",
+     "date": "2026-12-24",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/figs-stock-soars-70-three-134000707.html"
     },
     {
-     "title": "Top Internet Retailers Ranked for Holiday Shopping by Bank of America",
-     "publisher": "Investing.com",
+     "title": "Is Nike Stock Still Worth Holding?",
+     "publisher": "Trefis",
      "date": "2026-12-23",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/top-internet-retailers-ranked-holiday-172016451.html"
+     "url": "https://www.trefis.com/stock/nke/articles/638141/is-nike-stock-still-worth-holding/2026-12-23"
     }
    ]
   },
   {
-   "ticker": "CASY",
-   "name": "Casey's",
-   "sector": "Consumer Staples",
-   "ret": 0.030845917311994597,
-   "sec_ret": 0.00466125132306594,
-   "z": 1.85612813449082,
-   "rel_vol": 0.7394754931572479,
+   "ticker": "LVS",
+   "name": "Las Vegas Sands",
+   "sector": "Consumer Discretionary",
+   "ret": 0.03976147578192624,
+   "sec_ret": 0.005236952021103303,
+   "z": 1.7470294525200718,
+   "rel_vol": 0.726476683619609,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.4253465139383055,
+   "anomaly": 0.45154782632433166,
    "is_event": false,
-   "p_cont": 0.5282962262423558,
-   "signal": "Unclear",
-   "reasons": [
-    {
-     "text": "Intraday range 1.2x usual",
-     "pushes": "continuation"
-    },
-    {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
-    },
-    {
-     "text": "S&P 500 +0.8% on the day",
-     "pushes": "continuation"
-    }
-   ],
-   "next_earnings": "2027-03-08",
-   "news": [
-    {
-     "title": "Casey's Just Raised Its Outlook. Is This Pizza-Powered Stock a Buy Before 2027?",
-     "publisher": "Motley Fool",
-     "date": "2026-12-22",
-     "url": "https://www.fool.com/investing/2026/12/22/caseys-just-raised-its-outlook-is-this-pizza-powered-stock-a-buy-before-2027/"
-    },
-    {
-     "title": "Casey's Sells a Lot of Gas, but Most of Its Profit Comes From Inside the Store",
-     "publisher": "Motley Fool",
-     "date": "2026-12-21",
-     "url": "https://www.fool.com/investing/2026/12/21/caseys-sells-gas-most-of-profit-comes-from-inside-store/"
-    },
-    {
-     "title": "Home for the Holidays: 3 Stocks That Could Benefit From Holiday Road Trips",
-     "publisher": "MarketBeat",
-     "date": "2026-12-21",
-     "url": "https://www.marketbeat.com/articles/home-for-the-holidays-3-stocks-that-could-benefit-from-holiday-road-trips/?utm_source=yahoofinance&utm_medium=yahoofinance"
-    }
-   ]
-  },
-  {
-   "ticker": "NDSN",
-   "name": "Nordson Corporation",
-   "sector": "Industrials",
-   "ret": -0.005485439154036875,
-   "sec_ret": 0.012797433619134546,
-   "z": -1.6271602421753424,
-   "rel_vol": 0.7387310200390309,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.4097730062833857,
-   "is_event": false,
-   "p_cont": 0.34774701032091365,
+   "p_cont": 0.43739309042535773,
    "signal": "Reversal",
    "reasons": [
     {
@@ -171,7 +71,7 @@
      "pushes": "reversal"
     },
     {
-     "text": "Move of -1.6 sigma vs its sector",
+     "text": "Goes against the 20-day trend",
      "pushes": "reversal"
     },
     {
@@ -179,75 +79,75 @@
      "pushes": "reversal"
     }
    ],
-   "next_earnings": null,
+   "next_earnings": "2027-01-27",
    "news": [
     {
-     "title": "Nordson Gains From Advanced Technology Strength: Can the Momentum Sustain?",
-     "publisher": "Zacks",
-     "date": "2026-12-23",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nordson-gains-advanced-technology-strength-154400243.html"
+     "title": "3 Dirt Cheap Consumer Stocks Trading Below Their Historical Valuations",
+     "publisher": "Motley Fool",
+     "date": "2026-12-24",
+     "url": "https://www.fool.com/investing/2026/12/24/dirt-cheap-consumer-stocks-trading-below-valuations-lvs-sfm-stz/"
     },
     {
-     "title": "Nordson\u2019s Record Year Sets a High Bar for a Stock Already Up 35% in 2026",
-     "publisher": "MarketBeat",
+     "title": "Flutter vs DraftKings vs Churchill Downs: how the numbers compare",
+     "publisher": "Investing.com",
      "date": "2026-12-23",
-     "url": "https://www.marketbeat.com/articles/nordsons-record-year-sets-a-high-bar-for-a-stock-already-up-35-in-2026/?utm_source=yahoofinance&utm_medium=yahoofinance"
+     "url": "https://finance.yahoo.com/markets/stocks/articles/flutter-vs-draftkings-vs-churchill-205445377.html"
     },
     {
-     "title": "How Is Nordson Stock Performance Compared to Other Industrial Stocks",
-     "publisher": "Barchart",
-     "date": "2026-12-22",
-     "url": "https://www.barchart.com/story/news/9391092/how-is-nordson-stock-performance-compared-to-other-industrial-stocks"
+     "title": "Las Vegas Sands Stock Sinks to Its Lowest Since April 2025 After a Citi Cut",
+     "publisher": "24/7 Wall St.",
+     "date": "2026-12-17",
+     "url": "https://247wallst.com/investing/2026/12/17/las-vegas-sands-stock-sinks-to-its-lowest-since-april-2025-after-a-citi-cut/"
     }
    ]
   },
   {
-   "ticker": "LULU",
-   "name": "Lululemon Athletica",
-   "sector": "Consumer Discretionary",
-   "ret": 0.04099882426961088,
-   "sec_ret": 0.0026253180368109863,
-   "z": 1.548707328021059,
-   "rel_vol": 0.8580179246157907,
+   "ticker": "GNRC",
+   "name": "Generac",
+   "sector": "Industrials",
+   "ret": 0.064099183757794,
+   "sec_ret": 0.006466134487342012,
+   "z": 1.8344429817003587,
+   "rel_vol": 1.3631867534977329,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.3941946036659323,
+   "anomaly": 0.4171588142264888,
    "is_event": false,
-   "p_cont": 0.48569505713936945,
+   "p_cont": 0.5291901995040499,
    "signal": "Unclear",
    "reasons": [
-    {
-     "text": "Intraday range 1.1x usual",
-     "pushes": "continuation"
-    },
     {
      "text": "No EPS surprise data",
      "pushes": "reversal"
     },
     {
-     "text": "Very unusual day overall (price, volume and range together)",
-     "pushes": "reversal"
+     "text": "Move of +1.8 sigma vs its sector",
+     "pushes": "continuation"
+    },
+    {
+     "text": "Goes with the 20-day trend",
+     "pushes": "continuation"
     }
    ],
-   "next_earnings": "2027-03-16",
+   "next_earnings": "2027-02-10",
    "news": [
     {
-     "title": "Why lululemon athletica (LULU) Is Getting Fresh Attention Today",
-     "publisher": "Simply Wall St.",
-     "date": "2026-12-23",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/why-lululemon-athletica-lulu-getting-221047259.html"
+     "title": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally",
+     "publisher": "Motley Fool",
+     "date": "2026-12-24",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
     },
     {
-     "title": "Coca-Cola vs. Lululemon: Coca-Cola Is Raising Its Profit Outlook While Lululemon Faces a Major Reset. Which Stock Wins in 2027?",
-     "publisher": "Motley Fool",
-     "date": "2026-12-23",
-     "url": "https://www.fool.com/coverage/better-buy/2026/12/23/coca-cola-vs-lululemon-athletica-which-stock-is-a-better-buy-for-2027/"
+     "title": "S&P 500 Takes Off on a Christmas Eve Flight: Stock Market Today",
+     "publisher": "Kiplinger",
+     "date": "2026-12-24",
+     "url": "https://www.kiplinger.com/investing/stocks/s-and-p-500-takes-off-on-a-christmas-eve-flight-stock-market-today"
     },
     {
-     "title": "Lululemon vs. Nike: Which Beaten-Down Stock Is the Better Buy for 2027?",
-     "publisher": "Motley Fool",
-     "date": "2026-12-23",
-     "url": "https://www.fool.com/investing/2026/12/22/lululemon-vs-nike-which-beaten-down-stock-is-the-better-buy-for-2027/"
+     "title": "US Equity Indexes End Higher After US Trade Truce With China",
+     "publisher": "MT Newswires",
+     "date": "2026-12-24",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-higher-180224947.html"
     }
    ]
   }

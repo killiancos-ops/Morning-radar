@@ -1,13 +1,13 @@
 {
- "as_of": "2026-12-23",
- "updated_utc": "2026-12-24 02:50",
+ "as_of": "2026-12-24",
+ "updated_utc": "2026-12-25 02:41",
  "stocks": 500,
- "stock_days": 1401593,
- "events": 9305,
- "if_threshold": 0.6729977929537168,
+ "stock_days": 1402163,
+ "events": 9315,
+ "if_threshold": 0.6723941433367634,
  "events_today": 0,
- "earnings_today": 1,
- "spy_ret_today": 0.007877027773047773,
- "vix_today": 15.680000305175781,
+ "earnings_today": 0,
+ "spy_ret_today": 0.007883527596667994,
+ "vix_today": 14.819999694824219,
  "runtime_min": 1.0
 }
