@@ -7,17 +7,17 @@
    "sector": "Consumer Discretionary",
    "ret": 0.05791783037822751,
    "sec_ret": 0.005236952021103303,
-   "z": 2.4285886662221863,
+   "z": 2.428588702143535,
    "rel_vol": 0.9048327421138955,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.4796702297048716,
+   "anomaly": 0.47133806737891754,
    "is_event": false,
-   "p_cont": 0.42130542107974733,
+   "p_cont": 0.3635389764367894,
    "signal": "Reversal",
    "reasons": [
     {
-     "text": "Volume 0.9x its 20-day average",
+     "text": "Very unusual day overall (price, volume and range together)",
      "pushes": "reversal"
     },
     {
@@ -25,12 +25,18 @@
      "pushes": "continuation"
     },
     {
-     "text": "Intraday range 1.6x usual",
+     "text": "No EPS surprise data",
      "pushes": "reversal"
     }
    ],
    "next_earnings": "2027-02-04",
    "news": [
+    {
+     "title": "Wall Street Analysts Believe Tapestry (TPR) Could Rally 26.06%: Here's is How to Trade",
+     "publisher": "Zacks",
+     "date": "2026-12-25",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-believe-tapestry-135502896.html"
+    },
     {
      "title": "Is Tapestry Stock Underperforming the Dow?",
      "publisher": "Barchart",
@@ -42,12 +48,6 @@
      "publisher": "Zacks",
      "date": "2026-12-24",
      "url": "https://finance.yahoo.com/markets/stocks/articles/figs-stock-soars-70-three-134000707.html"
-    },
-    {
-     "title": "Is Nike Stock Still Worth Holding?",
-     "publisher": "Trefis",
-     "date": "2026-12-23",
-     "url": "https://www.trefis.com/stock/nke/articles/638141/is-nike-stock-still-worth-holding/2026-12-23"
     }
    ]
   },
@@ -57,30 +57,36 @@
    "sector": "Consumer Discretionary",
    "ret": 0.03976147578192624,
    "sec_ret": 0.005236952021103303,
-   "z": 1.7470294525200718,
+   "z": 1.747029503086884,
    "rel_vol": 0.726476683619609,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.45154782632433166,
+   "anomaly": 0.4538212609128616,
    "is_event": false,
-   "p_cont": 0.43739309042535773,
+   "p_cont": 0.32475811639990715,
    "signal": "Reversal",
    "reasons": [
     {
-     "text": "Volume 0.7x its 20-day average",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Goes against the 20-day trend",
+     "text": "Very unusual day overall (price, volume and range together)",
      "pushes": "reversal"
     },
     {
      "text": "No EPS surprise data",
      "pushes": "reversal"
+    },
+    {
+     "text": "Goes against the 20-day trend",
+     "pushes": "reversal"
     }
    ],
    "next_earnings": "2027-01-27",
    "news": [
+    {
+     "title": "Buy the Dip? Las Vegas Sands Is Down 44% and Raising Its Dividend 20%",
+     "publisher": "24/7 Wall St.",
+     "date": "2026-12-25",
+     "url": "https://247wallst.com/investing/2026/12/25/buy-the-dip-las-vegas-sands-is-down-44-and-raising-its-dividend-20/"
+    },
     {
      "title": "3 Dirt Cheap Consumer Stocks Trading Below Their Historical Valuations",
      "publisher": "Motley Fool",
@@ -92,12 +98,6 @@
      "publisher": "Investing.com",
      "date": "2026-12-23",
      "url": "https://finance.yahoo.com/markets/stocks/articles/flutter-vs-draftkings-vs-churchill-205445377.html"
-    },
-    {
-     "title": "Las Vegas Sands Stock Sinks to Its Lowest Since April 2025 After a Citi Cut",
-     "publisher": "24/7 Wall St.",
-     "date": "2026-12-17",
-     "url": "https://247wallst.com/investing/2026/12/17/las-vegas-sands-stock-sinks-to-its-lowest-since-april-2025-after-a-citi-cut/"
     }
    ]
   },
@@ -107,30 +107,36 @@
    "sector": "Industrials",
    "ret": 0.064099183757794,
    "sec_ret": 0.006466134487342012,
-   "z": 1.8344429817003587,
+   "z": 1.8344428932792594,
    "rel_vol": 1.3631867534977329,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.4171588142264888,
+   "anomaly": 0.42440757165338266,
    "is_event": false,
-   "p_cont": 0.5291901995040499,
-   "signal": "Unclear",
+   "p_cont": 0.39485403036821975,
+   "signal": "Reversal",
    "reasons": [
+    {
+     "text": "Very unusual day overall (price, volume and range together)",
+     "pushes": "reversal"
+    },
     {
      "text": "No EPS surprise data",
      "pushes": "reversal"
     },
     {
-     "text": "Move of +1.8 sigma vs its sector",
-     "pushes": "continuation"
-    },
-    {
-     "text": "Goes with the 20-day trend",
+     "text": "Intraday range 1.3x usual",
      "pushes": "continuation"
     }
    ],
    "next_earnings": "2027-02-10",
    "news": [
+    {
+     "title": "\u201cThe Bulk Power Overhang Is Over\u201d: Why Generac Stock Keeps Surging",
+     "publisher": "24/7 Wall St.",
+     "date": "2026-12-25",
+     "url": "https://247wallst.com/investing/2026/12/25/the-bulk-power-overhang-is-over-why-generac-stock-keeps-surging/"
+    },
     {
      "title": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally",
      "publisher": "Motley Fool",
@@ -142,12 +148,6 @@
      "publisher": "Kiplinger",
      "date": "2026-12-24",
      "url": "https://www.kiplinger.com/investing/stocks/s-and-p-500-takes-off-on-a-christmas-eve-flight-stock-market-today"
-    },
-    {
-     "title": "US Equity Indexes End Higher After US Trade Truce With China",
-     "publisher": "MT Newswires",
-     "date": "2026-12-24",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-higher-180224947.html"
     }
    ]
   }
