@@ -1,503 +1,53 @@
 {
- "as_of": "2026-12-28",
+ "as_of": "2026-12-29",
  "alerts": [
   {
-   "ticker": "CHD",
-   "name": "Church & Dwight",
-   "sector": "Consumer Staples",
-   "ret": -0.020948078508570833,
-   "sec_ret": 0.003145700175002153,
-   "z": -3.6877753200561583,
-   "rel_vol": 0.6419765529437097,
+   "ticker": "UBER",
+   "name": "Uber",
+   "sector": "Industrials",
+   "ret": -0.032862306604377944,
+   "sec_ret": -0.003123887586094831,
+   "z": -1.8411398147394955,
+   "rel_vol": 0.942895471732326,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.5658515553396724,
+   "anomaly": 0.42287566926109466,
    "is_event": false,
-   "p_cont": 0.43162248804069536,
-   "signal": "Reversal",
-   "reasons": [
-    {
-     "text": "Volume 0.6x its 20-day average",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Intraday range 1.8x usual",
-     "pushes": "reversal"
-    },
-    {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
-    }
-   ],
-   "next_earnings": "2027-01-29",
-   "news": [
-    {
-     "title": "Can Procter & Gamble Protect Margins as Commodity Costs Climb?",
-     "publisher": "Zacks",
-     "date": "2026-12-28",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-protect-margins-commodity-160800683.html"
-    },
-    {
-     "title": "Clorox Pays $3,680 More in Annual Dividends Than Church & Dwight on a $100,000 Investment",
-     "publisher": "24/7 Wall St.",
-     "date": "2026-12-28",
-     "url": "https://247wallst.com/investing/2026/12/28/clorox-pays-3680-more-in-annual-dividends-than-church-dwight-on-a-100000-investment/"
-    },
-    {
-     "title": "Clorox's Growth Prospects for 2027: Should You Buy or Hold?",
-     "publisher": "Zacks",
-     "date": "2026-12-24",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/cloroxs-growth-prospects-2027-buy-164500563.html"
-    }
-   ]
-  },
-  {
-   "ticker": "EXE",
-   "name": "Expand Energy",
-   "sector": "Energy",
-   "ret": -0.04388203861249529,
-   "sec_ret": 0.003543772543766366,
-   "z": -3.1465755392909487,
-   "rel_vol": 0.82120966605608,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.5343268638608161,
-   "is_event": false,
-   "p_cont": 0.41835377513224653,
-   "signal": "Reversal",
-   "reasons": [
-    {
-     "text": "Volume 0.8x its 20-day average",
-     "pushes": "reversal"
-    },
-    {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Very unusual day overall (price, volume and range together)",
-     "pushes": "reversal"
-    }
-   ],
-   "next_earnings": "2027-02-16",
-   "news": [
-    {
-     "title": "Is Expand Energy Stock Underperforming the Nasdaq?",
-     "publisher": "Barchart",
-     "date": "2026-12-27",
-     "url": "https://www.barchart.com/story/news/9445429/is-expand-energy-stock-underperforming-the-nasdaq"
-    },
-    {
-     "title": "Expand Energy (EXE) Stock May Be A Bargain As Board LNG News Lands",
-     "publisher": "Simply Wall St.",
-     "date": "2026-12-19",
-     "url": "https://finance.yahoo.com/energy/articles/expand-energy-exe-stock-may-120915343.html"
-    },
-    {
-     "title": "10 Energy Stocks Hedge Funds Are Buying Hand Over Fist Before 2027",
-     "publisher": "Insider Monkey",
-     "date": "2026-12-17",
-     "url": "https://finance.yahoo.com/energy/articles/10-energy-stocks-hedge-funds-004435574.html"
-    }
-   ]
-  },
-  {
-   "ticker": "EQT",
-   "name": "EQT Corporation",
-   "sector": "Energy",
-   "ret": -0.03610252967247596,
-   "sec_ret": 0.003543772543766366,
-   "z": -2.228176992795359,
-   "rel_vol": 0.7234985027532053,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.4829183040751258,
-   "is_event": false,
-   "p_cont": 0.4805158574266451,
+   "p_cont": 0.4845018013333499,
    "signal": "Unclear",
    "reasons": [
     {
-     "text": "Volume 0.7x its 20-day average",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Move of -2.2 sigma vs its sector",
-     "pushes": "continuation"
-    },
-    {
-     "text": "Goes with the 20-day trend",
-     "pushes": "continuation"
-    }
-   ],
-   "next_earnings": "2027-02-23",
-   "news": [
-    {
-     "title": "5 Major Energy M&A Deals of 2026 and What Lies Ahead in 2027",
-     "publisher": "Zacks",
-     "date": "2026-12-28",
-     "url": "https://finance.yahoo.com/energy/articles/5-major-energy-m-deals-141400354.html"
-    },
-    {
-     "title": "William Blair reveals its top 12 large-cap stock picks for 2027",
-     "publisher": "Investing.com",
-     "date": "2026-12-23",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/william-blair-reveals-top-12-144933514.html"
-    },
-    {
-     "title": "3 Natural Gas Stocks for 2027 as LNG Export Capacity Expands Further",
-     "publisher": "Zacks",
-     "date": "2026-12-23",
-     "url": "https://finance.yahoo.com/energy/articles/3-natural-gas-stocks-2027-133400004.html"
-    }
-   ]
-  },
-  {
-   "ticker": "CL",
-   "name": "Colgate-Palmolive",
-   "sector": "Consumer Staples",
-   "ret": -0.0061260134238055874,
-   "sec_ret": 0.003145700175002153,
-   "z": -1.5100489206434946,
-   "rel_vol": 0.5308541945275403,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.4772441713252327,
-   "is_event": false,
-   "p_cont": 0.4844880448495236,
-   "signal": "Unclear",
-   "reasons": [
-    {
-     "text": "Volume 0.5x its 20-day average",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Intraday range 0.6x usual",
-     "pushes": "continuation"
-    },
-    {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
-    }
-   ],
-   "next_earnings": "2027-01-29",
-   "news": [
-    {
-     "title": "3 Dividend Stocks Retirees Can Count On in Any Market",
-     "publisher": "Motley Fool",
-     "date": "2026-12-29",
-     "url": "https://www.fool.com/investing/2026/12/28/3-dividend-stocks-retirees-can-count-on-in-any-market/"
-    },
-    {
-     "title": "Oil steadies as Hormuz shipping risks persist, Iran talks remain stalled",
-     "publisher": "Investing.com",
-     "date": "2026-12-29",
-     "url": "https://finance.yahoo.com/energy/articles/oil-steadies-hormuz-shipping-risks-013029162.html"
-    },
-    {
-     "title": "Can Procter & Gamble Protect Margins as Commodity Costs Climb?",
-     "publisher": "Zacks",
-     "date": "2026-12-28",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-protect-margins-commodity-160800683.html"
-    }
-   ]
-  },
-  {
-   "ticker": "CVX",
-   "name": "Chevron Corporation",
-   "sector": "Energy",
-   "ret": 0.016592814843943593,
-   "sec_ret": 0.003543772543766366,
-   "z": 2.136381552638751,
-   "rel_vol": 0.7666561320296927,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.4710825256923441,
-   "is_event": false,
-   "p_cont": 0.485116804414498,
-   "signal": "Unclear",
-   "reasons": [
-    {
-     "text": "Volume 0.8x its 20-day average",
+     "text": "Volume 0.9x its 20-day average",
      "pushes": "reversal"
     },
     {
      "text": "No EPS surprise data",
      "pushes": "reversal"
     },
-    {
-     "text": "Intraday range 0.9x usual",
-     "pushes": "continuation"
-    }
-   ],
-   "next_earnings": "2027-01-29",
-   "news": [
-    {
-     "title": "Could You Have Seen Venture Global Stock's Run Coming?",
-     "publisher": "Trefis",
-     "date": "2026-12-28",
-     "url": "https://www.trefis.com/stock/vg/articles/639132/could-you-have-seen-venture-global-stock-s-run-coming/2026-12-28"
-    },
-    {
-     "title": "Will The Cuba Strike Raise Gas Prices From $3.32 A Gallon?",
-     "publisher": "Trefis",
-     "date": "2026-12-28",
-     "url": "https://www.trefis.com/stock/xom/articles/639213/will-the-cuba-strike-raise-gas-prices-from-3-32-a-gallon/2026-12-28"
-    },
-    {
-     "title": "3 Funds With Oil And Gas Exposure After Iraqs 12 Million Bpd Reset",
-     "publisher": "Simply Wall St.",
-     "date": "2026-12-28",
-     "url": "https://finance.yahoo.com/energy/articles/3-funds-oil-gas-exposure-160525635.html"
-    }
-   ]
-  },
-  {
-   "ticker": "HSY",
-   "name": "Hershey Company (The)",
-   "sector": "Consumer Staples",
-   "ret": 0.0315325302370526,
-   "sec_ret": 0.003145700175002153,
-   "z": 1.9860069776959148,
-   "rel_vol": 0.8432541406698065,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.46588243341712743,
-   "is_event": false,
-   "p_cont": 0.43177849746307173,
-   "signal": "Reversal",
-   "reasons": [
-    {
-     "text": "Volume 0.8x its 20-day average",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Move of +2.0 sigma vs its sector",
-     "pushes": "continuation"
-    },
-    {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
-    }
-   ],
-   "next_earnings": "2027-02-04",
-   "news": [
-    {
-     "title": "Is Hershey Stock Cheap Next To Its Rivals?",
-     "publisher": "Trefis",
-     "date": "2026-12-28",
-     "url": "https://www.trefis.com/stock/hsy/articles/638943/is-hershey-stock-cheap-next-to-its-rivals/2026-12-28"
-    },
-    {
-     "title": "Warren Buffett's Successor Greg Abel Is Holding Coca-Cola and Kraft Heinz. Here's a Consumer Stock That Could Be an Even Better Buy in 2027.",
-     "publisher": "Motley Fool",
-     "date": "2026-12-28",
-     "url": "https://www.fool.com/investing/2026/12/27/warren-buffetts-successor-greg-abel-is-holding-coca-cola-and-kraft-heinz-heres-a-consumer-stock-that-could-be-an-even-better-buy-in-2027/"
-    },
-    {
-     "title": "Can Hershey's Salty Snacks Expansion Drive Growth in 2027?",
-     "publisher": "Zacks",
-     "date": "2026-12-24",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/hersheys-salty-snacks-expansion-drive-111100973.html"
-    }
-   ]
-  },
-  {
-   "ticker": "DG",
-   "name": "Dollar General",
-   "sector": "Consumer Staples",
-   "ret": 0.035194637340974166,
-   "sec_ret": 0.003145700175002153,
-   "z": 1.9366115612785118,
-   "rel_vol": 0.810929214550323,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.45153260827723013,
-   "is_event": false,
-   "p_cont": 0.4803583808079403,
-   "signal": "Unclear",
-   "reasons": [
-    {
-     "text": "Volume 0.8x its 20-day average",
-     "pushes": "reversal"
-    },
-    {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Move of +1.9 sigma vs its sector",
-     "pushes": "continuation"
-    }
-   ],
-   "next_earnings": "2027-03-11",
-   "news": [
-    {
-     "title": "Stocks End Lower After US Attacks Cuba: Stock Market Today",
-     "publisher": "Kiplinger",
-     "date": "2026-12-28",
-     "url": "https://www.kiplinger.com/investing/stocks/stocks-end-lower-after-us-attacks-cuba-stock-market-today"
-    },
-    {
-     "title": "Can Dollar General's AI Investments Unlock New Productivity Gains?",
-     "publisher": "Zacks",
-     "date": "2026-12-28",
-     "url": "https://finance.yahoo.com/technology/ai/articles/dollar-generals-ai-investments-unlock-161500982.html"
-    },
-    {
-     "title": "Will Target Beauty Studio Lift Sales Across Its 600-Plus Stores?",
-     "publisher": "Zacks",
-     "date": "2026-12-28",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/target-beauty-studio-lift-sales-160900630.html"
-    }
-   ]
-  },
-  {
-   "ticker": "PG",
-   "name": "Procter & Gamble",
-   "sector": "Consumer Staples",
-   "ret": -0.006459285818836924,
-   "sec_ret": 0.003145700175002153,
-   "z": -1.5056930773975734,
-   "rel_vol": 0.677481776847575,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.4203036636461438,
-   "is_event": false,
-   "p_cont": 0.44384942227756363,
-   "signal": "Reversal",
-   "reasons": [
-    {
-     "text": "Volume 0.7x its 20-day average",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Intraday range 0.8x usual",
-     "pushes": "continuation"
-    },
-    {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
-    }
-   ],
-   "next_earnings": "2027-01-22",
-   "news": [
-    {
-     "title": "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm",
-     "publisher": "Motley Fool",
-     "date": "2026-12-29",
-     "url": "https://www.fool.com/investing/2026/12/28/stock-market-sell-off-5-dividend-stocks-built-to-weather-the-storm/"
-    },
-    {
-     "title": "How A Strong US Dollar Could Shape Philip Morris Stock and Global Earnings",
-     "publisher": "Simply Wall St.",
-     "date": "2026-12-28",
-     "url": "https://finance.yahoo.com/markets/currencies/articles/strong-us-dollar-could-shape-220541367.html"
-    },
-    {
-     "title": "Can Procter & Gamble Protect Margins as Commodity Costs Climb?",
-     "publisher": "Zacks",
-     "date": "2026-12-28",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-protect-margins-commodity-160800683.html"
-    }
-   ]
-  },
-  {
-   "ticker": "STZ",
-   "name": "Constellation Brands",
-   "sector": "Consumer Staples",
-   "ret": -0.02218239774622588,
-   "sec_ret": 0.003145700175002153,
-   "z": -1.766228576608814,
-   "rel_vol": 1.4364237392373924,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.41618489422434707,
-   "is_event": false,
-   "p_cont": 0.5114463036872221,
-   "signal": "Unclear",
-   "reasons": [
     {
      "text": "Move of -1.8 sigma vs its sector",
      "pushes": "continuation"
-    },
-    {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Goes with the 20-day trend",
-     "pushes": "continuation"
     }
    ],
-   "next_earnings": "2027-01-06",
+   "next_earnings": "2027-02-03",
    "news": [
     {
-     "title": "5 Alcohol Stocks to Watch as Tariffs Threaten Profit Margins",
+     "title": "Why Uber Technologies (UBER) Dipped More Than Broader Market Today",
      "publisher": "Zacks",
-     "date": "2026-12-28",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/5-alcohol-stocks-watch-tariffs-140000794.html"
+     "date": "2026-12-29",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-uber-technologies-uber-dipped-214503108.html"
     },
     {
-     "title": "Constellation Brands\u2019 Quarterly Earnings Preview: What You Need to Know",
-     "publisher": "Barchart",
-     "date": "2026-12-28",
-     "url": "https://www.barchart.com/story/news/9451659/constellation-brands-quarterly-earnings-preview-what-you-need-to-know"
+     "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
+     "publisher": "GuruFocus.com",
+     "date": "2026-12-29",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html"
     },
     {
-     "title": "Better Dividend Stock for Retirees: PepsiCo vs. Constellation Brands",
-     "publisher": "TIKR",
-     "date": "2026-12-26",
-     "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-pepsico-vs-constellation-brands?ref=yahoofinancedividend&tlnk=yf-261226-jmp3qq3c"
-    }
-   ]
-  },
-  {
-   "ticker": "LRCX",
-   "name": "Lam Research",
-   "sector": "Information Technology",
-   "ret": 0.03842496233878667,
-   "sec_ret": -0.0013129698251886923,
-   "z": 1.7008313559093275,
-   "rel_vol": 0.7793510982272271,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.41240724877390833,
-   "is_event": false,
-   "p_cont": 0.49320494056466907,
-   "signal": "Unclear",
-   "reasons": [
-    {
-     "text": "Volume 0.8x its 20-day average",
-     "pushes": "reversal"
-    },
-    {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
-    },
-    {
-     "text": "Intraday range 1.2x usual",
-     "pushes": "continuation"
-    }
-   ],
-   "next_earnings": "2027-01-27",
-   "news": [
-    {
-     "title": "Can KLA Stock Bounce Off Its Shaky Support?",
-     "publisher": "Trefis",
-     "date": "2026-12-28",
-     "url": "https://www.trefis.com/stock/klac/articles/638941/can-kla-stock-bounce-off-its-shaky-support/2026-12-28"
-    },
-    {
-     "title": "Trump: China Chip Bill \u201cIs Not Necessary,\u201d but He Won\u2019t Veto It. SK hynix\u2019s China Fabs Get No Reprieve",
-     "publisher": "TIKR",
-     "date": "2026-12-28",
-     "url": "https://www.tikr.com/blog/trump-china-chip-bill-is-not-necessary-but-he-wont-veto-it-sk-hynixs-china-fabs-get-no-reprieve?ref=yahoofinance&tlnk=yf-261228-m82hpqgm"
-    },
-    {
-     "title": "How Much Nvidia Stock Is Too Much?",
-     "publisher": "Trefis",
-     "date": "2026-12-28",
-     "url": "https://www.trefis.com/stock/nvda/articles/638194/how-much-nvidia-stock-is-too-much-the-133-000-risk/2026-12-28"
+     "title": "Prince Alwaleed's Firm Sold $2 Billion in Stocks, Including Meta and Citi. Should You Follow?",
+     "publisher": "Motley Fool",
+     "date": "2026-12-29",
+     "url": "https://www.fool.com/investing/2026/12/29/prince-alwaleed-s-firm-sold-usd2-billion-in-stocks-including-meta-and-citi-should-you-follow/"
     }
    ]
   }
