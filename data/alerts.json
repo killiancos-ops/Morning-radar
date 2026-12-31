@@ -1,23 +1,173 @@
 {
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "alerts": [
   {
-   "ticker": "UBER",
-   "name": "Uber",
-   "sector": "Industrials",
-   "ret": -0.032862306604377944,
-   "sec_ret": -0.003123887586094831,
-   "z": -1.8411398147394955,
-   "rel_vol": 0.942895471732326,
+   "ticker": "ABT",
+   "name": "Abbott Laboratories",
+   "sector": "Health Care",
+   "ret": 0.04169002565453361,
+   "sec_ret": -0.005558360730322565,
+   "z": 3.0802563739586812,
+   "rel_vol": 1.458744358756318,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.42287566926109466,
+   "anomaly": 0.5517613187690439,
    "is_event": false,
-   "p_cont": 0.4845018013333499,
+   "p_cont": 0.4665864213636819,
    "signal": "Unclear",
    "reasons": [
     {
-     "text": "Volume 0.9x its 20-day average",
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
+    },
+    {
+     "text": "Sector -0.6% on the day",
+     "pushes": "reversal"
+    },
+    {
+     "text": "Very unusual day overall (price, volume and range together)",
+     "pushes": "continuation"
+    }
+   ],
+   "next_earnings": "2027-01-28",
+   "news": [
+    {
+     "title": "Abbott shares rise 4% after CMS hikes Cologuard Plus reimbursement by 26%",
+     "publisher": "Investing.com",
+     "date": "2026-12-30",
+     "url": "https://finance.yahoo.com/healthcare/articles/abbott-shares-rise-4-cms-181631262.html"
+    },
+    {
+     "title": "Abbott\u2019s Medicare Reimbursement Hike Surpasses Evercore\u2019s Bull Case \u2013 ABT Stock Tracks Best Day In Nearly 2 Months",
+     "publisher": "Stocktwits",
+     "date": "2026-12-30",
+     "url": "https://stocktwits.com/news-articles/markets/equity/abbott-medicare-reimbursement-hike-surpasses-evercore-s-bull-case-abt-stock-tracks-best-day-in-nearly-2-months/cNdz480RaQv"
+    },
+    {
+     "title": "Is the Recent Share Price Decline Creating an Opportunity in Abbott Laboratories (ABT)?",
+     "publisher": "Insider Monkey",
+     "date": "2026-12-30",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/recent-share-price-decline-creating-154206310.html"
+    }
+   ]
+  },
+  {
+   "ticker": "OTIS",
+   "name": "Otis Worldwide",
+   "sector": "Industrials",
+   "ret": -0.02682310868721338,
+   "sec_ret": -0.0073316706519535035,
+   "z": -1.5311900201818227,
+   "rel_vol": 0.6520994704981732,
+   "earnings": 0,
+   "surprise": null,
+   "anomaly": 0.4393800895562801,
+   "is_event": false,
+   "p_cont": 0.5274296944405572,
+   "signal": "Unclear",
+   "reasons": [
+    {
+     "text": "Very unusual day overall (price, volume and range together)",
+     "pushes": "continuation"
+    },
+    {
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
+    },
+    {
+     "text": "Sector -0.7% on the day",
+     "pushes": "continuation"
+    }
+   ],
+   "next_earnings": "2027-01-27",
+   "news": [
+    {
+     "title": "What to Expect From Otis Worldwide's Next Quarterly Earnings Report",
+     "publisher": "Barchart",
+     "date": "2026-12-30",
+     "url": "https://www.barchart.com/story/news/9474949/what-to-expect-from-otis-worldwide-s-next-quarterly-earnings-report"
+    },
+    {
+     "title": "ATI Stock: Was It The Industry Or The Company?",
+     "publisher": "Trefis",
+     "date": "2026-12-24",
+     "url": "https://www.trefis.com/stock/ati/articles/638306/ati-stock-was-it-the-industry-or-the-company/2026-12-24"
+    },
+    {
+     "title": "Otis (OTIS) Stock Could Be 31% Undervalued On Service Cash Flows",
+     "publisher": "Simply Wall St.",
+     "date": "2026-12-19",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/otis-otis-stock-could-31-101221710.html"
+    }
+   ]
+  },
+  {
+   "ticker": "EBAY",
+   "name": "eBay Inc.",
+   "sector": "Consumer Discretionary",
+   "ret": -0.035605950341177306,
+   "sec_ret": -0.006248926492245066,
+   "z": -1.6527213635959377,
+   "rel_vol": 0.664117823325528,
+   "earnings": 0,
+   "surprise": null,
+   "anomaly": 0.4320150440545883,
+   "is_event": false,
+   "p_cont": 0.5217282223363481,
+   "signal": "Unclear",
+   "reasons": [
+    {
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
+    },
+    {
+     "text": "Very unusual day overall (price, volume and range together)",
+     "pushes": "continuation"
+    },
+    {
+     "text": "Intraday range 1.2x usual",
+     "pushes": "continuation"
+    }
+   ],
+   "next_earnings": "2027-02-24",
+   "news": [
+    {
+     "title": "eBay Owners Should Watch Profit, Not Sales",
+     "publisher": "Trefis",
+     "date": "2026-12-30",
+     "url": "https://www.trefis.com/stock/ebay/articles/640172/ebay-owners-should-watch-profit-not-sales/2026-12-30"
+    },
+    {
+     "title": "Are Options Traders Betting on a Big Move in eBay Stock?",
+     "publisher": "Zacks",
+     "date": "2026-12-30",
+     "url": "https://finance.yahoo.com/markets/options/articles/options-traders-betting-big-move-131500796.html"
+    },
+    {
+     "title": "Got Discontinued Lego Sets? You Could Make Hundreds Selling Legos Online",
+     "publisher": "The Penny Hoarder",
+     "date": "2026-12-28",
+     "url": "https://finance.yahoo.com/small-business/articles/sell-lego-bricks-most-money-140000988.html"
+    }
+   ]
+  },
+  {
+   "ticker": "GEN",
+   "name": "Gen Digital",
+   "sector": "Information Technology",
+   "ret": 0.04590455131242521,
+   "sec_ret": -0.006313908794283174,
+   "z": 1.5818814852464522,
+   "rel_vol": 1.454829722839061,
+   "earnings": 0,
+   "surprise": null,
+   "anomaly": 0.41673676106627927,
+   "is_event": false,
+   "p_cont": 0.4725860119294857,
+   "signal": "Unclear",
+   "reasons": [
+    {
+     "text": "Move of +1.6 sigma vs its sector",
      "pushes": "reversal"
     },
     {
@@ -25,29 +175,29 @@
      "pushes": "reversal"
     },
     {
-     "text": "Move of -1.8 sigma vs its sector",
+     "text": "Very unusual day overall (price, volume and range together)",
      "pushes": "continuation"
     }
    ],
-   "next_earnings": "2027-02-03",
+   "next_earnings": "2027-02-04",
    "news": [
     {
-     "title": "Why Uber Technologies (UBER) Dipped More Than Broader Market Today",
-     "publisher": "Zacks",
-     "date": "2026-12-29",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/why-uber-technologies-uber-dipped-214503108.html"
+     "title": "Cybersecurity Stocks Gaining Attention As Quantum Risk Pulls Security Spending Forward",
+     "publisher": "Simply Wall St.",
+     "date": "2026-12-30",
+     "url": "https://finance.yahoo.com/technology/articles/cybersecurity-stocks-gaining-attention-quantum-180744918.html"
     },
     {
-     "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
-     "publisher": "GuruFocus.com",
-     "date": "2026-12-29",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html"
+     "title": "European Central Bank Endorses Cash for Emergencies; Integrated Quantum Technologies (CSE:VEIL) Files SIFER Patent for Data Security",
+     "publisher": "CanadianMarkets.news",
+     "date": "2026-12-22",
+     "url": "https://canadianmarkets.news/european-central-bank-endorses-cash-for-emergencies-integrated-quantum-technologies-cseveil-files-sifer-patent-for-data-security/"
     },
     {
-     "title": "Prince Alwaleed's Firm Sold $2 Billion in Stocks, Including Meta and Citi. Should You Follow?",
-     "publisher": "Motley Fool",
-     "date": "2026-12-29",
-     "url": "https://www.fool.com/investing/2026/12/29/prince-alwaleed-s-firm-sold-usd2-billion-in-stocks-including-meta-and-citi-should-you-follow/"
+     "title": "Is Gen Digital Stock Outperforming the S&P 500?",
+     "publisher": "Barchart",
+     "date": "2026-12-22",
+     "url": "https://www.barchart.com/story/news/9396775/is-gen-digital-stock-outperforming-the-s-p-500"
     }
    ]
   }
