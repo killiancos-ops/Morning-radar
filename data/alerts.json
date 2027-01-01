@@ -1,203 +1,503 @@
 {
- "as_of": "2026-12-30",
+ "as_of": "2026-12-31",
  "alerts": [
   {
-   "ticker": "ABT",
-   "name": "Abbott Laboratories",
-   "sector": "Health Care",
-   "ret": 0.04169002565453361,
-   "sec_ret": -0.005558360730322565,
-   "z": 3.0802563739586812,
-   "rel_vol": 1.458744358756318,
+   "ticker": "FCX",
+   "name": "Freeport-McMoRan",
+   "sector": "Materials",
+   "ret": 0.12532481732456668,
+   "sec_ret": -0.0042744330267522335,
+   "z": 5.353589828263365,
+   "rel_vol": 3.531388523668366,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.5517613187690439,
-   "is_event": false,
-   "p_cont": 0.4665864213636819,
-   "signal": "Unclear",
+   "anomaly": 0.7095301750013645,
+   "is_event": true,
+   "p_cont": 0.37794769836546627,
+   "signal": "Reversal",
    "reasons": [
+    {
+     "text": "Sector -0.4% on the day",
+     "pushes": "reversal"
+    },
     {
      "text": "No EPS surprise data",
      "pushes": "reversal"
     },
     {
-     "text": "Sector -0.6% on the day",
+     "text": "Most of the move came at the open",
      "pushes": "reversal"
-    },
-    {
-     "text": "Very unusual day overall (price, volume and range together)",
-     "pushes": "continuation"
     }
    ],
-   "next_earnings": "2027-01-28",
+   "next_earnings": "2027-01-21",
    "news": [
     {
-     "title": "Abbott shares rise 4% after CMS hikes Cologuard Plus reimbursement by 26%",
-     "publisher": "Investing.com",
-     "date": "2026-12-30",
-     "url": "https://finance.yahoo.com/healthcare/articles/abbott-shares-rise-4-cms-181631262.html"
+     "title": "Why Freeport-McMoRan Stock Crushed it on Thursday",
+     "publisher": "Motley Fool",
+     "date": "2026-12-31",
+     "url": "https://www.fool.com/investing/2026/12/31/why-freeport-mcmoran-stock-crushed-it-on-thursday/"
     },
     {
-     "title": "Abbott\u2019s Medicare Reimbursement Hike Surpasses Evercore\u2019s Bull Case \u2013 ABT Stock Tracks Best Day In Nearly 2 Months",
-     "publisher": "Stocktwits",
-     "date": "2026-12-30",
-     "url": "https://stocktwits.com/news-articles/markets/equity/abbott-medicare-reimbursement-hike-surpasses-evercore-s-bull-case-abt-stock-tracks-best-day-in-nearly-2-months/cNdz480RaQv"
+     "title": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day",
+     "publisher": "Motley Fool",
+     "date": "2026-12-31",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
     },
     {
-     "title": "Is the Recent Share Price Decline Creating an Opportunity in Abbott Laboratories (ABT)?",
-     "publisher": "Insider Monkey",
-     "date": "2026-12-30",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/recent-share-price-decline-creating-154206310.html"
+     "title": "Dow Slides 441 Points in Final Session of 2026: Stock Market Today",
+     "publisher": "Kiplinger",
+     "date": "2026-12-31",
+     "url": "https://www.kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today"
     }
    ]
   },
   {
-   "ticker": "OTIS",
-   "name": "Otis Worldwide",
-   "sector": "Industrials",
-   "ret": -0.02682310868721338,
-   "sec_ret": -0.0073316706519535035,
-   "z": -1.5311900201818227,
-   "rel_vol": 0.6520994704981732,
+   "ticker": "XOM",
+   "name": "ExxonMobil",
+   "sector": "Energy",
+   "ret": 0.01186575735686568,
+   "sec_ret": 0.0011170178963906263,
+   "z": 2.0266541889458245,
+   "rel_vol": 1.6774264838330277,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.4393800895562801,
+   "anomaly": 0.533284239785217,
    "is_event": false,
-   "p_cont": 0.5274296944405572,
+   "p_cont": 0.4730058076990701,
    "signal": "Unclear",
    "reasons": [
     {
-     "text": "Very unusual day overall (price, volume and range together)",
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
+    },
+    {
+     "text": "Move of +2.0 sigma vs its sector",
      "pushes": "continuation"
+    },
+    {
+     "text": "VIX at 18",
+     "pushes": "reversal"
+    }
+   ],
+   "next_earnings": "2027-01-29",
+   "news": [
+    {
+     "title": "Why the Market Dipped But Exxon Mobil Holdings (XOM) Gained Today",
+     "publisher": "Zacks",
+     "date": "2026-12-31",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-market-dipped-exxon-mobil-214502076.html"
+    },
+    {
+     "title": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
+     "publisher": "Motley Fool",
+     "date": "2026-12-31",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/"
+    },
+    {
+     "title": "Can High Crude Prices and Exploration Successes Support BP's Growth?",
+     "publisher": "Zacks",
+     "date": "2026-12-31",
+     "url": "https://finance.yahoo.com/energy/articles/high-crude-prices-exploration-successes-160800603.html"
+    }
+   ]
+  },
+  {
+   "ticker": "LYV",
+   "name": "Live Nation Entertainment",
+   "sector": "Communication Services",
+   "ret": -0.03343861810771742,
+   "sec_ret": -0.005065518175150108,
+   "z": -2.6153649072999103,
+   "rel_vol": 2.0235495562771786,
+   "earnings": 0,
+   "surprise": null,
+   "anomaly": 0.5119406464790814,
+   "is_event": false,
+   "p_cont": 0.49880017879294974,
+   "signal": "Unclear",
+   "reasons": [
+    {
+     "text": "Sector effect (Communication Services)",
+     "pushes": "continuation"
+    },
+    {
+     "text": "Volume 2.0x its 20-day average",
+     "pushes": "reversal"
     },
     {
      "text": "No EPS surprise data",
      "pushes": "reversal"
+    }
+   ],
+   "next_earnings": "2027-02-18",
+   "news": [
+    {
+     "title": "Can You Live Off Disney Stock In Retirement?",
+     "publisher": "Trefis",
+     "date": "2026-12-28",
+     "url": "https://www.trefis.com/stock/dis/articles/639060/can-you-live-off-disney-stock-once-the-paycheck-stops/2026-12-28"
+    },
+    {
+     "title": "Why Are Investors Paying A Premium For TKO Stock?",
+     "publisher": "Trefis",
+     "date": "2026-12-22",
+     "url": "https://www.trefis.com/stock/tko/articles/637540/why-are-investors-paying-a-premium-for-tko-stock/2026-12-22"
+    },
+    {
+     "title": "Is Live Nation Entertainment Stock Outperforming the S&P 500?",
+     "publisher": "Barchart",
+     "date": "2026-12-21",
+     "url": "https://www.barchart.com/story/news/9379292/is-live-nation-entertainment-stock-outperforming-the-s-p-500"
+    }
+   ]
+  },
+  {
+   "ticker": "MAR",
+   "name": "Marriott International",
+   "sector": "Consumer Discretionary",
+   "ret": -0.020985374459452255,
+   "sec_ret": -0.0072229645812101895,
+   "z": -1.5908727673495486,
+   "rel_vol": 0.48583074408779964,
+   "earnings": 0,
+   "surprise": null,
+   "anomaly": 0.4904050823949387,
+   "is_event": false,
+   "p_cont": 0.5274229544855327,
+   "signal": "Unclear",
+   "reasons": [
+    {
+     "text": "Goes with the 20-day trend",
+     "pushes": "continuation"
     },
     {
      "text": "Sector -0.7% on the day",
      "pushes": "continuation"
-    }
-   ],
-   "next_earnings": "2027-01-27",
-   "news": [
-    {
-     "title": "What to Expect From Otis Worldwide's Next Quarterly Earnings Report",
-     "publisher": "Barchart",
-     "date": "2026-12-30",
-     "url": "https://www.barchart.com/story/news/9474949/what-to-expect-from-otis-worldwide-s-next-quarterly-earnings-report"
     },
-    {
-     "title": "ATI Stock: Was It The Industry Or The Company?",
-     "publisher": "Trefis",
-     "date": "2026-12-24",
-     "url": "https://www.trefis.com/stock/ati/articles/638306/ati-stock-was-it-the-industry-or-the-company/2026-12-24"
-    },
-    {
-     "title": "Otis (OTIS) Stock Could Be 31% Undervalued On Service Cash Flows",
-     "publisher": "Simply Wall St.",
-     "date": "2026-12-19",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/otis-otis-stock-could-31-101221710.html"
-    }
-   ]
-  },
-  {
-   "ticker": "EBAY",
-   "name": "eBay Inc.",
-   "sector": "Consumer Discretionary",
-   "ret": -0.035605950341177306,
-   "sec_ret": -0.006248926492245066,
-   "z": -1.6527213635959377,
-   "rel_vol": 0.664117823325528,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.4320150440545883,
-   "is_event": false,
-   "p_cont": 0.5217282223363481,
-   "signal": "Unclear",
-   "reasons": [
     {
      "text": "No EPS surprise data",
      "pushes": "reversal"
-    },
-    {
-     "text": "Very unusual day overall (price, volume and range together)",
-     "pushes": "continuation"
-    },
-    {
-     "text": "Intraday range 1.2x usual",
-     "pushes": "continuation"
     }
    ],
-   "next_earnings": "2027-02-24",
+   "next_earnings": "2027-02-09",
    "news": [
     {
-     "title": "eBay Owners Should Watch Profit, Not Sales",
-     "publisher": "Trefis",
-     "date": "2026-12-30",
-     "url": "https://www.trefis.com/stock/ebay/articles/640172/ebay-owners-should-watch-profit-not-sales/2026-12-30"
+     "title": "Marriott Vacations Worldwide (VAC) Stock Looks Reasonable After Its 128% Run",
+     "publisher": "Simply Wall St.",
+     "date": "2026-12-31",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/marriott-vacations-worldwide-vac-stock-140849264.html"
     },
     {
-     "title": "Are Options Traders Betting on a Big Move in eBay Stock?",
+     "title": "Zacks Industry Outlook Highlights Expedia, Travel + Leisure and Marriott Vacations",
      "publisher": "Zacks",
      "date": "2026-12-30",
-     "url": "https://finance.yahoo.com/markets/options/articles/options-traders-betting-big-move-131500796.html"
+     "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-expedia-075500238.html"
     },
     {
-     "title": "Got Discontinued Lego Sets? You Could Make Hundreds Selling Legos Online",
-     "publisher": "The Penny Hoarder",
-     "date": "2026-12-28",
-     "url": "https://finance.yahoo.com/small-business/articles/sell-lego-bricks-most-money-140000988.html"
+     "title": "Best Value Stocks to Buy in 2027 Amid AI Growth Fears",
+     "publisher": "Zacks",
+     "date": "2026-12-29",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/best-value-stocks-buy-2027-183100675.html"
     }
    ]
   },
   {
-   "ticker": "GEN",
-   "name": "Gen Digital",
-   "sector": "Information Technology",
-   "ret": 0.04590455131242521,
-   "sec_ret": -0.006313908794283174,
-   "z": 1.5818814852464522,
-   "rel_vol": 1.454829722839061,
+   "ticker": "CVX",
+   "name": "Chevron Corporation",
+   "sector": "Energy",
+   "ret": 0.012903528824162569,
+   "sec_ret": 0.0011170178963906263,
+   "z": 1.9197661527303318,
+   "rel_vol": 1.6884089565573266,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.41673676106627927,
+   "anomaly": 0.4891815769191295,
    "is_event": false,
-   "p_cont": 0.4725860119294857,
+   "p_cont": 0.46026266142033595,
    "signal": "Unclear",
    "reasons": [
     {
-     "text": "Move of +1.6 sigma vs its sector",
+     "text": "No EPS surprise data",
      "pushes": "reversal"
+    },
+    {
+     "text": "VIX at 18",
+     "pushes": "reversal"
+    },
+    {
+     "text": "Move of +1.9 sigma vs its sector",
+     "pushes": "continuation"
+    }
+   ],
+   "next_earnings": "2027-01-29",
+   "news": [
+    {
+     "title": "Chevron (CVX) Gains As Market Dips: What You Should Know",
+     "publisher": "Zacks",
+     "date": "2026-12-31",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/chevron-cvx-gains-market-dips-214504074.html"
+    },
+    {
+     "title": "What Are the Dogs of the Dow for 2027?",
+     "publisher": "Kiplinger",
+     "date": "2026-12-31",
+     "url": "https://www.kiplinger.com/investing/what-are-the-dogs-of-the-dow-for-2026"
+    },
+    {
+     "title": "Top Analyst Reports for Chevron, Palo Alto Networks & Intel",
+     "publisher": "Zacks",
+     "date": "2026-12-31",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-chevron-palo-191500271.html"
+    }
+   ]
+  },
+  {
+   "ticker": "CCL",
+   "name": "Carnival Corporation",
+   "sector": "Consumer Discretionary",
+   "ret": -0.040026434098422214,
+   "sec_ret": -0.0072229645812101895,
+   "z": -1.9779120721453756,
+   "rel_vol": 0.8368269158535262,
+   "earnings": 0,
+   "surprise": null,
+   "anomaly": 0.4675436148666497,
+   "is_event": false,
+   "p_cont": 0.4549509825953674,
+   "signal": "Unclear",
+   "reasons": [
+    {
+     "text": "Sector -0.7% on the day",
+     "pushes": "continuation"
+    },
+    {
+     "text": "Move of -2.0 sigma vs its sector",
+     "pushes": "continuation"
+    },
+    {
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
+    }
+   ],
+   "next_earnings": null,
+   "news": [
+    {
+     "title": "Dow Slides 441 Points in Final Session of 2026: Stock Market Today",
+     "publisher": "Kiplinger",
+     "date": "2026-12-31",
+     "url": "https://www.kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today"
+    },
+    {
+     "title": "Sector Update: Consumer Stocks Lower in Late Afternoon Trading",
+     "publisher": "MT Newswires",
+     "date": "2026-12-31",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-202026899.html"
+    },
+    {
+     "title": "JetBlue and Frontier plunge over 11% as oil\u2019s surge hits airline and cruise stocks",
+     "publisher": "Investing.com",
+     "date": "2026-12-31",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/jetblue-frontier-plunge-over-11-192605435.html"
+    }
+   ]
+  },
+  {
+   "ticker": "OKE",
+   "name": "Oneok",
+   "sector": "Energy",
+   "ret": -0.020231803351675737,
+   "sec_ret": 0.0011170178963906263,
+   "z": -2.316642466947322,
+   "rel_vol": 1.6347840677392245,
+   "earnings": 0,
+   "surprise": null,
+   "anomaly": 0.4574589336752585,
+   "is_event": false,
+   "p_cont": 0.47168699933569347,
+   "signal": "Unclear",
+   "reasons": [
+    {
+     "text": "Move of -2.3 sigma vs its sector",
+     "pushes": "continuation"
     },
     {
      "text": "No EPS surprise data",
      "pushes": "reversal"
     },
     {
-     "text": "Very unusual day overall (price, volume and range together)",
+     "text": "The move built up during the session",
+     "pushes": "reversal"
+    }
+   ],
+   "next_earnings": "2027-02-22",
+   "news": [
+    {
+     "title": "Oneok Inc. (OKE) Dips More Than Broader Market: What You Should Know",
+     "publisher": "Zacks",
+     "date": "2026-12-31",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/oneok-inc-oke-dips-more-221504869.html"
+    },
+    {
+     "title": "Retirees With $500,000 in These 2 Pipeline Stocks Could Collect Over $2,000 a Month in Passive Income",
+     "publisher": "24/7 Wall St.",
+     "date": "2026-12-31",
+     "url": "https://247wallst.com/investing/2026/12/31/retirees-with-500000-in-these-2-pipeline-stocks-could-collect-over-2000-a-month-in-passive-income/"
+    },
+    {
+     "title": "These High-Yield Dividend Stocks Have a Habit of Raising Payouts in January",
+     "publisher": "24/7 Wall St.",
+     "date": "2026-12-29",
+     "url": "https://247wallst.com/investing/2026/12/29/these-high-yield-dividend-stocks-have-a-habit-of-raising-payouts-in-january/"
+    }
+   ]
+  },
+  {
+   "ticker": "LIN",
+   "name": "Linde plc",
+   "sector": "Materials",
+   "ret": -0.014122887099063841,
+   "sec_ret": -0.0042744330267522335,
+   "z": -1.6513299678176832,
+   "rel_vol": 0.6422666323893542,
+   "earnings": 0,
+   "surprise": null,
+   "anomaly": 0.43788355353265196,
+   "is_event": false,
+   "p_cont": 0.482009616077482,
+   "signal": "Unclear",
+   "reasons": [
+    {
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
+    },
+    {
+     "text": "Volume 0.6x its 20-day average",
+     "pushes": "reversal"
+    },
+    {
+     "text": "Goes with the 20-day trend",
      "pushes": "continuation"
     }
    ],
    "next_earnings": "2027-02-04",
    "news": [
     {
-     "title": "Cybersecurity Stocks Gaining Attention As Quantum Risk Pulls Security Spending Forward",
-     "publisher": "Simply Wall St.",
+     "title": "Bloom Energy's Cash, Not Its Price, Is The Warning",
+     "publisher": "Trefis",
      "date": "2026-12-30",
-     "url": "https://finance.yahoo.com/technology/articles/cybersecurity-stocks-gaining-attention-quantum-180744918.html"
+     "url": "https://www.trefis.com/stock/be/articles/640388/bloom-energy-s-cash-not-its-price-is-the-warning/2026-12-30"
     },
     {
-     "title": "European Central Bank Endorses Cash for Emergencies; Integrated Quantum Technologies (CSE:VEIL) Files SIFER Patent for Data Security",
-     "publisher": "CanadianMarkets.news",
+     "title": "Stanley Druckenmiller, George Soros and 10 Other Big Funds Sold Linde Last Quarter, While 13 Bought. Who\u2019s Right?",
+     "publisher": "TIKR",
+     "date": "2026-12-29",
+     "url": "https://www.tikr.com/blog/stanley-druckenmiller-george-soros-and-10-other-big-funds-sold-linde-last-quarter-while-13-bought-whos-right?ref=yahoofinance&tlnk=yf-261230-fvvj2pff"
+    },
+    {
+     "title": "Citi names top North American chemical stock picks for 2027",
+     "publisher": "Investing.com",
      "date": "2026-12-22",
-     "url": "https://canadianmarkets.news/european-central-bank-endorses-cash-for-emergencies-integrated-quantum-technologies-cseveil-files-sifer-patent-for-data-security/"
+     "url": "https://finance.yahoo.com/markets/stocks/articles/citi-names-top-north-american-072129403.html"
+    }
+   ]
+  },
+  {
+   "ticker": "KMI",
+   "name": "Kinder Morgan",
+   "sector": "Energy",
+   "ret": -0.01968278394895573,
+   "sec_ret": 0.0011170178963906263,
+   "z": -1.8255464804610493,
+   "rel_vol": 1.6699737213990271,
+   "earnings": 0,
+   "surprise": null,
+   "anomaly": 0.43145957502983046,
+   "is_event": false,
+   "p_cont": 0.4244976758344302,
+   "signal": "Reversal",
+   "reasons": [
+    {
+     "text": "Move of -1.8 sigma vs its sector",
+     "pushes": "continuation"
     },
     {
-     "title": "Is Gen Digital Stock Outperforming the S&P 500?",
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
+    },
+    {
+     "text": "The move built up during the session",
+     "pushes": "reversal"
+    }
+   ],
+   "next_earnings": "2027-01-27",
+   "news": [
+    {
+     "title": "Kinder Morgan (KMI) Ascends While Market Falls: Some Facts to Note",
+     "publisher": "Zacks",
+     "date": "2026-12-29",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/kinder-morgan-kmi-ascends-while-215004691.html"
+    },
+    {
+     "title": "This Pipeline Stock Yields Nearly 6% and Generates Almost Twice the Cash Needed to Cover Its Payout",
+     "publisher": "24/7 Wall St.",
+     "date": "2026-12-29",
+     "url": "https://247wallst.com/investing/2026/12/29/this-pipeline-stock-yields-nearly-6-and-generates-almost-twice-the-cash-needed-to-cover-its-payout/"
+    },
+    {
+     "title": "Pipeline Partnerships Are Built to Hand Out Most of Their Cash. Held in an IRA, That Income Can Still Run Up a Tax Bill",
+     "publisher": "24/7 Wall St.",
+     "date": "2026-12-29",
+     "url": "https://247wallst.com/personal-finance/2026/12/29/pipeline-partnerships-are-built-to-hand-out-most-of-their-cash-held-in-an-ira-that-income-can-still-run-up-a-tax-bill/"
+    }
+   ]
+  },
+  {
+   "ticker": "PKG",
+   "name": "Packaging Corporation of America",
+   "sector": "Materials",
+   "ret": -0.021312727055038505,
+   "sec_ret": -0.0042744330267522335,
+   "z": -1.7427680822994447,
+   "rel_vol": 0.6966361112273799,
+   "earnings": 0,
+   "surprise": null,
+   "anomaly": 0.42985293311676137,
+   "is_event": false,
+   "p_cont": 0.5052013299921819,
+   "signal": "Unclear",
+   "reasons": [
+    {
+     "text": "Move of -1.7 sigma vs its sector",
+     "pushes": "continuation"
+    },
+    {
+     "text": "Volume 0.7x its 20-day average",
+     "pushes": "reversal"
+    },
+    {
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
+    }
+   ],
+   "next_earnings": "2027-01-26",
+   "news": [
+    {
+     "title": "Packaging Corporation of America Earnings Preview: What to Expect",
      "publisher": "Barchart",
-     "date": "2026-12-22",
-     "url": "https://www.barchart.com/story/news/9396775/is-gen-digital-stock-outperforming-the-s-p-500"
+     "date": "2026-12-29",
+     "url": "https://www.barchart.com/story/news/9461181/packaging-corporation-of-america-earnings-preview-what-to-expect"
+    },
+    {
+     "title": "Packaging Corp (PKG) Stock Still Looks Cheap Following Its 97% Run",
+     "publisher": "Simply Wall St.",
+     "date": "2026-12-24",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/packaging-corp-pkg-stock-still-060957734.html"
+    },
+    {
+     "title": "Zacks Industry Outlook Highlights Packaging Corporation of America and AptarGroup",
+     "publisher": "Zacks",
+     "date": "2026-12-23",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-packaging-070700929.html"
     }
    ]
   }
