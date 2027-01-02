@@ -7,19 +7,15 @@
    "sector": "Materials",
    "ret": 0.12532481732456668,
    "sec_ret": -0.0042744330267522335,
-   "z": 5.353589828263365,
+   "z": 5.353590036683291,
    "rel_vol": 3.531388523668366,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.7095301750013645,
+   "anomaly": 0.7093626215472607,
    "is_event": true,
-   "p_cont": 0.37794769836546627,
+   "p_cont": 0.40654140517295606,
    "signal": "Reversal",
    "reasons": [
-    {
-     "text": "Sector -0.4% on the day",
-     "pushes": "reversal"
-    },
     {
      "text": "No EPS surprise data",
      "pushes": "reversal"
@@ -27,27 +23,31 @@
     {
      "text": "Most of the move came at the open",
      "pushes": "reversal"
+    },
+    {
+     "text": "Sector -0.4% on the day",
+     "pushes": "reversal"
     }
    ],
    "next_earnings": "2027-01-21",
    "news": [
     {
-     "title": "Why Freeport-McMoRan Stock Crushed it on Thursday",
-     "publisher": "Motley Fool",
-     "date": "2026-12-31",
-     "url": "https://www.fool.com/investing/2026/12/31/why-freeport-mcmoran-stock-crushed-it-on-thursday/"
+     "title": "Trump\u2019s Accounts Bought Freeport 4 Times Before the Copper Tariff",
+     "publisher": "24/7 Wall St.",
+     "date": "2027-01-01",
+     "url": "https://247wallst.com/investing/2027/01/01/trumps-accounts-bought-freeport-4-times-before-the-copper-tariff/"
     },
     {
-     "title": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day",
-     "publisher": "Motley Fool",
-     "date": "2026-12-31",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+     "title": "Buy Freeport Stock On The Copper Tariff, Or Wait?",
+     "publisher": "Trefis",
+     "date": "2027-01-01",
+     "url": "https://www.trefis.com/stock/fcx/articles/640896/buy-freeport-stock-on-the-copper-tariff-or-wait/2027-01-01"
     },
     {
-     "title": "Dow Slides 441 Points in Final Session of 2026: Stock Market Today",
-     "publisher": "Kiplinger",
-     "date": "2026-12-31",
-     "url": "https://www.kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today"
+     "title": "Is Hudbay Minerals Stock Now A Different Bet?",
+     "publisher": "Trefis",
+     "date": "2027-01-01",
+     "url": "https://www.trefis.com/stock/hbm/articles/640638/is-hudbay-minerals-stock-now-a-different-bet/2026-12-31"
     }
    ]
   },
@@ -57,47 +57,47 @@
    "sector": "Energy",
    "ret": 0.01186575735686568,
    "sec_ret": 0.0011170178963906263,
-   "z": 2.0266541889458245,
+   "z": 2.0266544576312517,
    "rel_vol": 1.6774264838330277,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.533284239785217,
+   "anomaly": 0.5334444164129913,
    "is_event": false,
-   "p_cont": 0.4730058076990701,
-   "signal": "Unclear",
+   "p_cont": 0.4330836203264641,
+   "signal": "Reversal",
    "reasons": [
     {
      "text": "No EPS surprise data",
      "pushes": "reversal"
     },
     {
-     "text": "Move of +2.0 sigma vs its sector",
-     "pushes": "continuation"
-    },
-    {
      "text": "VIX at 18",
      "pushes": "reversal"
+    },
+    {
+     "text": "Move of +2.0 sigma vs its sector",
+     "pushes": "continuation"
     }
    ],
    "next_earnings": "2027-01-29",
    "news": [
     {
-     "title": "Why the Market Dipped But Exxon Mobil Holdings (XOM) Gained Today",
-     "publisher": "Zacks",
-     "date": "2026-12-31",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/why-market-dipped-exxon-mobil-214502076.html"
+     "title": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+     "publisher": "24/7 Wall St.",
+     "date": "2027-01-01",
+     "url": "https://247wallst.com/investing/2027/01/01/the-dow-kicked-out-exxon-in-2020-and-verizon-in-2026-both-beat-their-replacements/"
     },
     {
-     "title": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
-     "publisher": "Motley Fool",
-     "date": "2026-12-31",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/"
+     "title": "Is ExxonMobil Holdings (XOM) A Bargain On Iraq Deals And Papua LNG Approval?",
+     "publisher": "Simply Wall St.",
+     "date": "2027-01-01",
+     "url": "https://finance.yahoo.com/energy/articles/exxonmobil-holdings-xom-bargain-iraq-160528008.html"
     },
     {
-     "title": "Can High Crude Prices and Exploration Successes Support BP's Growth?",
-     "publisher": "Zacks",
-     "date": "2026-12-31",
-     "url": "https://finance.yahoo.com/energy/articles/high-crude-prices-exploration-successes-160800603.html"
+     "title": "Oil Ends 2026 With \u201cLittle Stock Buffer\u201d as Brent Jumps 7%. That\u2019s Good News for Exxon",
+     "publisher": "TIKR",
+     "date": "2027-01-01",
+     "url": "https://www.tikr.com/blog/oil-ends-2026-with-little-stock-buffer-as-brent-jumps-7-thats-good-news-for-exxon?ref=yahoofinance&tlnk=yf-270101-r76g2cwv"
     }
    ]
   },
@@ -107,19 +107,15 @@
    "sector": "Communication Services",
    "ret": -0.03343861810771742,
    "sec_ret": -0.005065518175150108,
-   "z": -2.6153649072999103,
+   "z": -2.6153648854528226,
    "rel_vol": 2.0235495562771786,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.5119406464790814,
+   "anomaly": 0.5107238078041879,
    "is_event": false,
-   "p_cont": 0.49880017879294974,
+   "p_cont": 0.4551765913718922,
    "signal": "Unclear",
    "reasons": [
-    {
-     "text": "Sector effect (Communication Services)",
-     "pushes": "continuation"
-    },
     {
      "text": "Volume 2.0x its 20-day average",
      "pushes": "reversal"
@@ -127,6 +123,10 @@
     {
      "text": "No EPS surprise data",
      "pushes": "reversal"
+    },
+    {
+     "text": "Move of -2.6 sigma vs its sector",
+     "pushes": "continuation"
     }
    ],
    "next_earnings": "2027-02-18",
@@ -152,69 +152,19 @@
    ]
   },
   {
-   "ticker": "MAR",
-   "name": "Marriott International",
-   "sector": "Consumer Discretionary",
-   "ret": -0.020985374459452255,
-   "sec_ret": -0.0072229645812101895,
-   "z": -1.5908727673495486,
-   "rel_vol": 0.48583074408779964,
-   "earnings": 0,
-   "surprise": null,
-   "anomaly": 0.4904050823949387,
-   "is_event": false,
-   "p_cont": 0.5274229544855327,
-   "signal": "Unclear",
-   "reasons": [
-    {
-     "text": "Goes with the 20-day trend",
-     "pushes": "continuation"
-    },
-    {
-     "text": "Sector -0.7% on the day",
-     "pushes": "continuation"
-    },
-    {
-     "text": "No EPS surprise data",
-     "pushes": "reversal"
-    }
-   ],
-   "next_earnings": "2027-02-09",
-   "news": [
-    {
-     "title": "Marriott Vacations Worldwide (VAC) Stock Looks Reasonable After Its 128% Run",
-     "publisher": "Simply Wall St.",
-     "date": "2026-12-31",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/marriott-vacations-worldwide-vac-stock-140849264.html"
-    },
-    {
-     "title": "Zacks Industry Outlook Highlights Expedia, Travel + Leisure and Marriott Vacations",
-     "publisher": "Zacks",
-     "date": "2026-12-30",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-expedia-075500238.html"
-    },
-    {
-     "title": "Best Value Stocks to Buy in 2027 Amid AI Growth Fears",
-     "publisher": "Zacks",
-     "date": "2026-12-29",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/best-value-stocks-buy-2027-183100675.html"
-    }
-   ]
-  },
-  {
    "ticker": "CVX",
    "name": "Chevron Corporation",
    "sector": "Energy",
    "ret": 0.012903528824162569,
    "sec_ret": 0.0011170178963906263,
-   "z": 1.9197661527303318,
+   "z": 1.9197664574071425,
    "rel_vol": 1.6884089565573266,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.4891815769191295,
+   "anomaly": 0.489994693614921,
    "is_event": false,
-   "p_cont": 0.46026266142033595,
-   "signal": "Unclear",
+   "p_cont": 0.44834751463398065,
+   "signal": "Reversal",
    "reasons": [
     {
      "text": "No EPS surprise data",
@@ -232,22 +182,72 @@
    "next_earnings": "2027-01-29",
    "news": [
     {
-     "title": "Chevron (CVX) Gains As Market Dips: What You Should Know",
-     "publisher": "Zacks",
-     "date": "2026-12-31",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/chevron-cvx-gains-market-dips-214504074.html"
+     "title": "If I Were Entering 2027 in My 60s, I\u2019d Anchor It With These 3 Rock-Solid Dividend Stocks.",
+     "publisher": "Motley Fool",
+     "date": "2027-01-01",
+     "url": "https://www.fool.com/investing/2027/01/01/if-i-were-entering-2027-in-my-60s-id-anchor-it-with-these-3-rock-solid-dividend-stocks/"
     },
     {
-     "title": "What Are the Dogs of the Dow for 2027?",
-     "publisher": "Kiplinger",
-     "date": "2026-12-31",
-     "url": "https://www.kiplinger.com/investing/what-are-the-dogs-of-the-dow-for-2026"
+     "title": "The Dow\u2019s 10 Highest Yielders Beat the Magnificent Seven by 18 Points",
+     "publisher": "24/7 Wall St.",
+     "date": "2027-01-01",
+     "url": "https://247wallst.com/investing/2027/01/01/the-dows-10-highest-yielders-beat-the-magnificent-seven-by-18-points/"
     },
     {
-     "title": "Top Analyst Reports for Chevron, Palo Alto Networks & Intel",
-     "publisher": "Zacks",
+     "title": "Oil Ends 2026 With \u201cLittle Stock Buffer\u201d as Brent Jumps 7%. That\u2019s Good News for Exxon",
+     "publisher": "TIKR",
+     "date": "2027-01-01",
+     "url": "https://www.tikr.com/blog/oil-ends-2026-with-little-stock-buffer-as-brent-jumps-7-thats-good-news-for-exxon?ref=yahoofinance&tlnk=yf-270101-r76g2cwv"
+    }
+   ]
+  },
+  {
+   "ticker": "MAR",
+   "name": "Marriott International",
+   "sector": "Consumer Discretionary",
+   "ret": -0.020985374459452255,
+   "sec_ret": -0.0072229645812101895,
+   "z": -1.590872901390766,
+   "rel_vol": 0.48583074408779964,
+   "earnings": 0,
+   "surprise": null,
+   "anomaly": 0.489891730345604,
+   "is_event": false,
+   "p_cont": 0.4549339378366425,
+   "signal": "Unclear",
+   "reasons": [
+    {
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
+    },
+    {
+     "text": "VIX at 18",
+     "pushes": "reversal"
+    },
+    {
+     "text": "Sector -0.7% on the day",
+     "pushes": "continuation"
+    }
+   ],
+   "next_earnings": "2027-02-09",
+   "news": [
+    {
+     "title": "Why Booking's 8% Cash Yield Comes With A Catch",
+     "publisher": "Trefis",
+     "date": "2027-01-01",
+     "url": "https://www.trefis.com/stock/bkng/articles/640671/booking-s-stock-fell-a-third-not-its-cash/2026-12-31"
+    },
+    {
+     "title": "Marriott Vacations Worldwide (VAC) Stock Looks Reasonable After Its 128% Run",
+     "publisher": "Simply Wall St.",
      "date": "2026-12-31",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-chevron-palo-191500271.html"
+     "url": "https://finance.yahoo.com/markets/stocks/articles/marriott-vacations-worldwide-vac-stock-140849264.html"
+    },
+    {
+     "title": "Zacks Industry Outlook Highlights Expedia, Travel + Leisure and Marriott Vacations",
+     "publisher": "Zacks",
+     "date": "2026-12-30",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-expedia-075500238.html"
     }
    ]
   },
@@ -257,25 +257,25 @@
    "sector": "Consumer Discretionary",
    "ret": -0.040026434098422214,
    "sec_ret": -0.0072229645812101895,
-   "z": -1.9779120721453756,
+   "z": -1.9779120285615612,
    "rel_vol": 0.8368269158535262,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.4675436148666497,
+   "anomaly": 0.46852464513164016,
    "is_event": false,
-   "p_cont": 0.4549509825953674,
+   "p_cont": 0.4500972229348041,
    "signal": "Unclear",
    "reasons": [
     {
-     "text": "Sector -0.7% on the day",
-     "pushes": "continuation"
+     "text": "No EPS surprise data",
+     "pushes": "reversal"
     },
     {
      "text": "Move of -2.0 sigma vs its sector",
      "pushes": "continuation"
     },
     {
-     "text": "No EPS surprise data",
+     "text": "VIX at 18",
      "pushes": "reversal"
     }
    ],
@@ -307,14 +307,14 @@
    "sector": "Energy",
    "ret": -0.020231803351675737,
    "sec_ret": 0.0011170178963906263,
-   "z": -2.316642466947322,
+   "z": -2.3166423921954213,
    "rel_vol": 1.6347840677392245,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.4574589336752585,
+   "anomaly": 0.45605046715380054,
    "is_event": false,
-   "p_cont": 0.47168699933569347,
-   "signal": "Unclear",
+   "p_cont": 0.43487098272316654,
+   "signal": "Reversal",
    "reasons": [
     {
      "text": "Move of -2.3 sigma vs its sector",
@@ -325,7 +325,7 @@
      "pushes": "reversal"
     },
     {
-     "text": "The move built up during the session",
+     "text": "VIX at 18",
      "pushes": "reversal"
     }
    ],
@@ -357,13 +357,13 @@
    "sector": "Materials",
    "ret": -0.014122887099063841,
    "sec_ret": -0.0042744330267522335,
-   "z": -1.6513299678176832,
+   "z": -1.651329920180299,
    "rel_vol": 0.6422666323893542,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.43788355353265196,
+   "anomaly": 0.4376252621753137,
    "is_event": false,
-   "p_cont": 0.482009616077482,
+   "p_cont": 0.47466015174316983,
    "signal": "Unclear",
    "reasons": [
     {
@@ -371,11 +371,11 @@
      "pushes": "reversal"
     },
     {
-     "text": "Volume 0.6x its 20-day average",
+     "text": "VIX at 18",
      "pushes": "reversal"
     },
     {
-     "text": "Goes with the 20-day trend",
+     "text": "Very unusual day overall (price, volume and range together)",
      "pushes": "continuation"
     }
    ],
@@ -407,13 +407,13 @@
    "sector": "Energy",
    "ret": -0.01968278394895573,
    "sec_ret": 0.0011170178963906263,
-   "z": -1.8255464804610493,
+   "z": -1.8255463315805185,
    "rel_vol": 1.6699737213990271,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.43145957502983046,
+   "anomaly": 0.4313383263433631,
    "is_event": false,
-   "p_cont": 0.4244976758344302,
+   "p_cont": 0.40688563186145255,
    "signal": "Reversal",
    "reasons": [
     {
@@ -425,12 +425,18 @@
      "pushes": "reversal"
     },
     {
-     "text": "The move built up during the session",
+     "text": "S&P 500 -0.8% on the day",
      "pushes": "reversal"
     }
    ],
    "next_earnings": "2027-01-27",
    "news": [
+    {
+     "title": "Kinder Morgan Near Its High: Too Late To Buy?",
+     "publisher": "Trefis",
+     "date": "2027-01-01",
+     "url": "https://www.trefis.com/stock/kmi/articles/640925/kinder-morgan-is-near-its-high-too-late-to-buy/2026-12-31"
+    },
     {
      "title": "Kinder Morgan (KMI) Ascends While Market Falls: Some Facts to Note",
      "publisher": "Zacks",
@@ -442,12 +448,6 @@
      "publisher": "24/7 Wall St.",
      "date": "2026-12-29",
      "url": "https://247wallst.com/investing/2026/12/29/this-pipeline-stock-yields-nearly-6-and-generates-almost-twice-the-cash-needed-to-cover-its-payout/"
-    },
-    {
-     "title": "Pipeline Partnerships Are Built to Hand Out Most of Their Cash. Held in an IRA, That Income Can Still Run Up a Tax Bill",
-     "publisher": "24/7 Wall St.",
-     "date": "2026-12-29",
-     "url": "https://247wallst.com/personal-finance/2026/12/29/pipeline-partnerships-are-built-to-hand-out-most-of-their-cash-held-in-an-ira-that-income-can-still-run-up-a-tax-bill/"
     }
    ]
   },
@@ -457,26 +457,26 @@
    "sector": "Materials",
    "ret": -0.021312727055038505,
    "sec_ret": -0.0042744330267522335,
-   "z": -1.7427680822994447,
+   "z": -1.742768078270017,
    "rel_vol": 0.6966361112273799,
    "earnings": 0,
    "surprise": null,
-   "anomaly": 0.42985293311676137,
+   "anomaly": 0.42996285533516265,
    "is_event": false,
-   "p_cont": 0.5052013299921819,
+   "p_cont": 0.46990159302300866,
    "signal": "Unclear",
    "reasons": [
     {
-     "text": "Move of -1.7 sigma vs its sector",
-     "pushes": "continuation"
-    },
-    {
-     "text": "Volume 0.7x its 20-day average",
-     "pushes": "reversal"
-    },
-    {
      "text": "No EPS surprise data",
      "pushes": "reversal"
+    },
+    {
+     "text": "VIX at 18",
+     "pushes": "reversal"
+    },
+    {
+     "text": "Move of -1.7 sigma vs its sector",
+     "pushes": "continuation"
     }
    ],
    "next_earnings": "2027-01-26",
